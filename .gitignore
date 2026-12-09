@@ -1,0 +1,30 @@
+# Локальные окружения
+/.venv/
+/venv/
+
+# Кэши Python и инструментов
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Временные файлы и результаты гаданий
+/tmp/
+/temp/
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+/results/
+/divination_results/
+/prototypes/gui_probe_result.json
+
+# Приватные материалы
+/sources_private/
+/knowledge_private/
+
+# Сохранённые результаты технического теста находятся в prototypes/evidence/.
