@@ -1,0 +1,4902 @@
+{
+  "notes": {
+    "2544": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:1",
+        "key": "01:line:1",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-1",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                33,
+                33
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 1,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2562": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:2",
+        "key": "01:line:2",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-2",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                35,
+                37
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 2,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2588": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:2",
+        "key": "01:line:2",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-2",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                35,
+                37
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 2,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2640": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                39,
+                45
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2666": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                39,
+                45
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2718": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                39,
+                45
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2770": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                39,
+                45
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2812": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:4",
+        "key": "01:line:4",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-4",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                47,
+                51
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 4,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2858": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:4",
+        "key": "01:line:4",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-4",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                47,
+                51
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 4,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2910": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:4",
+        "key": "01:line:4",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-4",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                47,
+                51
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 4,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2932": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:5",
+        "key": "01:line:5",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-5",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                51,
+                53
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 5,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "2946": {
+      "existing": {
+        "id": "wang-bi:jing:01:line:5",
+        "key": "01:line:5",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "line",
+        "anchor": "wang-bi-jing-01-line-5",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                51,
+                53
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 5,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3006": {
+      "existing": {
+        "id": "wang-bi:jing:01:special:yong9",
+        "key": "01:special:yong9",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "special",
+        "anchor": "wang-bi-jing-01-special-yong9",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                55,
+                57
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "special": "yong9",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3024": {
+      "existing": {
+        "id": "wang-bi:jing:01:special:yong9",
+        "key": "01:special:yong9",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "jing",
+        "kind": "special",
+        "anchor": "wang-bi-jing-01-special-yong9",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                55,
+                57
+              ]
+            ],
+            "section": "卷一 / 乾, 經",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "special": "yong9",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3118": {
+      "existing": {
+        "id": "wang-bi:tuan:01:judgment",
+        "key": "01:judgment",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "tuan",
+        "kind": "judgment",
+        "anchor": "wang-bi-tuan-01-judgment",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                63,
+                71
+              ]
+            ],
+            "section": "卷一 / 乾, 彖",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3140": {
+      "existing": {
+        "id": "wang-bi:tuan:01:judgment",
+        "key": "01:judgment",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "tuan",
+        "kind": "judgment",
+        "anchor": "wang-bi-tuan-01-judgment",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                63,
+                71
+              ]
+            ],
+            "section": "卷一 / 乾, 彖",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3192": {
+      "existing": {
+        "id": "wang-bi:tuan:01:judgment",
+        "key": "01:judgment",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "tuan",
+        "kind": "judgment",
+        "anchor": "wang-bi-tuan-01-judgment",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                63,
+                71
+              ]
+            ],
+            "section": "卷一 / 乾, 彖",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3246": {
+      "existing": {
+        "id": "wang-bi:tuan:01:judgment",
+        "key": "01:judgment",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "tuan",
+        "kind": "judgment",
+        "anchor": "wang-bi-tuan-01-judgment",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                63,
+                71
+              ]
+            ],
+            "section": "卷一 / 乾, 彖",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3263": {
+      "existing": {
+        "id": "wang-bi:tuan:01:judgment",
+        "key": "01:judgment",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "tuan",
+        "kind": "judgment",
+        "anchor": "wang-bi-tuan-01-judgment",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                63,
+                71
+              ]
+            ],
+            "section": "卷一 / 乾, 彖",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3315": {
+      "existing": {
+        "id": "wang-bi:xiao-xiang:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "xiao-xiang",
+        "kind": "line",
+        "anchor": "wang-bi-xiao-xiang-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                75,
+                75
+              ]
+            ],
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3475": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:1",
+        "key": "01:line:1",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-1",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                91,
+                91
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 1,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3652": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                109,
+                119
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3658": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                109,
+                119
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3710": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                109,
+                119
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3763": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                109,
+                119
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3785": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                109,
+                119
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3810": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                109,
+                119
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3980": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "3994": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4002": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4019": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4043": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4095": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4147": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4199": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:dragon",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-dragon",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                135
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                135,
+                137
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          },
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                137,
+                145
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "related_keys": [
+          "01:judgment",
+          "01:line:3"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4280": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:human-affairs",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-human-affairs",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                151,
+                157
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:special:yong9",
+          "01:line:1",
+          "01:line:2"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4304": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:human-affairs",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-human-affairs",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                151,
+                157
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:special:yong9",
+          "01:line:1",
+          "01:line:2"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4356": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:human-affairs",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-human-affairs",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                151,
+                157
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:special:yong9",
+          "01:line:1",
+          "01:line:2"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4408": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:human-affairs",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-human-affairs",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                151,
+                157
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:special:yong9",
+          "01:line:1",
+          "01:line:2"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4452": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:3:time",
+        "key": "01:line:3",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-3-time",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                159,
+                159
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 3,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4489": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:6:time",
+        "key": "01:line:6",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-6-time",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                163,
+                163
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 6,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4507": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:heaven",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-heaven",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                165,
+                165
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:special:yong9"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4558": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:virtues",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-virtues",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                167,
+                169
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:judgment"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4578": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:hexagram:virtues",
+        "key": "01:hexagram",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "hexagram",
+        "anchor": "wang-bi-wenyan-01-hexagram-virtues",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                167,
+                169
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "related_keys": [
+          "01:judgment"
+        ],
+        "mapping_note": "Соединённый комментарий сохранён целиком; related_keys указывает дополнительные темы.",
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "4709": {
+      "existing": {
+        "id": "wang-bi:wenyan:01:line:2",
+        "key": "01:line:2",
+        "hexagram": 1,
+        "source_id": "wang-bi",
+        "material": "commentary",
+        "layer": "wenyan",
+        "kind": "line",
+        "anchor": "wang-bi-wenyan-01-line-2",
+        "locator": [
+          {
+            "path": "sources/wang-bi-han-kangbo/text.md",
+            "ranges": [
+              [
+                181,
+                181
+              ]
+            ],
+            "section": "卷一 / 文言",
+            "source_urls": [
+              "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%80&oldid=2652448"
+            ],
+            "printed_pages": []
+          }
+        ],
+        "line": 2,
+        "file": "hexagrams/01/wang-bi.md"
+      }
+    },
+    "25670": {
+      "exclude": "Краткая фонетическая глосса, отделённая от авторского толкования."
+    },
+    "30117": {
+      "exclude": "Краткая фонетическая глосса, отделённая от авторского толкования."
+    },
+    "42794": {
+      "exclude": "Краткая фонетическая глосса, отделённая от авторского толкования."
+    },
+    "48854": {
+      "exclude": "Краткая фонетическая глосса, отделённая от авторского толкования."
+    },
+    "54605": {
+      "case_id": "wang-bi-tuan-3125-reading"
+    }
+  },
+  "han": {
+    "xici-shang": [
+      {
+        "target": [
+          61,
+          2
+        ],
+        "offsets": [
+          60636,
+          60682,
+          60734,
+          60786
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          13,
+          5
+        ],
+        "offsets": [
+          60932,
+          60956
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          40,
+          3
+        ],
+        "offsets": [
+          61198
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          11,
+          0
+        ],
+        "offsets": [
+          58797
+        ],
+        "related_keys": [
+          "12:hexagram"
+        ]
+      }
+    ],
+    "xici-xia": [
+      {
+        "target": [
+          30,
+          0
+        ],
+        "offsets": [
+          64459,
+          64481
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          42,
+          0
+        ],
+        "offsets": [
+          64518,
+          64528
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          21,
+          0
+        ],
+        "offsets": [
+          64561,
+          64577
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          1,
+          0
+        ],
+        "offsets": [
+          64685
+        ],
+        "related_keys": [
+          "02:hexagram"
+        ]
+      },
+      {
+        "target": [
+          17,
+          0
+        ],
+        "offsets": [
+          64731
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          16,
+          0
+        ],
+        "offsets": [
+          64764
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          62,
+          0
+        ],
+        "offsets": [
+          64795
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          38,
+          0
+        ],
+        "offsets": [
+          64826
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          34,
+          0
+        ],
+        "offsets": [
+          64879,
+          64897
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          28,
+          0
+        ],
+        "offsets": [
+          64941
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          43,
+          0
+        ],
+        "offsets": [
+          64978
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          31,
+          4
+        ],
+        "offsets": [
+          65265,
+          65321
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          40,
+          6
+        ],
+        "offsets": [
+          65837
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          16,
+          2
+        ],
+        "offsets": [
+          66577
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          24,
+          1
+        ],
+        "offsets": [
+          66642,
+          66682,
+          66695,
+          66717
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          41,
+          3
+        ],
+        "offsets": [
+          66890
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          42,
+          6
+        ],
+        "offsets": [
+          66987,
+          66999
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          10,
+          0
+        ],
+        "offsets": [
+          67387,
+          67517,
+          67529
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          32,
+          0
+        ],
+        "offsets": [
+          67436,
+          67566,
+          67840
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          41,
+          0
+        ],
+        "offsets": [
+          67582,
+          67594,
+          67853
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          42,
+          0
+        ],
+        "offsets": [
+          67455,
+          67612
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          47,
+          0
+        ],
+        "offsets": [
+          67471,
+          67640,
+          67874
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          48,
+          0
+        ],
+        "offsets": [
+          67482,
+          67490,
+          67656,
+          67670,
+          67890
+        ],
+        "related_keys": [
+          "48:judgment"
+        ]
+      },
+      {
+        "target": [
+          57,
+          0
+        ],
+        "offsets": [
+          67503,
+          67682,
+          67904,
+          67922
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          24,
+          0
+        ],
+        "offsets": [
+          67405,
+          67549,
+          67830
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          33,
+          0
+        ],
+        "offsets": [
+          68025,
+          68043
+        ],
+        "related_keys": [
+          "55:hexagram",
+          "53:hexagram",
+          "36:hexagram"
+        ]
+      }
+    ]
+  },
+  "passages": [
+    {
+      "target": [
+        61,
+        2
+      ],
+      "offsets": [
+        [
+          60617,
+          60636
+        ],
+        [
+          60792,
+          60864
+        ],
+        [
+          60872,
+          60898
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        13,
+        5
+      ],
+      "offsets": [
+        [
+          60898,
+          60932
+        ],
+        [
+          60982,
+          60990
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        28,
+        1
+      ],
+      "offsets": [
+        [
+          60992,
+          61049
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        15,
+        3
+      ],
+      "offsets": [
+        [
+          61049,
+          61102
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        1,
+        6
+      ],
+      "offsets": [
+        [
+          61102,
+          61133
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        60,
+        1
+      ],
+      "offsets": [
+        [
+          61133,
+          61187
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        40,
+        3
+      ],
+      "offsets": [
+        [
+          61187,
+          61198
+        ],
+        [
+          61208,
+          61282
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        14,
+        6
+      ],
+      "offsets": [
+        [
+          63063,
+          63120
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        31,
+        4
+      ],
+      "offsets": [
+        [
+          65253,
+          65265
+        ],
+        [
+          65291,
+          65321
+        ],
+        [
+          65363,
+          65447
+        ],
+        [
+          65483,
+          65491
+        ],
+        [
+          65686,
+          65705
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        47,
+        3
+      ],
+      "offsets": [
+        [
+          65705,
+          65763
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        40,
+        6
+      ],
+      "offsets": [
+        [
+          65765,
+          65835
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        21,
+        0
+      ],
+      "offsets": [
+        [
+          65855,
+          65969
+        ]
+      ],
+      "related_keys": [
+        "21:line:1",
+        "21:line:6"
+      ]
+    },
+    {
+      "target": [
+        12,
+        5
+      ],
+      "offsets": [
+        [
+          65969,
+          66333
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        50,
+        4
+      ],
+      "offsets": [
+        [
+          66333,
+          66376
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        16,
+        2
+      ],
+      "offsets": [
+        [
+          66378,
+          66401
+        ],
+        [
+          66455,
+          66466
+        ],
+        [
+          66541,
+          66577
+        ],
+        [
+          66589,
+          66605
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        24,
+        1
+      ],
+      "offsets": [
+        [
+          66613,
+          66642
+        ],
+        [
+          66685,
+          66695
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        41,
+        3
+      ],
+      "offsets": [
+        [
+          66742,
+          66890
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        42,
+        6
+      ],
+      "offsets": [
+        [
+          66899,
+          66987
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        30,
+        0
+      ],
+      "offsets": [
+        [
+          64442,
+          64459
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        42,
+        0
+      ],
+      "offsets": [
+        [
+          64488,
+          64518
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        21,
+        0
+      ],
+      "offsets": [
+        [
+          64532,
+          64561
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        1,
+        0
+      ],
+      "offsets": [
+        [
+          64667,
+          64685
+        ]
+      ],
+      "related_keys": [
+        "02:hexagram"
+      ]
+    },
+    {
+      "target": [
+        16,
+        0
+      ],
+      "offsets": [
+        [
+          64750,
+          64764
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        62,
+        0
+      ],
+      "offsets": [
+        [
+          64770,
+          64795
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        38,
+        0
+      ],
+      "offsets": [
+        [
+          64804,
+          64826
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        34,
+        0
+      ],
+      "offsets": [
+        [
+          64846,
+          64879
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        28,
+        0
+      ],
+      "offsets": [
+        [
+          64902,
+          64941
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        43,
+        0
+      ],
+      "offsets": [
+        [
+          64947,
+          64976
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        10,
+        0
+      ],
+      "offsets": [
+        [
+          67382,
+          67387
+        ],
+        [
+          67513,
+          67517
+        ],
+        [
+          67816,
+          67820
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        15,
+        0
+      ],
+      "offsets": [
+        [
+          67393,
+          67400
+        ],
+        [
+          67539,
+          67543
+        ],
+        [
+          67820,
+          67826
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        24,
+        0
+      ],
+      "offsets": [
+        [
+          67400,
+          67405
+        ],
+        [
+          67543,
+          67549
+        ],
+        [
+          67826,
+          67830
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        32,
+        0
+      ],
+      "offsets": [
+        [
+          67429,
+          67436
+        ],
+        [
+          67559,
+          67566
+        ],
+        [
+          67836,
+          67840
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        41,
+        0
+      ],
+      "offsets": [
+        [
+          67443,
+          67448
+        ],
+        [
+          67576,
+          67582
+        ],
+        [
+          67847,
+          67853
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        42,
+        0
+      ],
+      "offsets": [
+        [
+          67448,
+          67453
+        ],
+        [
+          67606,
+          67612
+        ],
+        [
+          67866,
+          67870
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        47,
+        0
+      ],
+      "offsets": [
+        [
+          67466,
+          67471
+        ],
+        [
+          67636,
+          67640
+        ],
+        [
+          67870,
+          67874
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        48,
+        0
+      ],
+      "offsets": [
+        [
+          67477,
+          67482
+        ],
+        [
+          67650,
+          67656
+        ],
+        [
+          67886,
+          67890
+        ]
+      ],
+      "related_keys": []
+    },
+    {
+      "target": [
+        57,
+        0
+      ],
+      "offsets": [
+        [
+          67498,
+          67503
+        ],
+        [
+          67678,
+          67682
+        ],
+        [
+          67900,
+          67904
+        ]
+      ],
+      "related_keys": []
+    }
+  ],
+  "reference_notes": [
+    {
+      "offsets": [
+        60186,
+        60202,
+        60254
+      ],
+      "reason": "Космологические различия 乾 и 坤 в устройстве канона. Справочный материал."
+    },
+    {
+      "offsets": [
+        61640
+      ],
+      "reason": "144 стебля 坤 в общем подсчёте. Справка к #13."
+    },
+    {
+      "offsets": [
+        64114
+      ],
+      "reason": "Общетеоретическое пояснение 易簡 и 剛柔."
+    },
+    {
+      "offsets": [
+        68957,
+        68969,
+        69001
+      ],
+      "reason": "Общее пояснение подвижных черт и противопоставления 乾 и 坤."
+    },
+    {
+      "offsets": [
+        64645
+      ],
+      "reason": "Помета поясняет общую максиму о переменах до цитаты № 14, без толкования самой черты."
+    },
+    {
+      "offsets": [
+        66401,
+        66437,
+        66468,
+        66520
+      ],
+      "reason": "Общее пояснение понятия 幾 до цитаты № 16. Пометы непосредственно при цитате включены отдельно."
+    },
+    {
+      "offsets": [
+        68108,
+        68318
+      ],
+      "reason": "Общее правило осторожности. Выражение 終日乾乾 служит примером."
+    },
+    {
+      "offsets": [
+        60864
+      ],
+      "reason": "Лексическое пояснение общего понятия 樞機."
+    },
+    {
+      "offsets": [
+        65447,
+        65463,
+        65491,
+        65501,
+        65553
+      ],
+      "reason": "Общие пояснения 精義, 安身 и действия. Прямые пометы к 憧憧往來 включены отдельно."
+    },
+    {
+      "offsets": [
+        66605
+      ],
+      "reason": "Связка с общей темой 知幾."
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "wang-bi-xici-xia-3779-boat",
+      "offsets": [
+        [
+          64701,
+          64731
+        ]
+      ],
+      "options": {
+        "huan": [
+          59,
+          0
+        ],
+        "sui": [
+          17,
+          0
+        ]
+      }
+    }
+  ],
+  "appendices": {
+    "xugua": [
+      {
+        "target": [
+          3,
+          0
+        ],
+        "offsets": [
+          [
+            71818,
+            71831
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          4,
+          0
+        ],
+        "offsets": [
+          [
+            71854,
+            71864
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          5,
+          0
+        ],
+        "offsets": [
+          [
+            71878,
+            71885
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          7,
+          0
+        ],
+        "offsets": [
+          [
+            71923,
+            71927
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          8,
+          0
+        ],
+        "offsets": [
+          [
+            71927,
+            71937
+          ],
+          [
+            71960,
+            71964
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          11,
+          0
+        ],
+        "offsets": [
+          [
+            72059,
+            72065
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          18,
+          0
+        ],
+        "offsets": [
+          [
+            72188,
+            72194
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          19,
+          0
+        ],
+        "offsets": [
+          [
+            72215,
+            72221
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          21,
+          0
+        ],
+        "offsets": [
+          [
+            72257,
+            72263
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          22,
+          0
+        ],
+        "offsets": [
+          [
+            72276,
+            72282
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          23,
+          0
+        ],
+        "offsets": [
+          [
+            72294,
+            72309
+          ],
+          [
+            72317,
+            72321
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          24,
+          0
+        ],
+        "offsets": [
+          [
+            72321,
+            72339
+          ]
+        ],
+        "related_keys": [
+          "23:hexagram"
+        ]
+      },
+      {
+        "target": [
+          27,
+          0
+        ],
+        "offsets": [
+          [
+            72378,
+            72384
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          29,
+          0
+        ],
+        "offsets": [
+          [
+            72423,
+            72427
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          30,
+          0
+        ],
+        "offsets": [
+          [
+            72449,
+            72455
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          32,
+          0
+        ],
+        "offsets": [
+          [
+            72703,
+            72707
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          33,
+          0
+        ],
+        "offsets": [
+          [
+            72722,
+            72726
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          35,
+          0
+        ],
+        "offsets": [
+          [
+            72833,
+            72837
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          36,
+          0
+        ],
+        "offsets": [
+          [
+            72875,
+            72879
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          38,
+          0
+        ],
+        "offsets": [
+          [
+            72955,
+            72959
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          39,
+          0
+        ],
+        "offsets": [
+          [
+            72970,
+            72974
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          40,
+          0
+        ],
+        "offsets": [
+          [
+            72986,
+            72990
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          43,
+          0
+        ],
+        "offsets": [
+          [
+            73038,
+            73042
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          44,
+          0
+        ],
+        "offsets": [
+          [
+            73064,
+            73068
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          45,
+          0
+        ],
+        "offsets": [
+          [
+            73081,
+            73085
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          46,
+          0
+        ],
+        "offsets": [
+          [
+            73085,
+            73094
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          50,
+          0
+        ],
+        "offsets": [
+          [
+            73151,
+            73157
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          51,
+          0
+        ],
+        "offsets": [
+          [
+            73218,
+            73222
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          52,
+          0
+        ],
+        "offsets": [
+          [
+            73237,
+            73241
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          53,
+          0
+        ],
+        "offsets": [
+          [
+            73254,
+            73258
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          55,
+          0
+        ],
+        "offsets": [
+          [
+            73282,
+            73288
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          57,
+          0
+        ],
+        "offsets": [
+          [
+            73326,
+            73330
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          58,
+          0
+        ],
+        "offsets": [
+          [
+            73342,
+            73346
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          59,
+          0
+        ],
+        "offsets": [
+          [
+            73369,
+            73373
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          3,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            71831,
+            71845
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          8,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            71939,
+            71960
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          9,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            71977,
+            72007
+          ]
+        ],
+        "related_keys": [
+          "08:hexagram"
+        ]
+      },
+      {
+        "target": [
+          10,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72020,
+            72040
+          ],
+          [
+            72042,
+            72048
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          13,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72090,
+            72110
+          ]
+        ],
+        "related_keys": [
+          "12:hexagram"
+        ]
+      },
+      {
+        "target": [
+          17,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72158,
+            72168
+          ]
+        ],
+        "related_keys": [
+          "16:hexagram"
+        ]
+      },
+      {
+        "target": [
+          22,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72282,
+            72294
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          28,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72396,
+            72406
+          ],
+          [
+            72408,
+            72412
+          ]
+        ],
+        "related_keys": [
+          "27:hexagram"
+        ]
+      },
+      {
+        "target": [
+          29,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72429,
+            72439
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          30,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72455,
+            72468
+          ]
+        ],
+        "related_keys": [
+          "29:hexagram"
+        ]
+      },
+      {
+        "target": [
+          31,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72534,
+            72554
+          ],
+          [
+            72556,
+            72606
+          ],
+          [
+            72608,
+            72658
+          ],
+          [
+            72660,
+            72686
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          33,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72726,
+            72740
+          ],
+          [
+            72742,
+            72759
+          ]
+        ],
+        "related_keys": [
+          "32:hexagram"
+        ]
+      },
+      {
+        "target": [
+          33,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72765,
+            72781
+          ],
+          [
+            72783,
+            72796
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          34,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72802,
+            72812
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          35,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72825,
+            72833
+          ],
+          [
+            72837,
+            72845
+          ],
+          [
+            72847,
+            72852
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          36,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72863,
+            72873
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          37,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            72895,
+            72905
+          ],
+          [
+            72910,
+            72930
+          ],
+          [
+            72932,
+            72950
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          48,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73132,
+            73144
+          ]
+        ],
+        "related_keys": [
+          "49:hexagram"
+        ]
+      },
+      {
+        "target": [
+          50,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73162,
+            73178
+          ],
+          [
+            73180,
+            73204
+          ]
+        ],
+        "related_keys": [
+          "49:hexagram"
+        ]
+      },
+      {
+        "target": [
+          57,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73312,
+            73326
+          ]
+        ],
+        "related_keys": [
+          "56:hexagram"
+        ]
+      },
+      {
+        "target": [
+          60,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73414,
+            73432
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          61,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73444,
+            73459
+          ]
+        ],
+        "related_keys": [
+          "60:hexagram"
+        ]
+      },
+      {
+        "target": [
+          62,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73474,
+            73498
+          ]
+        ],
+        "related_keys": [
+          "61:hexagram"
+        ]
+      },
+      {
+        "target": [
+          62,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73506,
+            73526
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          64,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73547,
+            73569
+          ],
+          [
+            73571,
+            73584
+          ]
+        ],
+        "related_keys": [
+          "63:hexagram"
+        ]
+      },
+      {
+        "target": [
+          59,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73373,
+            73377
+          ],
+          [
+            73379,
+            73401
+          ]
+        ],
+        "related_keys": []
+      }
+    ],
+    "zagua": [
+      {
+        "target": [
+          1,
+          0
+        ],
+        "offsets": [
+          [
+            73619,
+            73621
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          2,
+          0
+        ],
+        "offsets": [
+          [
+            73621,
+            73623
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          8,
+          0
+        ],
+        "offsets": [
+          [
+            73623,
+            73625
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          7,
+          0
+        ],
+        "offsets": [
+          [
+            73625,
+            73627
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          19,
+          0
+        ],
+        "offsets": [
+          [
+            73637,
+            73647
+          ]
+        ],
+        "related_keys": [
+          "20:hexagram"
+        ]
+      },
+      {
+        "target": [
+          3,
+          0
+        ],
+        "offsets": [
+          [
+            73663,
+            73670
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          4,
+          0
+        ],
+        "offsets": [
+          [
+            73698,
+            73702
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          51,
+          0
+        ],
+        "offsets": [
+          [
+            73725,
+            73728
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          52,
+          0
+        ],
+        "offsets": [
+          [
+            73728,
+            73731
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          41,
+          0
+        ],
+        "offsets": [
+          [
+            73731,
+            73738
+          ]
+        ],
+        "related_keys": [
+          "42:hexagram"
+        ]
+      },
+      {
+        "target": [
+          26,
+          0
+        ],
+        "offsets": [
+          [
+            73750,
+            73754
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          25,
+          0
+        ],
+        "offsets": [
+          [
+            73764,
+            73768
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          45,
+          0
+        ],
+        "offsets": [
+          [
+            73778,
+            73780
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          46,
+          0
+        ],
+        "offsets": [
+          [
+            73782,
+            73787
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          15,
+          0
+        ],
+        "offsets": [
+          [
+            73800,
+            73802
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          16,
+          0
+        ],
+        "offsets": [
+          [
+            73802,
+            73806
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          21,
+          0
+        ],
+        "offsets": [
+          [
+            73818,
+            73822
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          22,
+          0
+        ],
+        "offsets": [
+          [
+            73822,
+            73826
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          58,
+          0
+        ],
+        "offsets": [
+          [
+            73836,
+            73838
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          57,
+          0
+        ],
+        "offsets": [
+          [
+            73838,
+            73844
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          17,
+          0
+        ],
+        "offsets": [
+          [
+            73854,
+            73858
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          18,
+          0
+        ],
+        "offsets": [
+          [
+            73858,
+            73862
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          23,
+          0
+        ],
+        "offsets": [
+          [
+            73897,
+            73900
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          24,
+          0
+        ],
+        "offsets": [
+          [
+            73908,
+            73911
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          35,
+          0
+        ],
+        "offsets": [
+          [
+            73911,
+            73916
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          36,
+          0
+        ],
+        "offsets": [
+          [
+            73916,
+            73920
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          48,
+          0
+        ],
+        "offsets": [
+          [
+            73925,
+            73927
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          47,
+          0
+        ],
+        "offsets": [
+          [
+            73927,
+            73932
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          31,
+          0
+        ],
+        "offsets": [
+          [
+            73955,
+            73958
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          32,
+          0
+        ],
+        "offsets": [
+          [
+            73968,
+            73971
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          59,
+          0
+        ],
+        "offsets": [
+          [
+            73971,
+            73974
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          60,
+          0
+        ],
+        "offsets": [
+          [
+            73974,
+            73979
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          40,
+          0
+        ],
+        "offsets": [
+          [
+            73979,
+            73982
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          39,
+          0
+        ],
+        "offsets": [
+          [
+            73982,
+            73985
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          38,
+          0
+        ],
+        "offsets": [
+          [
+            73985,
+            73988
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          37,
+          0
+        ],
+        "offsets": [
+          [
+            73994,
+            73998
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          12,
+          0
+        ],
+        "offsets": [
+          [
+            74000,
+            74006
+          ]
+        ],
+        "related_keys": [
+          "11:hexagram"
+        ]
+      },
+      {
+        "target": [
+          34,
+          0
+        ],
+        "offsets": [
+          [
+            74006,
+            74010
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          33,
+          0
+        ],
+        "offsets": [
+          [
+            74010,
+            74014
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          14,
+          0
+        ],
+        "offsets": [
+          [
+            74033,
+            74037
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          13,
+          0
+        ],
+        "offsets": [
+          [
+            74037,
+            74041
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          49,
+          0
+        ],
+        "offsets": [
+          [
+            74041,
+            74045
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          50,
+          0
+        ],
+        "offsets": [
+          [
+            74045,
+            74051
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          62,
+          0
+        ],
+        "offsets": [
+          [
+            74051,
+            74055
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          61,
+          0
+        ],
+        "offsets": [
+          [
+            74055,
+            74059
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          55,
+          0
+        ],
+        "offsets": [
+          [
+            74059,
+            74063
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          56,
+          0
+        ],
+        "offsets": [
+          [
+            74084,
+            74088
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          30,
+          0
+        ],
+        "offsets": [
+          [
+            74096,
+            74104
+          ]
+        ],
+        "related_keys": [
+          "29:hexagram"
+        ]
+      },
+      {
+        "target": [
+          9,
+          0
+        ],
+        "offsets": [
+          [
+            74112,
+            74116
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          10,
+          0
+        ],
+        "offsets": [
+          [
+            74124,
+            74128
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          5,
+          0
+        ],
+        "offsets": [
+          [
+            74150,
+            74154
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          6,
+          0
+        ],
+        "offsets": [
+          [
+            74161,
+            74165
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          28,
+          0
+        ],
+        "offsets": [
+          [
+            74165,
+            74169
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          44,
+          0
+        ],
+        "offsets": [
+          [
+            74177,
+            74184
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          53,
+          0
+        ],
+        "offsets": [
+          [
+            74184,
+            74191
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          27,
+          0
+        ],
+        "offsets": [
+          [
+            74199,
+            74203
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          63,
+          0
+        ],
+        "offsets": [
+          [
+            74203,
+            74207
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          54,
+          0
+        ],
+        "offsets": [
+          [
+            74207,
+            74213
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          64,
+          0
+        ],
+        "offsets": [
+          [
+            74223,
+            74229
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          43,
+          0
+        ],
+        "offsets": [
+          [
+            74243,
+            74261
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          8,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73627,
+            73637
+          ]
+        ],
+        "related_keys": [
+          "07:hexagram"
+        ]
+      },
+      {
+        "target": [
+          19,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73647,
+            73663
+          ]
+        ],
+        "related_keys": [
+          "20:hexagram"
+        ]
+      },
+      {
+        "target": [
+          3,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73670,
+            73678
+          ],
+          [
+            73680,
+            73698
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          4,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73702,
+            73723
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          41,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73738,
+            73748
+          ]
+        ],
+        "related_keys": [
+          "42:hexagram"
+        ]
+      },
+      {
+        "target": [
+          26,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73754,
+            73764
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          25,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73768,
+            73778
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          46,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73787,
+            73800
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          15,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73806,
+            73812
+          ],
+          [
+            73814,
+            73818
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          22,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73826,
+            73836
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          58,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73844,
+            73854
+          ]
+        ],
+        "related_keys": [
+          "57:hexagram"
+        ]
+      },
+      {
+        "target": [
+          17,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73862,
+            73876
+          ],
+          [
+            73878,
+            73897
+          ]
+        ],
+        "related_keys": [
+          "18:hexagram"
+        ]
+      },
+      {
+        "target": [
+          23,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73900,
+            73908
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          36,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73920,
+            73925
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          48,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73932,
+            73942
+          ],
+          [
+            73944,
+            73955
+          ]
+        ],
+        "related_keys": [
+          "47:hexagram"
+        ]
+      },
+      {
+        "target": [
+          31,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73958,
+            73968
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          38,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            73988,
+            73994
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          34,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74014,
+            74022
+          ],
+          [
+            74024,
+            74033
+          ]
+        ],
+        "related_keys": [
+          "33:hexagram"
+        ]
+      },
+      {
+        "target": [
+          55,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74063,
+            74067
+          ],
+          [
+            74069,
+            74084
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          56,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74088,
+            74096
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          30,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74104,
+            74112
+          ]
+        ],
+        "related_keys": [
+          "29:hexagram"
+        ]
+      },
+      {
+        "target": [
+          9,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74116,
+            74124
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          10,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74128,
+            74140
+          ],
+          [
+            74142,
+            74150
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          5,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74154,
+            74161
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          28,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74171,
+            74177
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          53,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74193,
+            74199
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          54,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74215,
+            74223
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          64,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74229,
+            74243
+          ]
+        ],
+        "related_keys": []
+      },
+      {
+        "target": [
+          43,
+          0
+        ],
+        "commentary": true,
+        "offsets": [
+          [
+            74261,
+            74275
+          ],
+          [
+            74277,
+            74285
+          ]
+        ],
+        "related_keys": []
+      }
+    ]
+  },
+  "appendix_cases": [
+    {
+      "layer": "xugua",
+      "case_id": "wang-bi-xugua-4309-scope",
+      "offsets": [
+        [
+          72470,
+          72534
+        ]
+      ],
+      "options": {
+        "figure": 31
+      },
+      "commentary": false
+    },
+    {
+      "layer": "xugua",
+      "case_id": "wang-bi-xugua-4293-scope",
+      "offsets": [
+        [
+          72309,
+          72317
+        ]
+      ],
+      "options": {
+        "figure": 23
+      },
+      "commentary": true,
+      "related_keys": [
+        "22:hexagram"
+      ]
+    },
+    {
+      "layer": "xugua",
+      "case_id": "wang-bi-xugua-4349-scope",
+      "offsets": [
+        [
+          73048,
+          73059
+        ]
+      ],
+      "options": {
+        "figure": 44,
+        "preceding": 43
+      },
+      "commentary": true,
+      "related_keys": [
+        "43:hexagram"
+      ]
+    }
+  ]
+}

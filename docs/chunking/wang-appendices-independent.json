@@ -1,0 +1,6743 @@
+{
+  "source_id": "wang-bi",
+  "source_path": "sources/wang-bi-han-kangbo/text.md",
+  "source_sha256": "d3f0b661589554c1a52b24fc0ed1d5081586ba53b632c06f8f19136d24a2a9c6",
+  "source_normalized_lf_sha256": "5da80c723144a23a810a34994d43584249a04a33f31eb6414d396ce8dcce3915",
+  "pages_sha256": "a585f5a106f91eb85283360ecb300e3cfc1ec14d88d6455e6f7a09c87cdd6b96",
+  "coordinate_spec": "Absolute zero-based Unicode code-point offsets after CRLF to LF normalization. Offsets and coordinate pairs from/until are half-open. Line ranges are one-based inclusive. Spans omit delimiters of the selected external notes.",
+  "author_spec": "author null designates the anonymous canonical layer. 韓康伯 is the editorial attribution from 卷九 (4097), without individual local signatures. 王弼云 at 4427 is a named internal citation in that layer.",
+  "records": [
+    {
+      "key": "03:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71818,
+            71831
+          ],
+          "lines_1based_inclusive": [
+            4251,
+            4253
+          ],
+          "from": [
+            4251,
+            8
+          ],
+          "until": [
+            4253,
+            3
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 3,
+      "material": "commentary"
+    },
+    {
+      "key": "04:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71854,
+            71864
+          ],
+          "lines_1based_inclusive": [
+            4253,
+            4255
+          ],
+          "from": [
+            4253,
+            26
+          ],
+          "until": [
+            4255,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 4,
+      "material": "commentary"
+    },
+    {
+      "key": "05:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71878,
+            71885
+          ],
+          "lines_1based_inclusive": [
+            4257,
+            4257
+          ],
+          "from": [
+            4257,
+            4
+          ],
+          "until": [
+            4257,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 5,
+      "material": "commentary"
+    },
+    {
+      "key": "07:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71923,
+            71927
+          ],
+          "lines_1based_inclusive": [
+            4261,
+            4261
+          ],
+          "from": [
+            4261,
+            3
+          ],
+          "until": [
+            4261,
+            7
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 7,
+      "material": "commentary"
+    },
+    {
+      "key": "08:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71927,
+            71937
+          ],
+          "lines_1based_inclusive": [
+            4261,
+            4261
+          ],
+          "from": [
+            4261,
+            7
+          ],
+          "until": [
+            4261,
+            17
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            71960,
+            71964
+          ],
+          "lines_1based_inclusive": [
+            4263,
+            4263
+          ],
+          "from": [
+            4263,
+            22
+          ],
+          "until": [
+            4263,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 8,
+      "material": "commentary"
+    },
+    {
+      "key": "11:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72059,
+            72065
+          ],
+          "lines_1based_inclusive": [
+            4269,
+            4271
+          ],
+          "from": [
+            4269,
+            18
+          ],
+          "until": [
+            4271,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 11,
+      "material": "commentary"
+    },
+    {
+      "key": "18:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72188,
+            72194
+          ],
+          "lines_1based_inclusive": [
+            4281,
+            4283
+          ],
+          "from": [
+            4281,
+            14
+          ],
+          "until": [
+            4283,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 18,
+      "material": "commentary"
+    },
+    {
+      "key": "19:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72215,
+            72221
+          ],
+          "lines_1based_inclusive": [
+            4283,
+            4285
+          ],
+          "from": [
+            4283,
+            23
+          ],
+          "until": [
+            4285,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 19,
+      "material": "commentary"
+    },
+    {
+      "key": "21:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72257,
+            72263
+          ],
+          "lines_1based_inclusive": [
+            4287,
+            4289
+          ],
+          "from": [
+            4287,
+            22
+          ],
+          "until": [
+            4289,
+            3
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 21,
+      "material": "commentary"
+    },
+    {
+      "key": "22:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72276,
+            72282
+          ],
+          "lines_1based_inclusive": [
+            4289,
+            4291
+          ],
+          "from": [
+            4289,
+            16
+          ],
+          "until": [
+            4291,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 22,
+      "material": "commentary"
+    },
+    {
+      "key": "23:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72294,
+            72309
+          ],
+          "lines_1based_inclusive": [
+            4291,
+            4293
+          ],
+          "from": [
+            4291,
+            16
+          ],
+          "until": [
+            4293,
+            5
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72317,
+            72321
+          ],
+          "lines_1based_inclusive": [
+            4293,
+            4293
+          ],
+          "from": [
+            4293,
+            13
+          ],
+          "until": [
+            4293,
+            17
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 23,
+      "material": "commentary"
+    },
+    {
+      "key": "24:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72321,
+            72339
+          ],
+          "lines_1based_inclusive": [
+            4293,
+            4295
+          ],
+          "from": [
+            4293,
+            17
+          ],
+          "until": [
+            4295,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 24,
+      "related_keys": [
+        "23:hexagram"
+      ],
+      "material": "commentary"
+    },
+    {
+      "key": "27:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72378,
+            72384
+          ],
+          "lines_1based_inclusive": [
+            4299,
+            4301
+          ],
+          "from": [
+            4299,
+            14
+          ],
+          "until": [
+            4301,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 27,
+      "material": "commentary"
+    },
+    {
+      "key": "29:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72423,
+            72427
+          ],
+          "lines_1based_inclusive": [
+            4303,
+            4303
+          ],
+          "from": [
+            4303,
+            16
+          ],
+          "until": [
+            4303,
+            20
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 29,
+      "material": "commentary"
+    },
+    {
+      "key": "30:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72449,
+            72455
+          ],
+          "lines_1based_inclusive": [
+            4305,
+            4307
+          ],
+          "from": [
+            4305,
+            21
+          ],
+          "until": [
+            4307,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 30,
+      "material": "commentary"
+    },
+    {
+      "key": "32:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72703,
+            72707
+          ],
+          "lines_1based_inclusive": [
+            4323,
+            4323
+          ],
+          "from": [
+            4323,
+            8
+          ],
+          "until": [
+            4323,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 32,
+      "material": "commentary"
+    },
+    {
+      "key": "33:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72722,
+            72726
+          ],
+          "lines_1based_inclusive": [
+            4325,
+            4325
+          ],
+          "from": [
+            4325,
+            9
+          ],
+          "until": [
+            4325,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 33,
+      "material": "commentary"
+    },
+    {
+      "key": "35:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72833,
+            72837
+          ],
+          "lines_1based_inclusive": [
+            4331,
+            4331
+          ],
+          "from": [
+            4331,
+            17
+          ],
+          "until": [
+            4331,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 35,
+      "material": "commentary"
+    },
+    {
+      "key": "36:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72875,
+            72879
+          ],
+          "lines_1based_inclusive": [
+            4335,
+            4335
+          ],
+          "from": [
+            4335,
+            1
+          ],
+          "until": [
+            4335,
+            5
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 36,
+      "material": "commentary"
+    },
+    {
+      "key": "38:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72955,
+            72959
+          ],
+          "lines_1based_inclusive": [
+            4339,
+            4339
+          ],
+          "from": [
+            4339,
+            24
+          ],
+          "until": [
+            4339,
+            28
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 38,
+      "material": "commentary"
+    },
+    {
+      "key": "39:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72970,
+            72974
+          ],
+          "lines_1based_inclusive": [
+            4341,
+            4341
+          ],
+          "from": [
+            4341,
+            8
+          ],
+          "until": [
+            4341,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 39,
+      "material": "commentary"
+    },
+    {
+      "key": "40:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72986,
+            72990
+          ],
+          "lines_1based_inclusive": [
+            4343,
+            4343
+          ],
+          "from": [
+            4343,
+            6
+          ],
+          "until": [
+            4343,
+            10
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 40,
+      "material": "commentary"
+    },
+    {
+      "key": "43:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73038,
+            73042
+          ],
+          "lines_1based_inclusive": [
+            4347,
+            4347
+          ],
+          "from": [
+            4347,
+            22
+          ],
+          "until": [
+            4347,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 43,
+      "material": "commentary"
+    },
+    {
+      "key": "44:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73064,
+            73068
+          ],
+          "lines_1based_inclusive": [
+            4349,
+            4349
+          ],
+          "from": [
+            4349,
+            21
+          ],
+          "until": [
+            4349,
+            25
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 44,
+      "material": "commentary"
+    },
+    {
+      "key": "45:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73081,
+            73085
+          ],
+          "lines_1based_inclusive": [
+            4351,
+            4351
+          ],
+          "from": [
+            4351,
+            12
+          ],
+          "until": [
+            4351,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 45,
+      "material": "commentary"
+    },
+    {
+      "key": "46:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73085,
+            73094
+          ],
+          "lines_1based_inclusive": [
+            4351,
+            4353
+          ],
+          "from": [
+            4351,
+            16
+          ],
+          "until": [
+            4353,
+            7
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 46,
+      "material": "commentary"
+    },
+    {
+      "key": "50:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73151,
+            73157
+          ],
+          "lines_1based_inclusive": [
+            4359,
+            4359
+          ],
+          "from": [
+            4359,
+            1
+          ],
+          "until": [
+            4359,
+            7
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 50,
+      "material": "commentary"
+    },
+    {
+      "key": "51:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73218,
+            73222
+          ],
+          "lines_1based_inclusive": [
+            4363,
+            4363
+          ],
+          "from": [
+            4363,
+            5
+          ],
+          "until": [
+            4363,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 51,
+      "material": "commentary"
+    },
+    {
+      "key": "52:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73237,
+            73241
+          ],
+          "lines_1based_inclusive": [
+            4365,
+            4365
+          ],
+          "from": [
+            4365,
+            6
+          ],
+          "until": [
+            4365,
+            10
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 52,
+      "material": "commentary"
+    },
+    {
+      "key": "53:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73254,
+            73258
+          ],
+          "lines_1based_inclusive": [
+            4367,
+            4367
+          ],
+          "from": [
+            4367,
+            5
+          ],
+          "until": [
+            4367,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 53,
+      "material": "commentary"
+    },
+    {
+      "key": "55:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73282,
+            73288
+          ],
+          "lines_1based_inclusive": [
+            4369,
+            4371
+          ],
+          "from": [
+            4369,
+            15
+          ],
+          "until": [
+            4371,
+            3
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 55,
+      "material": "commentary"
+    },
+    {
+      "key": "57:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73326,
+            73330
+          ],
+          "lines_1based_inclusive": [
+            4373,
+            4373
+          ],
+          "from": [
+            4373,
+            23
+          ],
+          "until": [
+            4373,
+            27
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 57,
+      "material": "commentary"
+    },
+    {
+      "key": "58:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73342,
+            73346
+          ],
+          "lines_1based_inclusive": [
+            4375,
+            4375
+          ],
+          "from": [
+            4375,
+            11
+          ],
+          "until": [
+            4375,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 58,
+      "material": "commentary"
+    },
+    {
+      "key": "59:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73369,
+            73373
+          ],
+          "lines_1based_inclusive": [
+            4377,
+            4377
+          ],
+          "from": [
+            4377,
+            20
+          ],
+          "until": [
+            4377,
+            24
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 59,
+      "material": "commentary"
+    },
+    {
+      "key": "03:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71832,
+            71844
+          ],
+          "lines_1based_inclusive": [
+            4253,
+            4253
+          ],
+          "from": [
+            4253,
+            4
+          ],
+          "until": [
+            4253,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 3,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "03:judgment"
+      ],
+      "mapping_note": "Explains nascent things by the first joining of firm and yielding, echoing 彖曰屯剛柔始交.",
+      "material": "commentary",
+      "preceding_outer_context": "盈天地之間者唯萬物故受之以屯屯者盈也屯者物之始生也"
+    },
+    {
+      "key": "08:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71940,
+            71959
+          ],
+          "lines_1based_inclusive": [
+            4263,
+            4263
+          ],
+          "from": [
+            4263,
+            2
+          ],
+          "until": [
+            4263,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 8,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains why mutual association quells dispute.",
+      "material": "commentary",
+      "preceding_outer_context": "訟訟必有衆起故受之以師師者衆也衆必有所比故受之以比"
+    },
+    {
+      "key": "09:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71978,
+            72006
+          ],
+          "lines_1based_inclusive": [
+            4265,
+            4265
+          ],
+          "from": [
+            4265,
+            8
+          ],
+          "until": [
+            4265,
+            36
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 9,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "08:hexagram"
+      ],
+      "mapping_note": "The explicitly limited reach of 比 is the premise for a small rather than great accumulation.",
+      "material": "commentary",
+      "preceding_outer_context": "衆必有所比故受之以比比者比也比必有所畜故受之以小畜"
+    },
+    {
+      "key": "10:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72021,
+            72039
+          ],
+          "lines_1based_inclusive": [
+            4267,
+            4267
+          ],
+          "from": [
+            4267,
+            12
+          ],
+          "until": [
+            4267,
+            30
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72043,
+            72047
+          ],
+          "lines_1based_inclusive": [
+            4269,
+            4269
+          ],
+          "from": [
+            4269,
+            2
+          ],
+          "until": [
+            4269,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 10,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Distinguishes ritual propriety as a means of putting resources to use.",
+      "material": "commentary",
+      "preceding_outer_context": "者比也比必有所畜故受之以小畜物畜然後有禮故受之以履"
+    },
+    {
+      "key": "13:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72091,
+            72109
+          ],
+          "lines_1based_inclusive": [
+            4273,
+            4273
+          ],
+          "from": [
+            4273,
+            10
+          ],
+          "until": [
+            4273,
+            28
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 13,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "13:line:1"
+      ],
+      "mapping_note": "The gloss explains 同人 as agreement of intentions and quotes 出門同人.",
+      "material": "commentary",
+      "preceding_outer_context": "通也物不可以終通故受之以否物不可以終否故受之以同人"
+    },
+    {
+      "key": "17:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72159,
+            72167
+          ],
+          "lines_1based_inclusive": [
+            4279,
+            4279
+          ],
+          "from": [
+            4279,
+            10
+          ],
+          "until": [
+            4279,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 17,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "16:judgment"
+      ],
+      "mapping_note": "The primary target is following 隨, prior to the title. 順以動 quotes the 豫 彖 and supplies the conduct that others follow.",
+      "material": "commentary",
+      "preceding_outer_context": "不可以盈故受之以謙有大而能謙必豫故受之以豫豫必有隨"
+    },
+    {
+      "key": "22:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72283,
+            72293
+          ],
+          "lines_1based_inclusive": [
+            4291,
+            4291
+          ],
+          "from": [
+            4291,
+            5
+          ],
+          "until": [
+            4291,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 22,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Identifies the function of adornment as cultivating the external form after joining.",
+      "material": "commentary",
+      "preceding_outer_context": "之以噬嗑嗑者合也物不可以苟合而已故受之以賁賁者飾也"
+    },
+    {
+      "key": "28:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72397,
+            72405
+          ],
+          "lines_1based_inclusive": [
+            4301,
+            4301
+          ],
+          "from": [
+            4301,
+            15
+          ],
+          "until": [
+            4301,
+            23
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72409,
+            72411
+          ],
+          "lines_1based_inclusive": [
+            4303,
+            4303
+          ],
+          "from": [
+            4303,
+            2
+          ],
+          "until": [
+            4303,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 28,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains excess through the consequence of excessive nourishment.",
+      "material": "commentary",
+      "preceding_outer_context": "然後可飬故受之以頥頥者飬也不飬則不可動故受之以大過"
+    },
+    {
+      "key": "29:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72430,
+            72438
+          ],
+          "lines_1based_inclusive": [
+            4305,
+            4305
+          ],
+          "from": [
+            4305,
+            2
+          ],
+          "until": [
+            4305,
+            10
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 29,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains what it means to fall into 坎 by excessive persistence.",
+      "material": "commentary",
+      "preceding_outer_context": "則不可動故受之以大過物不可以終過故受之以坎坎者䧟也"
+    },
+    {
+      "key": "30:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72456,
+            72467
+          ],
+          "lines_1based_inclusive": [
+            4307,
+            4307
+          ],
+          "from": [
+            4307,
+            3
+          ],
+          "until": [
+            4307,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 30,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "At an extreme of entrapment, things return to what they adhere to.",
+      "material": "commentary",
+      "preceding_outer_context": "終過故受之以坎坎者䧟也䧟必有所麗故受之以離離者麗也"
+    },
+    {
+      "key": "31:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72535,
+            72553
+          ],
+          "lines_1based_inclusive": [
+            4315,
+            4315
+          ],
+          "from": [
+            4315,
+            12
+          ],
+          "until": [
+            4315,
+            30
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72557,
+            72605
+          ],
+          "lines_1based_inclusive": [
+            4317,
+            4317
+          ],
+          "from": [
+            4317,
+            2
+          ],
+          "until": [
+            4317,
+            50
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72609,
+            72657
+          ],
+          "lines_1based_inclusive": [
+            4319,
+            4319
+          ],
+          "from": [
+            4319,
+            2
+          ],
+          "until": [
+            4319,
+            50
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72661,
+            72685
+          ],
+          "lines_1based_inclusive": [
+            4321,
+            4321
+          ],
+          "from": [
+            4321,
+            2
+          ],
+          "until": [
+            4321,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 31,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "31:judgment"
+      ],
+      "mapping_note": "Keep the entire gloss. Its opening identifies 咸 and contrasts 柔上 and 剛下, echoing the judgment commentary, before discussing marriage and criticizing a division of the canon. 離 and the boundary titles remain contextual mentions.",
+      "material": "commentary",
+      "preceding_outer_context": "父子然後有君臣有君臣然後有上下有上下然後禮義有所錯"
+    },
+    {
+      "key": "33:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72727,
+            72739
+          ],
+          "lines_1based_inclusive": [
+            4325,
+            4325
+          ],
+          "from": [
+            4325,
+            14
+          ],
+          "until": [
+            4325,
+            26
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72743,
+            72758
+          ],
+          "lines_1based_inclusive": [
+            4327,
+            4327
+          ],
+          "from": [
+            4327,
+            2
+          ],
+          "until": [
+            4327,
+            17
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 33,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "32:hexagram"
+      ],
+      "mapping_note": "Explains both constancy in marriage 恆 and knowing the moment to retreat 遯.",
+      "material": "commentary",
+      "preceding_outer_context": "受之以𢘆𢘆者久也物不可以久居其所故受之以遯遯者退也"
+    },
+    {
+      "key": "33:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72766,
+            72780
+          ],
+          "lines_1based_inclusive": [
+            4327,
+            4327
+          ],
+          "from": [
+            4327,
+            25
+          ],
+          "until": [
+            4327,
+            39
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72784,
+            72795
+          ],
+          "lines_1based_inclusive": [
+            4329,
+            4329
+          ],
+          "from": [
+            4329,
+            2
+          ],
+          "until": [
+            4329,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 33,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "33:judgment"
+      ],
+      "mapping_note": "Quotes 大象 and explains 遯亨 in terms of avoiding the growth of petty men.",
+      "material": "commentary",
+      "preceding_outer_context": "久也物不可以久居其所故受之以遯遯者退也物不可以終遯"
+    },
+    {
+      "key": "34:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72803,
+            72811
+          ],
+          "lines_1based_inclusive": [
+            4329,
+            4329
+          ],
+          "from": [
+            4329,
+            21
+          ],
+          "until": [
+            4329,
+            29
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 34,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Gives concrete meaning to strength as expanding yang and the success of the noble person.",
+      "material": "commentary",
+      "preceding_outer_context": "久居其所故受之以遯遯者退也物不可以終遯故受之以大壯"
+    },
+    {
+      "key": "35:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72826,
+            72832
+          ],
+          "lines_1based_inclusive": [
+            4331,
+            4331
+          ],
+          "from": [
+            4331,
+            10
+          ],
+          "until": [
+            4331,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 35,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Defines the vehicle of advancement as the yielding.",
+      "material": "commentary",
+      "preceding_outer_context": "退也物不可以終遯故受之以大壯物不可以終壯故受之以𣈆"
+    },
+    {
+      "key": "35:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72838,
+            72844
+          ],
+          "lines_1based_inclusive": [
+            4331,
+            4331
+          ],
+          "from": [
+            4331,
+            22
+          ],
+          "until": [
+            4331,
+            28
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72848,
+            72851
+          ],
+          "lines_1based_inclusive": [
+            4333,
+            4333
+          ],
+          "from": [
+            4333,
+            2
+          ],
+          "until": [
+            4333,
+            5
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 35,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Affirms the character of soft advancement.",
+      "material": "commentary",
+      "preceding_outer_context": "可以終遯故受之以大壯物不可以終壯故受之以𣈆𣈆者進也"
+    },
+    {
+      "key": "36:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72864,
+            72872
+          ],
+          "lines_1based_inclusive": [
+            4333,
+            4333
+          ],
+          "from": [
+            4333,
+            18
+          ],
+          "until": [
+            4333,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 36,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Illumination at a maximum inevitably wanes. This is the illustration of 明夷, with borrowed wording from 豐 彖.",
+      "material": "commentary",
+      "preceding_outer_context": "不可以終壯故受之以𣈆𣈆者進也進必有所傷故受之以明夷"
+    },
+    {
+      "key": "37:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72896,
+            72904
+          ],
+          "lines_1based_inclusive": [
+            4337,
+            4337
+          ],
+          "from": [
+            4337,
+            4
+          ],
+          "until": [
+            4337,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 37,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Outward harm supplies the occasion to cultivate the household from within.",
+      "material": "commentary",
+      "preceding_outer_context": "傷故受之以明夷夷者傷也傷於外者必反於家故受之以家人"
+    },
+    {
+      "key": "37:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72911,
+            72929
+          ],
+          "lines_1based_inclusive": [
+            4337,
+            4337
+          ],
+          "from": [
+            4337,
+            19
+          ],
+          "until": [
+            4337,
+            37
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72933,
+            72949
+          ],
+          "lines_1based_inclusive": [
+            4339,
+            4339
+          ],
+          "from": [
+            4339,
+            2
+          ],
+          "until": [
+            4339,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 37,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Describes strictness and respect in 家人 and their possible excess.",
+      "material": "commentary",
+      "preceding_outer_context": "明夷夷者傷也傷於外者必反於家故受之以家人家道窮必乖"
+    },
+    {
+      "key": "48:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73133,
+            73143
+          ],
+          "lines_1based_inclusive": [
+            4357,
+            4357
+          ],
+          "from": [
+            4357,
+            10
+          ],
+          "until": [
+            4357,
+            20
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 48,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains the concrete need to renew a well with time. 革 is the action used in explanation.",
+      "material": "commentary",
+      "preceding_outer_context": "必困故受之以困困乎上者必反下故受之以井井道不可不革"
+    },
+    {
+      "key": "50:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73163,
+            73177
+          ],
+          "lines_1based_inclusive": [
+            4359,
+            4359
+          ],
+          "from": [
+            4359,
+            13
+          ],
+          "until": [
+            4359,
+            27
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73181,
+            73203
+          ],
+          "lines_1based_inclusive": [
+            4361,
+            4361
+          ],
+          "from": [
+            4361,
+            2
+          ],
+          "until": [
+            4361,
+            24
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 50,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "49:hexagram"
+      ],
+      "mapping_note": "A single interpretation links removal of the old 革 with the Ding as the vessel that maintains the new.",
+      "material": "commentary",
+      "preceding_outer_context": "之以井井道不可不革故受之以革革物者莫若𪔂故受之以𪔂"
+    },
+    {
+      "key": "57:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73313,
+            73325
+          ],
+          "lines_1based_inclusive": [
+            4373,
+            4373
+          ],
+          "from": [
+            4373,
+            10
+          ],
+          "until": [
+            4373,
+            22
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 57,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains 巽 as the means of gaining entry or shelter.",
+      "material": "commentary",
+      "preceding_outer_context": "者大也窮大者必失其居故受之以旅旅而无所容故受之以巽"
+    },
+    {
+      "key": "59:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73374,
+            73376
+          ],
+          "lines_1based_inclusive": [
+            4377,
+            4377
+          ],
+          "from": [
+            4377,
+            25
+          ],
+          "until": [
+            4377,
+            27
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73380,
+            73400
+          ],
+          "lines_1based_inclusive": [
+            4379,
+            4379
+          ],
+          "from": [
+            4379,
+            2
+          ],
+          "until": [
+            4379,
+            22
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 59,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Analyses dispersion from free circulation through unchecked divergence.",
+      "material": "commentary",
+      "preceding_outer_context": "說之故受之以兊兊者說也說而後散之故受之以渙渙者離也"
+    },
+    {
+      "key": "60:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73415,
+            73431
+          ],
+          "lines_1based_inclusive": [
+            4381,
+            4381
+          ],
+          "from": [
+            4381,
+            4
+          ],
+          "until": [
+            4381,
+            20
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 60,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Articulates the specific purpose of 節 as a limit everybody can keep.",
+      "material": "commentary",
+      "preceding_outer_context": "說而後散之故受之以渙渙者離也物不可以終離故受之以節"
+    },
+    {
+      "key": "61:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73445,
+            73458
+          ],
+          "lines_1based_inclusive": [
+            4383,
+            4383
+          ],
+          "from": [
+            4383,
+            3
+          ],
+          "until": [
+            4383,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 61,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Defines 中孚 through keeping restraints in trust.",
+      "material": "commentary",
+      "preceding_outer_context": "渙者離也物不可以終離故受之以節節而信之故受之以中孚"
+    },
+    {
+      "key": "62:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73475,
+            73497
+          ],
+          "lines_1based_inclusive": [
+            4385,
+            4385
+          ],
+          "from": [
+            4385,
+            5
+          ],
+          "until": [
+            4385,
+            27
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 62,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains a modest excess of trust despite the loss of more general rectitude.",
+      "material": "commentary",
+      "preceding_outer_context": "以節節而信之故受之以中孚有其信者必行之故受之以小過"
+    },
+    {
+      "key": "62:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73507,
+            73525
+          ],
+          "lines_1based_inclusive": [
+            4387,
+            4387
+          ],
+          "from": [
+            4387,
+            2
+          ],
+          "until": [
+            4387,
+            20
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 62,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Restates distinctive ritual conduct of the 小過 大象 with original wording 禮過乎儉. Accomplishment leads into 既濟 but remains the result of that conduct.",
+      "material": "commentary",
+      "preceding_outer_context": "故受之以中孚有其信者必行之故受之以小過有過物者必濟"
+    },
+    {
+      "key": "64:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73548,
+            73568
+          ],
+          "lines_1based_inclusive": [
+            4389,
+            4389
+          ],
+          "from": [
+            4389,
+            11
+          ],
+          "until": [
+            4389,
+            31
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73572,
+            73583
+          ],
+          "lines_1based_inclusive": [
+            4391,
+            4391
+          ],
+          "from": [
+            4391,
+            2
+          ],
+          "until": [
+            4391,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 64,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains 未濟 through the danger of exhausting efforts and means.",
+      "material": "commentary",
+      "preceding_outer_context": "有過物者必濟故受之以旣濟物不可窮也故受之以未濟終焉"
+    },
+    {
+      "key": "01:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73619,
+            73621
+          ],
+          "lines_1based_inclusive": [
+            4395,
+            4395
+          ],
+          "from": [
+            4395,
+            1
+          ],
+          "until": [
+            4395,
+            3
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 1,
+      "material": "commentary"
+    },
+    {
+      "key": "02:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73621,
+            73623
+          ],
+          "lines_1based_inclusive": [
+            4395,
+            4395
+          ],
+          "from": [
+            4395,
+            3
+          ],
+          "until": [
+            4395,
+            5
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 2,
+      "material": "commentary"
+    },
+    {
+      "key": "08:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73623,
+            73625
+          ],
+          "lines_1based_inclusive": [
+            4395,
+            4395
+          ],
+          "from": [
+            4395,
+            5
+          ],
+          "until": [
+            4395,
+            7
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 8,
+      "material": "commentary"
+    },
+    {
+      "key": "07:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73625,
+            73627
+          ],
+          "lines_1based_inclusive": [
+            4395,
+            4395
+          ],
+          "from": [
+            4395,
+            7
+          ],
+          "until": [
+            4395,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 7,
+      "material": "commentary"
+    },
+    {
+      "key": "19:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73637,
+            73647
+          ],
+          "lines_1based_inclusive": [
+            4395,
+            4397
+          ],
+          "from": [
+            4395,
+            19
+          ],
+          "until": [
+            4397,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 19,
+      "related_keys": [
+        "20:hexagram"
+      ],
+      "material": "commentary"
+    },
+    {
+      "key": "03:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73663,
+            73670
+          ],
+          "lines_1based_inclusive": [
+            4397,
+            4397
+          ],
+          "from": [
+            4397,
+            20
+          ],
+          "until": [
+            4397,
+            27
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 3,
+      "material": "commentary"
+    },
+    {
+      "key": "04:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73698,
+            73702
+          ],
+          "lines_1based_inclusive": [
+            4399,
+            4399
+          ],
+          "from": [
+            4399,
+            19
+          ],
+          "until": [
+            4399,
+            23
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 4,
+      "material": "commentary"
+    },
+    {
+      "key": "51:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73725,
+            73728
+          ],
+          "lines_1based_inclusive": [
+            4401,
+            4401
+          ],
+          "from": [
+            4401,
+            1
+          ],
+          "until": [
+            4401,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 51,
+      "material": "commentary"
+    },
+    {
+      "key": "52:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73728,
+            73731
+          ],
+          "lines_1based_inclusive": [
+            4401,
+            4401
+          ],
+          "from": [
+            4401,
+            4
+          ],
+          "until": [
+            4401,
+            7
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 52,
+      "material": "commentary"
+    },
+    {
+      "key": "41:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73731,
+            73738
+          ],
+          "lines_1based_inclusive": [
+            4401,
+            4401
+          ],
+          "from": [
+            4401,
+            7
+          ],
+          "until": [
+            4401,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 41,
+      "related_keys": [
+        "42:hexagram"
+      ],
+      "material": "commentary"
+    },
+    {
+      "key": "26:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73750,
+            73754
+          ],
+          "lines_1based_inclusive": [
+            4403,
+            4403
+          ],
+          "from": [
+            4403,
+            1
+          ],
+          "until": [
+            4403,
+            5
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 26,
+      "material": "commentary"
+    },
+    {
+      "key": "25:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73764,
+            73768
+          ],
+          "lines_1based_inclusive": [
+            4403,
+            4403
+          ],
+          "from": [
+            4403,
+            15
+          ],
+          "until": [
+            4403,
+            19
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 25,
+      "material": "commentary"
+    },
+    {
+      "key": "45:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73778,
+            73780
+          ],
+          "lines_1based_inclusive": [
+            4403,
+            4403
+          ],
+          "from": [
+            4403,
+            29
+          ],
+          "until": [
+            4403,
+            31
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 45,
+      "material": "commentary"
+    },
+    {
+      "key": "46:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73782,
+            73787
+          ],
+          "lines_1based_inclusive": [
+            4405,
+            4405
+          ],
+          "from": [
+            4405,
+            1
+          ],
+          "until": [
+            4405,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 46,
+      "material": "commentary"
+    },
+    {
+      "key": "15:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73800,
+            73802
+          ],
+          "lines_1based_inclusive": [
+            4405,
+            4405
+          ],
+          "from": [
+            4405,
+            19
+          ],
+          "until": [
+            4405,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 15,
+      "material": "commentary"
+    },
+    {
+      "key": "16:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73802,
+            73806
+          ],
+          "lines_1based_inclusive": [
+            4405,
+            4405
+          ],
+          "from": [
+            4405,
+            21
+          ],
+          "until": [
+            4405,
+            25
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 16,
+      "material": "commentary"
+    },
+    {
+      "key": "21:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73818,
+            73822
+          ],
+          "lines_1based_inclusive": [
+            4407,
+            4407
+          ],
+          "from": [
+            4407,
+            5
+          ],
+          "until": [
+            4407,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 21,
+      "material": "commentary"
+    },
+    {
+      "key": "22:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73822,
+            73826
+          ],
+          "lines_1based_inclusive": [
+            4407,
+            4407
+          ],
+          "from": [
+            4407,
+            9
+          ],
+          "until": [
+            4407,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 22,
+      "material": "commentary"
+    },
+    {
+      "key": "58:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73836,
+            73838
+          ],
+          "lines_1based_inclusive": [
+            4407,
+            4407
+          ],
+          "from": [
+            4407,
+            23
+          ],
+          "until": [
+            4407,
+            25
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 58,
+      "material": "commentary"
+    },
+    {
+      "key": "57:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73838,
+            73844
+          ],
+          "lines_1based_inclusive": [
+            4407,
+            4409
+          ],
+          "from": [
+            4407,
+            25
+          ],
+          "until": [
+            4409,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 57,
+      "material": "commentary"
+    },
+    {
+      "key": "17:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73854,
+            73858
+          ],
+          "lines_1based_inclusive": [
+            4409,
+            4409
+          ],
+          "from": [
+            4409,
+            12
+          ],
+          "until": [
+            4409,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 17,
+      "material": "commentary"
+    },
+    {
+      "key": "18:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73858,
+            73862
+          ],
+          "lines_1based_inclusive": [
+            4409,
+            4409
+          ],
+          "from": [
+            4409,
+            16
+          ],
+          "until": [
+            4409,
+            20
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 18,
+      "material": "commentary"
+    },
+    {
+      "key": "23:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73897,
+            73900
+          ],
+          "lines_1based_inclusive": [
+            4411,
+            4411
+          ],
+          "from": [
+            4411,
+            20
+          ],
+          "until": [
+            4411,
+            23
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 23,
+      "material": "commentary"
+    },
+    {
+      "key": "24:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73908,
+            73911
+          ],
+          "lines_1based_inclusive": [
+            4411,
+            4411
+          ],
+          "from": [
+            4411,
+            31
+          ],
+          "until": [
+            4411,
+            34
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 24,
+      "material": "commentary"
+    },
+    {
+      "key": "35:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73911,
+            73916
+          ],
+          "lines_1based_inclusive": [
+            4411,
+            4413
+          ],
+          "from": [
+            4411,
+            34
+          ],
+          "until": [
+            4413,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 35,
+      "material": "commentary"
+    },
+    {
+      "key": "36:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73916,
+            73920
+          ],
+          "lines_1based_inclusive": [
+            4413,
+            4413
+          ],
+          "from": [
+            4413,
+            2
+          ],
+          "until": [
+            4413,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 36,
+      "material": "commentary"
+    },
+    {
+      "key": "48:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73925,
+            73927
+          ],
+          "lines_1based_inclusive": [
+            4413,
+            4413
+          ],
+          "from": [
+            4413,
+            11
+          ],
+          "until": [
+            4413,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 48,
+      "material": "commentary"
+    },
+    {
+      "key": "47:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73927,
+            73932
+          ],
+          "lines_1based_inclusive": [
+            4413,
+            4413
+          ],
+          "from": [
+            4413,
+            13
+          ],
+          "until": [
+            4413,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 47,
+      "material": "commentary"
+    },
+    {
+      "key": "31:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73955,
+            73958
+          ],
+          "lines_1based_inclusive": [
+            4415,
+            4415
+          ],
+          "from": [
+            4415,
+            12
+          ],
+          "until": [
+            4415,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 31,
+      "material": "commentary"
+    },
+    {
+      "key": "32:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73968,
+            73971
+          ],
+          "lines_1based_inclusive": [
+            4415,
+            4415
+          ],
+          "from": [
+            4415,
+            25
+          ],
+          "until": [
+            4415,
+            28
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 32,
+      "material": "commentary"
+    },
+    {
+      "key": "59:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73971,
+            73974
+          ],
+          "lines_1based_inclusive": [
+            4415,
+            4415
+          ],
+          "from": [
+            4415,
+            28
+          ],
+          "until": [
+            4415,
+            31
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 59,
+      "material": "commentary"
+    },
+    {
+      "key": "60:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73974,
+            73979
+          ],
+          "lines_1based_inclusive": [
+            4415,
+            4417
+          ],
+          "from": [
+            4415,
+            31
+          ],
+          "until": [
+            4417,
+            3
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 60,
+      "material": "commentary"
+    },
+    {
+      "key": "40:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73979,
+            73982
+          ],
+          "lines_1based_inclusive": [
+            4417,
+            4417
+          ],
+          "from": [
+            4417,
+            3
+          ],
+          "until": [
+            4417,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 40,
+      "material": "commentary"
+    },
+    {
+      "key": "39:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73982,
+            73985
+          ],
+          "lines_1based_inclusive": [
+            4417,
+            4417
+          ],
+          "from": [
+            4417,
+            6
+          ],
+          "until": [
+            4417,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 39,
+      "material": "commentary"
+    },
+    {
+      "key": "38:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73985,
+            73988
+          ],
+          "lines_1based_inclusive": [
+            4417,
+            4417
+          ],
+          "from": [
+            4417,
+            9
+          ],
+          "until": [
+            4417,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 38,
+      "material": "commentary"
+    },
+    {
+      "key": "37:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73994,
+            73998
+          ],
+          "lines_1based_inclusive": [
+            4417,
+            4417
+          ],
+          "from": [
+            4417,
+            18
+          ],
+          "until": [
+            4417,
+            22
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 37,
+      "material": "commentary"
+    },
+    {
+      "key": "12:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74000,
+            74006
+          ],
+          "lines_1based_inclusive": [
+            4419,
+            4419
+          ],
+          "from": [
+            4419,
+            1
+          ],
+          "until": [
+            4419,
+            7
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 12,
+      "related_keys": [
+        "11:hexagram"
+      ],
+      "material": "commentary"
+    },
+    {
+      "key": "34:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74006,
+            74010
+          ],
+          "lines_1based_inclusive": [
+            4419,
+            4419
+          ],
+          "from": [
+            4419,
+            7
+          ],
+          "until": [
+            4419,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 34,
+      "material": "commentary"
+    },
+    {
+      "key": "33:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74010,
+            74014
+          ],
+          "lines_1based_inclusive": [
+            4419,
+            4419
+          ],
+          "from": [
+            4419,
+            11
+          ],
+          "until": [
+            4419,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 33,
+      "material": "commentary"
+    },
+    {
+      "key": "14:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74033,
+            74037
+          ],
+          "lines_1based_inclusive": [
+            4421,
+            4421
+          ],
+          "from": [
+            4421,
+            10
+          ],
+          "until": [
+            4421,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 14,
+      "material": "commentary"
+    },
+    {
+      "key": "13:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74037,
+            74041
+          ],
+          "lines_1based_inclusive": [
+            4421,
+            4421
+          ],
+          "from": [
+            4421,
+            14
+          ],
+          "until": [
+            4421,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 13,
+      "material": "commentary"
+    },
+    {
+      "key": "49:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74041,
+            74045
+          ],
+          "lines_1based_inclusive": [
+            4421,
+            4421
+          ],
+          "from": [
+            4421,
+            18
+          ],
+          "until": [
+            4421,
+            22
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 49,
+      "material": "commentary"
+    },
+    {
+      "key": "50:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74045,
+            74051
+          ],
+          "lines_1based_inclusive": [
+            4421,
+            4423
+          ],
+          "from": [
+            4421,
+            22
+          ],
+          "until": [
+            4423,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 50,
+      "material": "commentary"
+    },
+    {
+      "key": "62:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74051,
+            74055
+          ],
+          "lines_1based_inclusive": [
+            4423,
+            4423
+          ],
+          "from": [
+            4423,
+            4
+          ],
+          "until": [
+            4423,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 62,
+      "material": "commentary"
+    },
+    {
+      "key": "61:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74055,
+            74059
+          ],
+          "lines_1based_inclusive": [
+            4423,
+            4423
+          ],
+          "from": [
+            4423,
+            8
+          ],
+          "until": [
+            4423,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 61,
+      "material": "commentary"
+    },
+    {
+      "key": "55:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74059,
+            74063
+          ],
+          "lines_1based_inclusive": [
+            4423,
+            4423
+          ],
+          "from": [
+            4423,
+            12
+          ],
+          "until": [
+            4423,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 55,
+      "material": "commentary"
+    },
+    {
+      "key": "56:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74084,
+            74088
+          ],
+          "lines_1based_inclusive": [
+            4425,
+            4425
+          ],
+          "from": [
+            4425,
+            16
+          ],
+          "until": [
+            4425,
+            20
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 56,
+      "material": "commentary"
+    },
+    {
+      "key": "30:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74096,
+            74104
+          ],
+          "lines_1based_inclusive": [
+            4425,
+            4427
+          ],
+          "from": [
+            4425,
+            28
+          ],
+          "until": [
+            4427,
+            2
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 30,
+      "related_keys": [
+        "29:hexagram"
+      ],
+      "material": "commentary"
+    },
+    {
+      "key": "09:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74112,
+            74116
+          ],
+          "lines_1based_inclusive": [
+            4427,
+            4427
+          ],
+          "from": [
+            4427,
+            10
+          ],
+          "until": [
+            4427,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 9,
+      "material": "commentary"
+    },
+    {
+      "key": "10:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74124,
+            74128
+          ],
+          "lines_1based_inclusive": [
+            4427,
+            4427
+          ],
+          "from": [
+            4427,
+            22
+          ],
+          "until": [
+            4427,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 10,
+      "material": "commentary"
+    },
+    {
+      "key": "05:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74150,
+            74154
+          ],
+          "lines_1based_inclusive": [
+            4429,
+            4429
+          ],
+          "from": [
+            4429,
+            9
+          ],
+          "until": [
+            4429,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 5,
+      "material": "commentary"
+    },
+    {
+      "key": "06:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74161,
+            74165
+          ],
+          "lines_1based_inclusive": [
+            4429,
+            4429
+          ],
+          "from": [
+            4429,
+            20
+          ],
+          "until": [
+            4429,
+            24
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 6,
+      "material": "commentary"
+    },
+    {
+      "key": "28:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74165,
+            74169
+          ],
+          "lines_1based_inclusive": [
+            4429,
+            4429
+          ],
+          "from": [
+            4429,
+            24
+          ],
+          "until": [
+            4429,
+            28
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 28,
+      "material": "commentary"
+    },
+    {
+      "key": "44:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74177,
+            74184
+          ],
+          "lines_1based_inclusive": [
+            4431,
+            4431
+          ],
+          "from": [
+            4431,
+            7
+          ],
+          "until": [
+            4431,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 44,
+      "material": "commentary"
+    },
+    {
+      "key": "53:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74184,
+            74191
+          ],
+          "lines_1based_inclusive": [
+            4431,
+            4431
+          ],
+          "from": [
+            4431,
+            14
+          ],
+          "until": [
+            4431,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 53,
+      "material": "commentary"
+    },
+    {
+      "key": "27:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74199,
+            74203
+          ],
+          "lines_1based_inclusive": [
+            4433,
+            4433
+          ],
+          "from": [
+            4433,
+            7
+          ],
+          "until": [
+            4433,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 27,
+      "material": "commentary"
+    },
+    {
+      "key": "63:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74203,
+            74207
+          ],
+          "lines_1based_inclusive": [
+            4433,
+            4433
+          ],
+          "from": [
+            4433,
+            11
+          ],
+          "until": [
+            4433,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 63,
+      "material": "commentary"
+    },
+    {
+      "key": "54:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74207,
+            74213
+          ],
+          "lines_1based_inclusive": [
+            4433,
+            4433
+          ],
+          "from": [
+            4433,
+            15
+          ],
+          "until": [
+            4433,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 54,
+      "material": "commentary"
+    },
+    {
+      "key": "64:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74223,
+            74229
+          ],
+          "lines_1based_inclusive": [
+            4435,
+            4435
+          ],
+          "from": [
+            4435,
+            9
+          ],
+          "until": [
+            4435,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 64,
+      "material": "commentary"
+    },
+    {
+      "key": "43:hexagram",
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74243,
+            74261
+          ],
+          "lines_1based_inclusive": [
+            4435,
+            4437
+          ],
+          "from": [
+            4435,
+            29
+          ],
+          "until": [
+            4437,
+            13
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 43,
+      "material": "commentary"
+    },
+    {
+      "key": "08:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73628,
+            73636
+          ],
+          "lines_1based_inclusive": [
+            4395,
+            4395
+          ],
+          "from": [
+            4395,
+            10
+          ],
+          "until": [
+            4395,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 8,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "07:hexagram"
+      ],
+      "mapping_note": "One balanced gloss explains both the joy of association and the sorrow of mobilizing a multitude.",
+      "material": "commentary",
+      "preceding_outer_context": "周易雜卦第十一乾剛坤柔比樂師憂"
+    },
+    {
+      "key": "19:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73648,
+            73662
+          ],
+          "lines_1based_inclusive": [
+            4397,
+            4397
+          ],
+          "from": [
+            4397,
+            5
+          ],
+          "until": [
+            4397,
+            19
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 19,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "20:hexagram"
+      ],
+      "mapping_note": "The contrast of myself approaching others versus others approaching me explains 與 and 求 as a pair.",
+      "material": "commentary",
+      "preceding_outer_context": "周易雜卦第十一乾剛坤柔比樂師憂臨觀之義或與或求"
+    },
+    {
+      "key": "03:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73671,
+            73677
+          ],
+          "lines_1based_inclusive": [
+            4397,
+            4397
+          ],
+          "from": [
+            4397,
+            28
+          ],
+          "until": [
+            4397,
+            34
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73681,
+            73697
+          ],
+          "lines_1based_inclusive": [
+            4399,
+            4399
+          ],
+          "from": [
+            4399,
+            2
+          ],
+          "until": [
+            4399,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 3,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "03:judgment",
+        "03:line:1"
+      ],
+      "mapping_note": "Directly cites the judgment and references 磐桓利貞 in the first line.",
+      "material": "commentary",
+      "preceding_outer_context": "十一乾剛坤柔比樂師憂臨觀之義或與或求屯見而不失其居"
+    },
+    {
+      "key": "04:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73703,
+            73722
+          ],
+          "lines_1based_inclusive": [
+            4399,
+            4399
+          ],
+          "from": [
+            4399,
+            24
+          ],
+          "until": [
+            4399,
+            43
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 4,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains the resolving of uncertainty beyond mere listing of nouns.",
+      "material": "commentary",
+      "preceding_outer_context": "坤柔比樂師憂臨觀之義或與或求屯見而不失其居𫎇雜而著"
+    },
+    {
+      "key": "41:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73739,
+            73747
+          ],
+          "lines_1based_inclusive": [
+            4401,
+            4401
+          ],
+          "from": [
+            4401,
+            15
+          ],
+          "until": [
+            4401,
+            23
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 41,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "42:hexagram"
+      ],
+      "mapping_note": "Reciprocal decrease and increase form a single explanation.",
+      "material": "commentary",
+      "preceding_outer_context": "求屯見而不失其居𫎇雜而著震起也艮止也損益盛衰之始也"
+    },
+    {
+      "key": "26:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73755,
+            73763
+          ],
+          "lines_1based_inclusive": [
+            4403,
+            4403
+          ],
+          "from": [
+            4403,
+            6
+          ],
+          "until": [
+            4403,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 26,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The possibility of great accumulation follows from acting at the right moment.",
+      "material": "commentary",
+      "preceding_outer_context": "不失其居𫎇雜而著震起也艮止也損益盛衰之始也大畜時也"
+    },
+    {
+      "key": "25:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73769,
+            73777
+          ],
+          "lines_1based_inclusive": [
+            4403,
+            4403
+          ],
+          "from": [
+            4403,
+            20
+          ],
+          "until": [
+            4403,
+            28
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 25,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The calamity is ascribed to error in an age of 無妄.",
+      "material": "commentary",
+      "preceding_outer_context": "𫎇雜而著震起也艮止也損益盛衰之始也大畜時也无妄災也"
+    },
+    {
+      "key": "46:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73788,
+            73799
+          ],
+          "lines_1based_inclusive": [
+            4405,
+            4405
+          ],
+          "from": [
+            4405,
+            7
+          ],
+          "until": [
+            4405,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 46,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The note explains only 升. The adjacent 萃聚 stays with its own canonical assertion.",
+      "material": "commentary",
+      "preceding_outer_context": "艮止也損益盛衰之始也大畜時也无妄災也萃聚而升不來也"
+    },
+    {
+      "key": "15:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73807,
+            73811
+          ],
+          "lines_1based_inclusive": [
+            4405,
+            4405
+          ],
+          "from": [
+            4405,
+            26
+          ],
+          "until": [
+            4405,
+            30
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73815,
+            73817
+          ],
+          "lines_1based_inclusive": [
+            4407,
+            4407
+          ],
+          "from": [
+            4407,
+            2
+          ],
+          "until": [
+            4407,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 15,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The note explains “light” as refusing to give oneself importance. It adds no explanation of 豫.",
+      "material": "commentary",
+      "preceding_outer_context": "衰之始也大畜時也无妄災也萃聚而升不來也謙輕而豫怠也"
+    },
+    {
+      "key": "22:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73827,
+            73835
+          ],
+          "lines_1based_inclusive": [
+            4407,
+            4407
+          ],
+          "from": [
+            4407,
+            14
+          ],
+          "until": [
+            4407,
+            22
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 22,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The suitable form of adornment has no one colour.",
+      "material": "commentary",
+      "preceding_outer_context": "无妄災也萃聚而升不來也謙輕而豫怠也噬嗑食也賁无色也"
+    },
+    {
+      "key": "58:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73845,
+            73853
+          ],
+          "lines_1based_inclusive": [
+            4409,
+            4409
+          ],
+          "from": [
+            4409,
+            3
+          ],
+          "until": [
+            4409,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 58,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "57:hexagram"
+      ],
+      "mapping_note": "The note directly contrasts manifest satisfaction and humble withdrawal.",
+      "material": "commentary",
+      "preceding_outer_context": "而升不來也謙輕而豫怠也噬嗑食也賁无色也兊見而巽伏也"
+    },
+    {
+      "key": "17:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73863,
+            73875
+          ],
+          "lines_1based_inclusive": [
+            4409,
+            4409
+          ],
+          "from": [
+            4409,
+            21
+          ],
+          "until": [
+            4409,
+            33
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73879,
+            73896
+          ],
+          "lines_1based_inclusive": [
+            4411,
+            4411
+          ],
+          "from": [
+            4411,
+            2
+          ],
+          "until": [
+            4411,
+            19
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 17,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "18:hexagram"
+      ],
+      "mapping_note": "Sui adapts to circumstances and Gu sets matters in order. Both explanations occur in one annotation.",
+      "material": "commentary",
+      "preceding_outer_context": "豫怠也噬嗑食也賁无色也兊見而巽伏也隨无故也蠱則飭也"
+    },
+    {
+      "key": "23:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73901,
+            73907
+          ],
+          "lines_1based_inclusive": [
+            4411,
+            4411
+          ],
+          "from": [
+            4411,
+            24
+          ],
+          "until": [
+            4411,
+            30
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 23,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "An explanation of decay as ripeness followed by stripping.",
+      "material": "commentary",
+      "preceding_outer_context": "噬嗑食也賁无色也兊見而巽伏也隨无故也蠱則飭也剥爛也"
+    },
+    {
+      "key": "36:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73921,
+            73924
+          ],
+          "lines_1based_inclusive": [
+            4413,
+            4413
+          ],
+          "from": [
+            4413,
+            7
+          ],
+          "until": [
+            4413,
+            10
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 36,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Glosses the rarely expected 誅 as injury.",
+      "material": "commentary",
+      "preceding_outer_context": "而巽伏也隨无故也蠱則飭也剥爛也復反也𣈆晝也明夷誅也"
+    },
+    {
+      "key": "48:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73933,
+            73941
+          ],
+          "lines_1based_inclusive": [
+            4413,
+            4413
+          ],
+          "from": [
+            4413,
+            19
+          ],
+          "until": [
+            4413,
+            27
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73945,
+            73954
+          ],
+          "lines_1based_inclusive": [
+            4415,
+            4415
+          ],
+          "from": [
+            4415,
+            2
+          ],
+          "until": [
+            4415,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 48,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "47:hexagram"
+      ],
+      "mapping_note": "Both the accessible well and moderation in hardship are explained.",
+      "material": "commentary",
+      "preceding_outer_context": "也蠱則飭也剥爛也復反也𣈆晝也明夷誅也井通而困相遇也"
+    },
+    {
+      "key": "31:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73959,
+            73967
+          ],
+          "lines_1based_inclusive": [
+            4415,
+            4415
+          ],
+          "from": [
+            4415,
+            16
+          ],
+          "until": [
+            4415,
+            24
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 31,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Makes swift correspondence explicit.",
+      "material": "commentary",
+      "preceding_outer_context": "飭也剥爛也復反也𣈆晝也明夷誅也井通而困相遇也咸𨒪也"
+    },
+    {
+      "key": "38:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73989,
+            73993
+          ],
+          "lines_1based_inclusive": [
+            4417,
+            4417
+          ],
+          "from": [
+            4417,
+            13
+          ],
+          "until": [
+            4417,
+            17
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 38,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains 外 as distancing oneself.",
+      "material": "commentary",
+      "preceding_outer_context": "困相遇也咸𨒪也𢘆久也渙離也節止也解緩也蹇難也睽外也"
+    },
+    {
+      "key": "34:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74015,
+            74021
+          ],
+          "lines_1based_inclusive": [
+            4419,
+            4419
+          ],
+          "from": [
+            4419,
+            16
+          ],
+          "until": [
+            4419,
+            22
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            74025,
+            74032
+          ],
+          "lines_1based_inclusive": [
+            4421,
+            4421
+          ],
+          "from": [
+            4421,
+            2
+          ],
+          "until": [
+            4421,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 34,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "33:hexagram"
+      ],
+      "mapping_note": "One explanation contrasts stopping the petty person and retreating when the petty person gains ground. Source reads 大正.",
+      "material": "commentary",
+      "preceding_outer_context": "也蹇難也睽外也家人內也否泰反其䫫也大壯則止遯則退也"
+    },
+    {
+      "key": "55:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74064,
+            74066
+          ],
+          "lines_1based_inclusive": [
+            4423,
+            4423
+          ],
+          "from": [
+            4423,
+            17
+          ],
+          "until": [
+            4423,
+            19
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            74070,
+            74083
+          ],
+          "lines_1based_inclusive": [
+            4425,
+            4425
+          ],
+          "from": [
+            4425,
+            2
+          ],
+          "until": [
+            4425,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 55,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Connects numerous hazards with excess height and plenitude.",
+      "material": "commentary",
+      "preceding_outer_context": "也同人親也革去故也𪔂耴新也小過過也中孚信也豐多故也"
+    },
+    {
+      "key": "56:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74089,
+            74095
+          ],
+          "lines_1based_inclusive": [
+            4425,
+            4425
+          ],
+          "from": [
+            4425,
+            21
+          ],
+          "until": [
+            4425,
+            27
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 56,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains a paucity of intimates in travel.",
+      "material": "commentary",
+      "preceding_outer_context": "也革去故也𪔂耴新也小過過也中孚信也豐多故也親寡旅也"
+    },
+    {
+      "key": "30:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74105,
+            74111
+          ],
+          "lines_1based_inclusive": [
+            4427,
+            4427
+          ],
+          "from": [
+            4427,
+            3
+          ],
+          "until": [
+            4427,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 30,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "29:hexagram"
+      ],
+      "mapping_note": "The paired physical image explains both directions. The source reads 水潤水.",
+      "material": "commentary",
+      "preceding_outer_context": "耴新也小過過也中孚信也豐多故也親寡旅也離上而坎下也"
+    },
+    {
+      "key": "09:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74117,
+            74123
+          ],
+          "lines_1based_inclusive": [
+            4427,
+            4427
+          ],
+          "from": [
+            4427,
+            15
+          ],
+          "until": [
+            4427,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 9,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains small accumulation through limited means of assistance.",
+      "material": "commentary",
+      "preceding_outer_context": "過過也中孚信也豐多故也親寡旅也離上而坎下也小畜寡也"
+    },
+    {
+      "key": "10:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74129,
+            74139
+          ],
+          "lines_1based_inclusive": [
+            4427,
+            4427
+          ],
+          "from": [
+            4427,
+            27
+          ],
+          "until": [
+            4427,
+            37
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            74143,
+            74149
+          ],
+          "lines_1based_inclusive": [
+            4429,
+            4429
+          ],
+          "from": [
+            4429,
+            2
+          ],
+          "until": [
+            4429,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 10,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "An explicit quotation of 王弼 about the yang lines, preserved as one note of 韓康伯. No individual position is singled out.",
+      "material": "commentary",
+      "preceding_outer_context": "孚信也豐多故也親寡旅也離上而坎下也小畜寡也履不處也"
+    },
+    {
+      "key": "05:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74155,
+            74160
+          ],
+          "lines_1based_inclusive": [
+            4429,
+            4429
+          ],
+          "from": [
+            4429,
+            14
+          ],
+          "until": [
+            4429,
+            19
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 5,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains waiting as halting in view of danger.",
+      "material": "commentary",
+      "preceding_outer_context": "多故也親寡旅也離上而坎下也小畜寡也履不處也需不進也"
+    },
+    {
+      "key": "28:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74172,
+            74176
+          ],
+          "lines_1based_inclusive": [
+            4431,
+            4431
+          ],
+          "from": [
+            4431,
+            2
+          ],
+          "until": [
+            4431,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 28,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "related_keys": [
+        "28:judgment"
+      ],
+      "mapping_note": "Echoes the 彖 characterization 本末弱也. Preserve the source graph 未.",
+      "material": "commentary",
+      "preceding_outer_context": "上而坎下也小畜寡也履不處也需不進也訟不親也大過顛也"
+    },
+    {
+      "key": "53:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74194,
+            74198
+          ],
+          "lines_1based_inclusive": [
+            4433,
+            4433
+          ],
+          "from": [
+            4433,
+            2
+          ],
+          "until": [
+            4433,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 53,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains the female following the male in the marriage image.",
+      "material": "commentary",
+      "preceding_outer_context": "不進也訟不親也大過顛也遘遇也柔遇剛也漸女歸待男行也"
+    },
+    {
+      "key": "54:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74216,
+            74222
+          ],
+          "lines_1based_inclusive": [
+            4435,
+            4435
+          ],
+          "from": [
+            4435,
+            2
+          ],
+          "until": [
+            4435,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 54,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Defines the female endpoint here as marriage.",
+      "material": "commentary",
+      "preceding_outer_context": "柔遇剛也漸女歸待男行也頥飬正也旣濟定也歸妹女之終也"
+    },
+    {
+      "key": "64:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74230,
+            74242
+          ],
+          "lines_1based_inclusive": [
+            4435,
+            4435
+          ],
+          "from": [
+            4435,
+            16
+          ],
+          "until": [
+            4435,
+            28
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 64,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains failure to complete by firm and yielding being out of position.",
+      "material": "commentary",
+      "preceding_outer_context": "歸待男行也頥飬正也旣濟定也歸妹女之終也未濟男之窮也"
+    },
+    {
+      "key": "43:hexagram",
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            74262,
+            74274
+          ],
+          "lines_1based_inclusive": [
+            4437,
+            4437
+          ],
+          "from": [
+            4437,
+            14
+          ],
+          "until": [
+            4437,
+            26
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            74278,
+            74284
+          ],
+          "lines_1based_inclusive": [
+            4439,
+            4439
+          ],
+          "from": [
+            4439,
+            2
+          ],
+          "until": [
+            4439,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 43,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The note spells out the consequence of the decisive elimination of the petty man.",
+      "material": "commentary",
+      "preceding_outer_context": "之終也未濟男之窮也夬決也剛決柔也君子道長小人道憂也"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "31:hexagram",
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72470,
+            72534
+          ],
+          "lines_1based_inclusive": [
+            4309,
+            4315
+          ],
+          "from": [
+            4309,
+            1
+          ],
+          "until": [
+            4315,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 31,
+      "mapping_note": "In the outer text this reads as a general genealogy of institutions. The adjacent gloss explicitly identifies it as the meaning of 咸. It can be admitted if such anchoring by Han is sufficient.",
+      "status": "pending"
+    },
+    {
+      "key": "06:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71898,
+            71910
+          ],
+          "lines_1based_inclusive": [
+            4259,
+            4259
+          ],
+          "from": [
+            4259,
+            6
+          ],
+          "until": [
+            4259,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 6,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Social resources and quarrels explain why the next title follows. The note does not distinguish the figure from general litigation.",
+      "status": "excluded",
+      "preceding_outer_context": "不飬也故受之以需需者飲食之道也飲食必有訟故受之以訟"
+    },
+    {
+      "key": "19:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72201,
+            72209
+          ],
+          "lines_1based_inclusive": [
+            4283,
+            4283
+          ],
+          "from": [
+            4283,
+            9
+          ],
+          "until": [
+            4283,
+            17
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 19,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "General inference that activity allows growth.",
+      "status": "excluded",
+      "preceding_outer_context": "以隨以喜隨人者必有事故受之以蠱蠱者事也有事而後可大"
+    },
+    {
+      "key": "21:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72248,
+            72256
+          ],
+          "lines_1based_inclusive": [
+            4287,
+            4287
+          ],
+          "from": [
+            4287,
+            13
+          ],
+          "until": [
+            4287,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 21,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains why differing parties can meet after seeing, a transition from 觀 to 噬嗑 with no distinctive explanation of the latter figure.",
+      "status": "excluded",
+      "preceding_outer_context": "也物大然後可觀故受之以觀可觀而後有所合故受之以噬嗑"
+    },
+    {
+      "key": "23:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72310,
+            72316
+          ],
+          "lines_1based_inclusive": [
+            4293,
+            4293
+          ],
+          "from": [
+            4293,
+            6
+          ],
+          "until": [
+            4293,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 23,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "It supports the transition from ornamentation to stripping. It may also be read as a substantive account of 剝 as the fading of the actual substance.",
+      "status": "pending",
+      "preceding_outer_context": "合而已故受之以賁賁者飾也致飾然後亨則盡矣故受之以剥"
+    },
+    {
+      "key": "43:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73022,
+            73032
+          ],
+          "lines_1based_inclusive": [
+            4347,
+            4347
+          ],
+          "from": [
+            4347,
+            6
+          ],
+          "until": [
+            4347,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 43,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The increasing-to-full transition establishes sequence without elaborating 夬 independently.",
+      "status": "excluded",
+      "preceding_outer_context": "有所失故受之以損損而不已必益故受之以益益而不已必決"
+    },
+    {
+      "key": "44:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73049,
+            73058
+          ],
+          "lines_1based_inclusive": [
+            4349,
+            4349
+          ],
+          "from": [
+            4349,
+            6
+          ],
+          "until": [
+            4349,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 44,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Valid decision against evil leads to a favourable encounter. The chief expository target may be 夬, 姤, or their position in sequence.",
+      "status": "pending",
+      "preceding_outer_context": "益故受之以益益而不已必決故受之以夬夬者決也決必有遇"
+    },
+    {
+      "key": "59:hexagram",
+      "layer": "xu-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73359,
+            73368
+          ],
+          "lines_1based_inclusive": [
+            4377,
+            4377
+          ],
+          "from": [
+            4377,
+            10
+          ],
+          "until": [
+            4377,
+            19
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "kind": "hexagram",
+      "hexagram": 59,
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "The note only provides a reason to follow the joy of 兌 by dispersal. Direct explanation of 渙 follows in the next gloss.",
+      "status": "excluded",
+      "preceding_outer_context": "也入而後說之故受之以兊兊者說也說而後散之故受之以渙"
+    },
+    {
+      "key": null,
+      "layer": "za-gua",
+      "author": "韓康伯",
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73594,
+            73616
+          ],
+          "lines_1based_inclusive": [
+            4393,
+            4393
+          ],
+          "from": [
+            4393,
+            9
+          ],
+          "until": [
+            4393,
+            31
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "author_basis": "卷九 colophon context, attribution 韓康伯注 at 4097, no change of commentator marked",
+      "mapping_note": "Explains the editorial design of the whole treatise. No hexagram is the subject.",
+      "status": "excluded",
+      "preceding_outer_context": "周易雜卦第十一"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71785,
+            71818
+          ],
+          "lines_1based_inclusive": [
+            4247,
+            4251
+          ],
+          "from": [
+            4247,
+            1
+          ],
+          "until": [
+            4251,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71845,
+            71854
+          ],
+          "lines_1based_inclusive": [
+            4253,
+            4253
+          ],
+          "from": [
+            4253,
+            17
+          ],
+          "until": [
+            4253,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71864,
+            71878
+          ],
+          "lines_1based_inclusive": [
+            4255,
+            4257
+          ],
+          "from": [
+            4255,
+            8
+          ],
+          "until": [
+            4257,
+            4
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71885,
+            71897
+          ],
+          "lines_1based_inclusive": [
+            4257,
+            4259
+          ],
+          "from": [
+            4257,
+            11
+          ],
+          "until": [
+            4259,
+            5
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            71911,
+            71923
+          ],
+          "lines_1based_inclusive": [
+            4259,
+            4261
+          ],
+          "from": [
+            4259,
+            19
+          ],
+          "until": [
+            4261,
+            3
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            71964,
+            71977
+          ],
+          "lines_1based_inclusive": [
+            4263,
+            4265
+          ],
+          "from": [
+            4263,
+            26
+          ],
+          "until": [
+            4265,
+            7
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72007,
+            72020
+          ],
+          "lines_1based_inclusive": [
+            4265,
+            4267
+          ],
+          "from": [
+            4265,
+            37
+          ],
+          "until": [
+            4267,
+            11
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72048,
+            72059
+          ],
+          "lines_1based_inclusive": [
+            4269,
+            4269
+          ],
+          "from": [
+            4269,
+            7
+          ],
+          "until": [
+            4269,
+            18
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72065,
+            72090
+          ],
+          "lines_1based_inclusive": [
+            4271,
+            4273
+          ],
+          "from": [
+            4271,
+            2
+          ],
+          "until": [
+            4273,
+            9
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72110,
+            72158
+          ],
+          "lines_1based_inclusive": [
+            4273,
+            4279
+          ],
+          "from": [
+            4273,
+            29
+          ],
+          "until": [
+            4279,
+            9
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72168,
+            72188
+          ],
+          "lines_1based_inclusive": [
+            4279,
+            4281
+          ],
+          "from": [
+            4279,
+            19
+          ],
+          "until": [
+            4281,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72194,
+            72200
+          ],
+          "lines_1based_inclusive": [
+            4283,
+            4283
+          ],
+          "from": [
+            4283,
+            2
+          ],
+          "until": [
+            4283,
+            8
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72210,
+            72215
+          ],
+          "lines_1based_inclusive": [
+            4283,
+            4283
+          ],
+          "from": [
+            4283,
+            18
+          ],
+          "until": [
+            4283,
+            23
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72221,
+            72247
+          ],
+          "lines_1based_inclusive": [
+            4285,
+            4287
+          ],
+          "from": [
+            4285,
+            4
+          ],
+          "until": [
+            4287,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72263,
+            72276
+          ],
+          "lines_1based_inclusive": [
+            4289,
+            4289
+          ],
+          "from": [
+            4289,
+            3
+          ],
+          "until": [
+            4289,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72339,
+            72378
+          ],
+          "lines_1based_inclusive": [
+            4295,
+            4299
+          ],
+          "from": [
+            4295,
+            11
+          ],
+          "until": [
+            4299,
+            14
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72384,
+            72396
+          ],
+          "lines_1based_inclusive": [
+            4301,
+            4301
+          ],
+          "from": [
+            4301,
+            2
+          ],
+          "until": [
+            4301,
+            14
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72412,
+            72423
+          ],
+          "lines_1based_inclusive": [
+            4303,
+            4303
+          ],
+          "from": [
+            4303,
+            5
+          ],
+          "until": [
+            4303,
+            16
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72439,
+            72449
+          ],
+          "lines_1based_inclusive": [
+            4305,
+            4305
+          ],
+          "from": [
+            4305,
+            11
+          ],
+          "until": [
+            4305,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72686,
+            72703
+          ],
+          "lines_1based_inclusive": [
+            4321,
+            4323
+          ],
+          "from": [
+            4321,
+            27
+          ],
+          "until": [
+            4323,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72707,
+            72722
+          ],
+          "lines_1based_inclusive": [
+            4323,
+            4325
+          ],
+          "from": [
+            4323,
+            12
+          ],
+          "until": [
+            4325,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72759,
+            72765
+          ],
+          "lines_1based_inclusive": [
+            4327,
+            4327
+          ],
+          "from": [
+            4327,
+            18
+          ],
+          "until": [
+            4327,
+            24
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72796,
+            72802
+          ],
+          "lines_1based_inclusive": [
+            4329,
+            4329
+          ],
+          "from": [
+            4329,
+            14
+          ],
+          "until": [
+            4329,
+            20
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72812,
+            72825
+          ],
+          "lines_1based_inclusive": [
+            4329,
+            4331
+          ],
+          "from": [
+            4329,
+            30
+          ],
+          "until": [
+            4331,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72852,
+            72863
+          ],
+          "lines_1based_inclusive": [
+            4333,
+            4333
+          ],
+          "from": [
+            4333,
+            6
+          ],
+          "until": [
+            4333,
+            17
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72879,
+            72895
+          ],
+          "lines_1based_inclusive": [
+            4335,
+            4337
+          ],
+          "from": [
+            4335,
+            5
+          ],
+          "until": [
+            4337,
+            3
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72905,
+            72910
+          ],
+          "lines_1based_inclusive": [
+            4337,
+            4337
+          ],
+          "from": [
+            4337,
+            13
+          ],
+          "until": [
+            4337,
+            18
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            72950,
+            72955
+          ],
+          "lines_1based_inclusive": [
+            4339,
+            4339
+          ],
+          "from": [
+            4339,
+            19
+          ],
+          "until": [
+            4339,
+            24
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72959,
+            72970
+          ],
+          "lines_1based_inclusive": [
+            4339,
+            4341
+          ],
+          "from": [
+            4339,
+            28
+          ],
+          "until": [
+            4341,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72974,
+            72986
+          ],
+          "lines_1based_inclusive": [
+            4341,
+            4343
+          ],
+          "from": [
+            4341,
+            12
+          ],
+          "until": [
+            4343,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            72990,
+            73021
+          ],
+          "lines_1based_inclusive": [
+            4343,
+            4347
+          ],
+          "from": [
+            4343,
+            10
+          ],
+          "until": [
+            4347,
+            5
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73033,
+            73038
+          ],
+          "lines_1based_inclusive": [
+            4347,
+            4347
+          ],
+          "from": [
+            4347,
+            17
+          ],
+          "until": [
+            4347,
+            22
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73044,
+            73048
+          ],
+          "lines_1based_inclusive": [
+            4349,
+            4349
+          ],
+          "from": [
+            4349,
+            1
+          ],
+          "until": [
+            4349,
+            5
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73059,
+            73064
+          ],
+          "lines_1based_inclusive": [
+            4349,
+            4349
+          ],
+          "from": [
+            4349,
+            16
+          ],
+          "until": [
+            4349,
+            21
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73070,
+            73081
+          ],
+          "lines_1based_inclusive": [
+            4351,
+            4351
+          ],
+          "from": [
+            4351,
+            1
+          ],
+          "until": [
+            4351,
+            12
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73094,
+            73132
+          ],
+          "lines_1based_inclusive": [
+            4353,
+            4357
+          ],
+          "from": [
+            4353,
+            7
+          ],
+          "until": [
+            4357,
+            9
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73144,
+            73149
+          ],
+          "lines_1based_inclusive": [
+            4357,
+            4357
+          ],
+          "from": [
+            4357,
+            21
+          ],
+          "until": [
+            4357,
+            26
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73157,
+            73162
+          ],
+          "lines_1based_inclusive": [
+            4359,
+            4359
+          ],
+          "from": [
+            4359,
+            7
+          ],
+          "until": [
+            4359,
+            12
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73204,
+            73218
+          ],
+          "lines_1based_inclusive": [
+            4361,
+            4363
+          ],
+          "from": [
+            4361,
+            25
+          ],
+          "until": [
+            4363,
+            5
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73222,
+            73237
+          ],
+          "lines_1based_inclusive": [
+            4363,
+            4365
+          ],
+          "from": [
+            4363,
+            9
+          ],
+          "until": [
+            4365,
+            6
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73241,
+            73254
+          ],
+          "lines_1based_inclusive": [
+            4365,
+            4367
+          ],
+          "from": [
+            4365,
+            10
+          ],
+          "until": [
+            4367,
+            5
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73258,
+            73282
+          ],
+          "lines_1based_inclusive": [
+            4367,
+            4369
+          ],
+          "from": [
+            4367,
+            9
+          ],
+          "until": [
+            4369,
+            15
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73288,
+            73312
+          ],
+          "lines_1based_inclusive": [
+            4371,
+            4373
+          ],
+          "from": [
+            4371,
+            3
+          ],
+          "until": [
+            4373,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73332,
+            73342
+          ],
+          "lines_1based_inclusive": [
+            4375,
+            4375
+          ],
+          "from": [
+            4375,
+            1
+          ],
+          "until": [
+            4375,
+            11
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73346,
+            73358
+          ],
+          "lines_1based_inclusive": [
+            4375,
+            4377
+          ],
+          "from": [
+            4375,
+            15
+          ],
+          "until": [
+            4377,
+            9
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "xu-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73401,
+            73414
+          ],
+          "lines_1based_inclusive": [
+            4379,
+            4381
+          ],
+          "from": [
+            4379,
+            23
+          ],
+          "until": [
+            4381,
+            3
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73432,
+            73444
+          ],
+          "lines_1based_inclusive": [
+            4381,
+            4383
+          ],
+          "from": [
+            4381,
+            21
+          ],
+          "until": [
+            4383,
+            2
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73459,
+            73474
+          ],
+          "lines_1based_inclusive": [
+            4383,
+            4385
+          ],
+          "from": [
+            4383,
+            17
+          ],
+          "until": [
+            4385,
+            4
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73498,
+            73504
+          ],
+          "lines_1based_inclusive": [
+            4385,
+            4385
+          ],
+          "from": [
+            4385,
+            28
+          ],
+          "until": [
+            4385,
+            34
+          ]
+        },
+        {
+          "offsets_codepoint_0based_half_open": [
+            73526,
+            73547
+          ],
+          "lines_1based_inclusive": [
+            4387,
+            4389
+          ],
+          "from": [
+            4387,
+            21
+          ],
+          "until": [
+            4389,
+            10
+          ]
+        }
+      ],
+      "section": "卷九 / 序卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "General origin paragraph or formula connecting consecutive hexagrams.",
+      "status": "excluded"
+    },
+    {
+      "key": null,
+      "layer": "za-gua",
+      "author": null,
+      "spans": [
+        {
+          "offsets_codepoint_0based_half_open": [
+            73586,
+            73593
+          ],
+          "lines_1based_inclusive": [
+            4393,
+            4393
+          ],
+          "from": [
+            4393,
+            1
+          ],
+          "until": [
+            4393,
+            8
+          ]
+        }
+      ],
+      "section": "卷九 / 雜卦",
+      "revision": "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380",
+      "mapping_note": "Editorial heading",
+      "status": "excluded"
+    }
+  ]
+}

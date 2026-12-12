@@ -1,0 +1,36 @@
+{
+  "matches_by_layer": {
+    "da-xiang": 64,
+    "jing": 450,
+    "tuan": 205,
+    "wenyan": 46,
+    "xiao-xiang": 416,
+    "xici-shang": 21,
+    "xici-xia": 29,
+    "xugua": 20,
+    "zagua": 50
+  },
+  "differences_by_line_and_layer": [
+    {
+      "layer": "xici-xia",
+      "line": 5575,
+      "final_keys": [
+        "01:hexagram",
+        "02:hexagram",
+        "14:line:6"
+      ],
+      "independent_keys": []
+    },
+    {
+      "layer": "zagua",
+      "line": 6164,
+      "final_keys": [
+        "11:hexagram",
+        "12:hexagram"
+      ],
+      "independent_keys": []
+    }
+  ],
+  "matching_note_anchors": 942,
+  "note_differences": []
+}

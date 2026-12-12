@@ -1,0 +1,4890 @@
+{
+  "source_sha256": "70532dd21283697b7345f5e60b090fe171bc91bb12bbb388c17515a3bf8c966b",
+  "notes": {
+    "p006-n8-1": {
+      "key": "01:book-note"
+    },
+    "p006-n8-2": {
+      "key": "01:book-note"
+    },
+    "p006-n8-3": {
+      "key": "01:book-note"
+    },
+    "p007-n8-1": {
+      "key": "01:judgment"
+    },
+    "p007-n8-2": {
+      "key": "01:hexagram"
+    },
+    "p007-n8-3": {
+      "key": "01:line:6"
+    },
+    "p007-n8-4": {
+      "key": "01:special:yong9",
+      "related_keys": [
+        "01:line:6"
+      ]
+    },
+    "p007-n8-5": {
+      "key": "02:judgment"
+    },
+    "p007-n8-6": {
+      "key": "02:judgment"
+    },
+    "p007-n8-7": {
+      "key": "02:hexagram",
+      "related_keys": [
+        "02:line:2",
+        "02:line:3",
+        "02:line:4",
+        "02:line:5"
+      ]
+    },
+    "p007-n8-8": {
+      "key": "02:line:6",
+      "related_keys": [
+        "02:special:yong6"
+      ]
+    },
+    "p008-n7-1": {
+      "key": "03:hexagram"
+    },
+    "p008-n7-2": {
+      "key": "03:judgment"
+    },
+    "p008-n7-3": {
+      "key": "03:line:1"
+    },
+    "p008-n7-4": {
+      "key": "03:line:2"
+    },
+    "p008-n7-5": {
+      "key": "03:line:3"
+    },
+    "p008-n7-6": {
+      "key": "03:line:4"
+    },
+    "p008-n7-7": {
+      "key": "03:line:5"
+    },
+    "p008-n7-8": {
+      "key": "03:line:6"
+    },
+    "p009-n7-1": {
+      "key": "04:hexagram"
+    },
+    "p009-n7-2": {
+      "key": "04:line:1"
+    },
+    "p009-n7-3": {
+      "key": "04:line:2"
+    },
+    "p009-n7-4": {
+      "key": "04:line:3"
+    },
+    "p009-n7-5": {
+      "key": "04:line:4"
+    },
+    "p009-n7-6": {
+      "key": "04:line:5"
+    },
+    "p009-n7-7": {
+      "key": "04:line:6"
+    },
+    "p010-n7-1": {
+      "key": "05:hexagram"
+    },
+    "p010-n7-2": {
+      "key": "05:judgment"
+    },
+    "p010-n7-3": {
+      "key": "05:line:1"
+    },
+    "p010-n7-4": {
+      "key": "05:line:2"
+    },
+    "p010-n7-5": {
+      "key": "05:line:3"
+    },
+    "p010-n7-6": {
+      "key": "05:line:4"
+    },
+    "p010-n7-7": {
+      "key": "05:line:5"
+    },
+    "p010-n7-8": {
+      "key": "05:line:6"
+    },
+    "p011-n7-1": {
+      "key": "06:hexagram"
+    },
+    "p011-n7-2": {
+      "key": "06:line:1"
+    },
+    "p011-n7-3": {
+      "key": "06:line:2"
+    },
+    "p011-n7-4": {
+      "key": "06:line:3"
+    },
+    "p011-n7-5": {
+      "key": "06:line:4"
+    },
+    "p011-n7-6": {
+      "key": "06:line:5"
+    },
+    "p011-n7-7": {
+      "key": "06:line:6"
+    },
+    "p011-n7-8": {
+      "key": "06:hexagram"
+    },
+    "p012-n7-1": {
+      "key": "07:hexagram"
+    },
+    "p012-n7-2": {
+      "key": "07:line:1"
+    },
+    "p012-n7-3": {
+      "key": "07:line:2"
+    },
+    "p012-n7-4": {
+      "key": "07:line:3"
+    },
+    "p012-n7-5": {
+      "key": "07:line:4"
+    },
+    "p012-n7-6": {
+      "key": "07:line:5"
+    },
+    "p012-n7-7": {
+      "key": "07:line:6"
+    },
+    "p013-n7-1": {
+      "key": "08:hexagram"
+    },
+    "p013-n7-2": {
+      "key": "08:line:1"
+    },
+    "p013-n7-3": {
+      "key": "08:line:2"
+    },
+    "p013-n7-4": {
+      "key": "08:line:3"
+    },
+    "p013-n7-5": {
+      "key": "08:line:4"
+    },
+    "p013-n7-6": {
+      "key": "08:line:5"
+    },
+    "p013-n7-7": {
+      "key": "08:line:6"
+    },
+    "p014-n7-1": {
+      "key": "09:hexagram"
+    },
+    "p014-n7-2": {
+      "key": "09:judgment"
+    },
+    "p014-n7-3": {
+      "key": "09:judgment"
+    },
+    "p014-n7-4": {
+      "key": "09:line:1"
+    },
+    "p014-n7-5": {
+      "key": "09:line:2"
+    },
+    "p014-n7-6": {
+      "key": "09:line:3"
+    },
+    "p014-n7-7": {
+      "key": "09:line:4"
+    },
+    "p014-n7-8": {
+      "key": "09:line:5"
+    },
+    "p014-n7-9": {
+      "key": "09:line:6"
+    },
+    "p015-n7-1": {
+      "key": "10:hexagram"
+    },
+    "p015-n7-2": {
+      "key": "10:line:1"
+    },
+    "p015-n7-3": {
+      "key": "10:line:2"
+    },
+    "p015-n7-4": {
+      "key": "10:line:3"
+    },
+    "p015-n7-5": {
+      "key": "10:line:4"
+    },
+    "p015-n7-6": {
+      "key": "10:line:5"
+    },
+    "p015-n7-7": {
+      "key": "10:line:6"
+    },
+    "p016-n7-1": {
+      "key": "11:hexagram"
+    },
+    "p016-n7-2": {
+      "key": "11:judgment"
+    },
+    "p016-n7-3": {
+      "key": "11:line:1"
+    },
+    "p016-n7-4": {
+      "key": "11:line:2"
+    },
+    "p016-n7-5": {
+      "key": "11:line:3"
+    },
+    "p016-n7-6": {
+      "key": "11:line:4"
+    },
+    "p016-n7-7": {
+      "key": "11:line:5"
+    },
+    "p016-n7-8": {
+      "key": "11:line:6"
+    },
+    "p017-n7-1": {
+      "key": "12:hexagram"
+    },
+    "p017-n7-2": {
+      "key": "12:line:1"
+    },
+    "p017-n7-3": {
+      "key": "12:line:2"
+    },
+    "p017-n7-4": {
+      "key": "12:line:3",
+      "related_keys": [
+        "12:line:4"
+      ]
+    },
+    "p017-n7-5": {
+      "key": "12:line:5",
+      "continued_anchors": [
+        "p017-n7-6"
+      ]
+    },
+    "p017-n7-7": {
+      "key": "12:line:6"
+    },
+    "p018-n7-1": {
+      "key": "13:hexagram"
+    },
+    "p018-n7-2": {
+      "key": "13:judgment"
+    },
+    "p018-n7-3": {
+      "key": "13:line:1"
+    },
+    "p018-n7-4": {
+      "key": "13:line:2"
+    },
+    "p018-n7-5": {
+      "key": "13:line:3"
+    },
+    "p018-n7-6": {
+      "key": "13:line:4"
+    },
+    "p018-n7-7": {
+      "key": "13:line:5"
+    },
+    "p018-n7-8": {
+      "key": "13:line:6"
+    },
+    "p019-n7-1": {
+      "key": "14:hexagram"
+    },
+    "p019-n7-2": {
+      "key": "14:line:1"
+    },
+    "p019-n7-3": {
+      "key": "14:line:2"
+    },
+    "p019-n7-4": {
+      "key": "14:line:3"
+    },
+    "p019-n7-5": {
+      "key": "14:line:4"
+    },
+    "p019-n7-6": {
+      "key": "14:line:5"
+    },
+    "p019-n7-7": {
+      "key": "14:line:6"
+    },
+    "p020-n7-1": {
+      "key": "15:hexagram"
+    },
+    "p020-n7-2": {
+      "key": "15:line:1"
+    },
+    "p020-n7-3": {
+      "key": "15:line:2"
+    },
+    "p020-n7-4": {
+      "key": "15:line:3"
+    },
+    "p020-n7-5": {
+      "key": "15:line:4"
+    },
+    "p020-n7-6": {
+      "key": "15:line:5"
+    },
+    "p020-n7-7": {
+      "key": "15:line:6"
+    },
+    "p021-n7-1": {
+      "key": "16:hexagram"
+    },
+    "p021-n7-2": {
+      "key": "16:line:1"
+    },
+    "p021-n7-3": {
+      "key": "16:line:2"
+    },
+    "p021-n7-4": {
+      "key": "16:line:3"
+    },
+    "p021-n7-5": {
+      "key": "16:line:4"
+    },
+    "p021-n7-6": {
+      "key": "16:line:5"
+    },
+    "p021-n7-7": {
+      "key": "16:line:6"
+    },
+    "p022-n7-1": {
+      "key": "17:hexagram"
+    },
+    "p022-n7-2": {
+      "key": "17:line:1"
+    },
+    "p022-n7-3": {
+      "key": "17:line:2"
+    },
+    "p022-n7-4": {
+      "key": "17:line:3"
+    },
+    "p022-n7-5": {
+      "key": "17:line:4"
+    },
+    "p022-n7-6": {
+      "key": "17:line:5"
+    },
+    "p022-n7-7": {
+      "key": "17:line:6"
+    },
+    "p023-n7-1": {
+      "key": "18:hexagram"
+    },
+    "p023-n7-2": {
+      "key": "18:line:1"
+    },
+    "p023-n7-3": {
+      "key": "18:line:1"
+    },
+    "p023-n7-4": {
+      "key": "18:line:2"
+    },
+    "p023-n7-5": {
+      "key": "18:line:3"
+    },
+    "p023-n7-6": {
+      "key": "18:line:4"
+    },
+    "p023-n7-7": {
+      "key": "18:line:5"
+    },
+    "p023-n7-8": {
+      "key": "18:line:6"
+    },
+    "p024-n7-1": {
+      "key": "19:hexagram"
+    },
+    "p024-n7-2": {
+      "key": "19:line:1"
+    },
+    "p024-n7-3": {
+      "key": "19:line:2"
+    },
+    "p024-n7-4": {
+      "key": "19:line:3"
+    },
+    "p024-n7-5": {
+      "key": "19:line:4"
+    },
+    "p024-n7-6": {
+      "key": "19:line:5"
+    },
+    "p024-n7-7": {
+      "key": "19:line:6"
+    },
+    "p025-n7-1": {
+      "key": "20:hexagram"
+    },
+    "p025-n7-2": {
+      "key": "20:judgment"
+    },
+    "p025-n7-3": {
+      "key": "20:line:1"
+    },
+    "p025-n7-4": {
+      "key": "20:line:2"
+    },
+    "p025-n7-5": {
+      "key": "20:line:3"
+    },
+    "p025-n7-6": {
+      "key": "20:line:4"
+    },
+    "p025-n7-7": {
+      "key": "20:line:5"
+    },
+    "p025-n7-8": {
+      "key": "20:line:6"
+    },
+    "p026-n7-1": {
+      "key": "21:hexagram"
+    },
+    "p026-n7-2": {
+      "key": "21:line:1",
+      "related_keys": [
+        "21:line:6"
+      ]
+    },
+    "p026-n7-3": {
+      "key": "21:line:2"
+    },
+    "p026-n7-4": {
+      "key": "21:line:3"
+    },
+    "p026-n7-5": {
+      "key": "21:line:4"
+    },
+    "p026-n7-6": {
+      "key": "21:line:5"
+    },
+    "p026-n7-7": {
+      "key": "21:line:6"
+    },
+    "p027-n7-1": {
+      "key": "22:hexagram"
+    },
+    "p027-n7-2": {
+      "key": "22:line:1"
+    },
+    "p027-n7-3": {
+      "key": "22:line:2"
+    },
+    "p027-n7-4": {
+      "key": "22:line:3"
+    },
+    "p027-n7-5": {
+      "key": "22:line:4"
+    },
+    "p027-n7-6": {
+      "key": "22:line:5"
+    },
+    "p027-n7-7": {
+      "key": "22:line:6"
+    },
+    "p028-n7-1": {
+      "key": "23:hexagram"
+    },
+    "p028-n7-2": {
+      "key": "23:line:1"
+    },
+    "p028-n7-3": {
+      "key": "23:line:2"
+    },
+    "p028-n7-4": {
+      "key": "23:line:3"
+    },
+    "p028-n7-5": {
+      "key": "23:line:4"
+    },
+    "p028-n7-6": {
+      "key": "23:line:5"
+    },
+    "p028-n7-7": {
+      "key": "23:line:6"
+    },
+    "p029-n7-1": {
+      "key": "24:hexagram"
+    },
+    "p029-n7-10": {
+      "key": "24:line:6"
+    },
+    "p029-n7-2": {
+      "key": "24:judgment"
+    },
+    "p029-n7-3": {
+      "key": "24:judgment"
+    },
+    "p029-n7-4": {
+      "key": "24:judgment"
+    },
+    "p029-n7-5": {
+      "key": "24:line:1"
+    },
+    "p029-n7-6": {
+      "key": "24:line:2"
+    },
+    "p029-n7-7": {
+      "key": "24:line:3"
+    },
+    "p029-n7-8": {
+      "key": "24:line:4"
+    },
+    "p029-n7-9": {
+      "key": "24:line:5"
+    },
+    "p030-n7-1": {
+      "key": "25:hexagram"
+    },
+    "p030-n7-2": {
+      "key": "25:line:1"
+    },
+    "p030-n7-3": {
+      "key": "25:line:2"
+    },
+    "p030-n7-4": {
+      "key": "25:line:3"
+    },
+    "p030-n7-5": {
+      "key": "25:line:4"
+    },
+    "p030-n7-6": {
+      "key": "25:line:5"
+    },
+    "p030-n7-7": {
+      "key": "25:line:6"
+    },
+    "p031-n7-1": {
+      "key": "26:hexagram"
+    },
+    "p031-n7-2": {
+      "key": "26:judgment"
+    },
+    "p031-n7-3": {
+      "key": "26:line:1"
+    },
+    "p031-n7-4": {
+      "key": "26:line:2"
+    },
+    "p031-n7-5": {
+      "key": "26:line:3"
+    },
+    "p031-n7-6": {
+      "key": "26:line:4"
+    },
+    "p031-n7-7": {
+      "key": "26:line:5"
+    },
+    "p031-n7-8": {
+      "key": "26:line:6"
+    },
+    "p032-n7-1": {
+      "key": "27:hexagram"
+    },
+    "p032-n7-2": {
+      "key": "27:line:1"
+    },
+    "p032-n7-3": {
+      "key": "27:line:2"
+    },
+    "p032-n7-4": {
+      "key": "27:line:3"
+    },
+    "p032-n7-5": {
+      "key": "27:line:4"
+    },
+    "p032-n7-6": {
+      "key": "27:line:5"
+    },
+    "p032-n7-7": {
+      "key": "27:line:6"
+    },
+    "p033-n7-1": {
+      "key": "28:hexagram"
+    },
+    "p033-n7-2": {
+      "key": "28:judgment"
+    },
+    "p033-n7-3": {
+      "key": "28:line:1"
+    },
+    "p033-n7-4": {
+      "key": "28:line:2"
+    },
+    "p033-n7-5": {
+      "key": "28:line:3"
+    },
+    "p033-n7-6": {
+      "key": "28:line:4"
+    },
+    "p033-n7-7": {
+      "key": "28:line:5"
+    },
+    "p033-n7-8": {
+      "key": "28:line:6"
+    },
+    "p034-n7-1": {
+      "key": "29:hexagram"
+    },
+    "p034-n7-2": {
+      "key": "29:judgment"
+    },
+    "p034-n7-3": {
+      "key": "29:line:1"
+    },
+    "p034-n7-4": {
+      "key": "29:line:2"
+    },
+    "p034-n7-5": {
+      "key": "29:line:3"
+    },
+    "p034-n7-6": {
+      "key": "29:line:4"
+    },
+    "p034-n7-7": {
+      "key": "29:line:5"
+    },
+    "p034-n7-8": {
+      "key": "29:line:6"
+    },
+    "p035-n7-1": {
+      "key": "30:hexagram"
+    },
+    "p035-n7-2": {
+      "key": "30:line:1"
+    },
+    "p035-n7-3": {
+      "key": "30:line:2"
+    },
+    "p035-n7-4": {
+      "key": "30:line:3"
+    },
+    "p035-n7-5": {
+      "key": "30:line:4"
+    },
+    "p035-n7-6": {
+      "key": "30:line:5"
+    },
+    "p035-n7-7": {
+      "key": "30:line:6"
+    },
+    "p036-n7-1": {
+      "key": "31:hexagram",
+      "related_keys": [
+        "32:hexagram"
+      ]
+    },
+    "p036-n7-10": {
+      "key": "31:line:5"
+    },
+    "p036-n7-11": {
+      "key": "31:line:6"
+    },
+    "p036-n7-2": {
+      "key": "31:hexagram"
+    },
+    "p036-n7-3": {
+      "key": "31:judgment"
+    },
+    "p036-n7-4": {
+      "key": "31:judgment"
+    },
+    "p036-n7-5": {
+      "key": "31:hexagram"
+    },
+    "p036-n7-6": {
+      "key": "31:line:1"
+    },
+    "p036-n7-7": {
+      "key": "31:line:2"
+    },
+    "p036-n7-8": {
+      "key": "31:line:3"
+    },
+    "p036-n7-9": {
+      "key": "31:line:4"
+    },
+    "p037-n7-1": {
+      "key": "32:hexagram"
+    },
+    "p037-n7-2": {
+      "key": "32:line:1"
+    },
+    "p037-n7-3": {
+      "key": "32:line:2"
+    },
+    "p037-n7-4": {
+      "key": "32:line:3"
+    },
+    "p037-n7-5": {
+      "key": "32:line:4"
+    },
+    "p037-n7-6": {
+      "key": "32:line:5"
+    },
+    "p037-n7-7": {
+      "key": "32:line:6"
+    },
+    "p038-n7-1": {
+      "key": "33:hexagram"
+    },
+    "p038-n7-2": {
+      "key": "33:line:1"
+    },
+    "p038-n7-3": {
+      "key": "33:line:2"
+    },
+    "p038-n7-4": {
+      "key": "33:line:3"
+    },
+    "p038-n7-5": {
+      "key": "33:line:4"
+    },
+    "p038-n7-6": {
+      "key": "33:line:5"
+    },
+    "p038-n7-7": {
+      "key": "33:line:6"
+    },
+    "p039-n7-1": {
+      "key": "34:hexagram"
+    },
+    "p039-n7-2": {
+      "key": "34:judgment"
+    },
+    "p039-n7-3": {
+      "key": "34:line:1"
+    },
+    "p039-n7-4": {
+      "key": "34:line:2"
+    },
+    "p039-n7-5": {
+      "key": "34:line:3"
+    },
+    "p039-n7-6": {
+      "key": "34:line:4"
+    },
+    "p039-n7-7": {
+      "key": "34:line:5"
+    },
+    "p039-n7-8": {
+      "key": "34:line:6"
+    },
+    "p040-n7-1": {
+      "key": "35:judgment"
+    },
+    "p040-n7-2": {
+      "key": "35:line:1"
+    },
+    "p040-n7-3": {
+      "key": "35:line:2"
+    },
+    "p040-n7-4": {
+      "key": "35:hexagram"
+    },
+    "p040-n7-5": {
+      "key": "35:line:3"
+    },
+    "p040-n7-6": {
+      "key": "35:line:4"
+    },
+    "p040-n7-7": {
+      "key": "35:line:5"
+    },
+    "p040-n7-8": {
+      "key": "35:line:6"
+    },
+    "p041-n7-1": {
+      "key": "36:hexagram"
+    },
+    "p041-n7-2": {
+      "key": "36:line:1"
+    },
+    "p041-n7-3": {
+      "key": "36:line:2"
+    },
+    "p041-n7-4": {
+      "key": "36:line:3"
+    },
+    "p041-n7-5": {
+      "key": "36:line:4"
+    },
+    "p041-n7-6": {
+      "key": "36:line:5"
+    },
+    "p041-n7-7": {
+      "key": "36:line:6"
+    },
+    "p042-n7-1": {
+      "key": "37:hexagram"
+    },
+    "p042-n7-2": {
+      "key": "37:line:1"
+    },
+    "p042-n7-3": {
+      "key": "37:line:2"
+    },
+    "p042-n7-4": {
+      "key": "37:line:3"
+    },
+    "p042-n7-5": {
+      "key": "37:line:4"
+    },
+    "p042-n7-6": {
+      "key": "37:line:5"
+    },
+    "p042-n7-7": {
+      "key": "37:line:6"
+    },
+    "p043-n7-1": {
+      "key": "38:hexagram"
+    },
+    "p043-n7-2": {
+      "key": "38:line:1"
+    },
+    "p043-n7-3": {
+      "key": "38:line:1"
+    },
+    "p043-n7-4": {
+      "key": "38:line:2"
+    },
+    "p043-n7-5": {
+      "key": "38:line:3"
+    },
+    "p043-n7-6": {
+      "key": "38:line:4"
+    },
+    "p043-n7-7": {
+      "key": "38:line:5"
+    },
+    "p043-n7-8": {
+      "key": "38:line:6"
+    },
+    "p044-n7-1": {
+      "key": "39:hexagram"
+    },
+    "p044-n7-10": {
+      "key": "39:line:6"
+    },
+    "p044-n7-2": {
+      "key": "39:judgment"
+    },
+    "p044-n7-3": {
+      "key": "39:judgment"
+    },
+    "p044-n7-4": {
+      "key": "39:judgment"
+    },
+    "p044-n7-5": {
+      "key": "39:line:1"
+    },
+    "p044-n7-6": {
+      "key": "39:line:2"
+    },
+    "p044-n7-7": {
+      "key": "39:line:3"
+    },
+    "p044-n7-8": {
+      "key": "39:line:4"
+    },
+    "p044-n7-9": {
+      "key": "39:line:5"
+    },
+    "p045-n7-1": {
+      "key": "40:hexagram"
+    },
+    "p045-n7-2": {
+      "key": "40:line:1"
+    },
+    "p045-n7-3": {
+      "key": "40:line:2"
+    },
+    "p045-n7-4": {
+      "key": "40:line:3"
+    },
+    "p045-n7-5": {
+      "key": "40:line:4"
+    },
+    "p045-n7-6": {
+      "key": "40:line:5"
+    },
+    "p045-n7-7": {
+      "key": "40:line:6"
+    },
+    "p046-n7-1": {
+      "key": "41:hexagram"
+    },
+    "p046-n7-2": {
+      "key": "41:judgment"
+    },
+    "p046-n7-3": {
+      "key": "41:line:1"
+    },
+    "p046-n7-4": {
+      "key": "41:line:2"
+    },
+    "p046-n7-5": {
+      "key": "41:line:3"
+    },
+    "p046-n7-6": {
+      "key": "41:line:4"
+    },
+    "p046-n7-7": {
+      "key": "41:line:5"
+    },
+    "p046-n7-8": {
+      "key": "41:line:6"
+    },
+    "p047-n7-1": {
+      "key": "42:hexagram"
+    },
+    "p047-n7-2": {
+      "key": "42:line:1"
+    },
+    "p047-n7-3": {
+      "key": "42:line:2"
+    },
+    "p047-n7-4": {
+      "key": "42:line:3"
+    },
+    "p047-n7-5": {
+      "key": "42:line:4"
+    },
+    "p047-n7-6": {
+      "key": "42:line:5"
+    },
+    "p047-n7-7": {
+      "key": "42:line:6"
+    },
+    "p048-n7-1": {
+      "key": "43:hexagram"
+    },
+    "p048-n7-2": {
+      "key": "43:judgment"
+    },
+    "p048-n7-3": {
+      "key": "43:line:1"
+    },
+    "p048-n7-4": {
+      "key": "43:line:2"
+    },
+    "p048-n7-5": {
+      "key": "43:line:3"
+    },
+    "p048-n7-6": {
+      "key": "43:line:4"
+    },
+    "p048-n7-7": {
+      "key": "43:line:5"
+    },
+    "p048-n7-8": {
+      "key": "43:line:6"
+    },
+    "p049-n7-1": {
+      "key": "44:hexagram"
+    },
+    "p049-n7-10": {
+      "key": "44:line:6"
+    },
+    "p049-n7-2": {
+      "key": "44:hexagram"
+    },
+    "p049-n7-3": {
+      "key": "44:hexagram"
+    },
+    "p049-n7-4": {
+      "key": "44:judgment"
+    },
+    "p049-n7-5": {
+      "key": "44:line:1"
+    },
+    "p049-n7-6": {
+      "key": "44:line:2"
+    },
+    "p049-n7-7": {
+      "key": "44:line:3"
+    },
+    "p049-n7-8": {
+      "key": "44:line:4"
+    },
+    "p049-n7-9": {
+      "key": "44:line:5"
+    },
+    "p050-n7-1": {
+      "key": "45:hexagram"
+    },
+    "p050-n7-2": {
+      "key": "45:judgment"
+    },
+    "p050-n7-3": {
+      "key": "45:line:1"
+    },
+    "p050-n7-4": {
+      "key": "45:line:2"
+    },
+    "p050-n7-5": {
+      "key": "45:line:3",
+      "continued_anchors": [
+        "p050-n7-6"
+      ]
+    },
+    "p050-n7-7": {
+      "key": "45:line:4"
+    },
+    "p050-n7-8": {
+      "key": "45:line:5"
+    },
+    "p050-n7-9": {
+      "key": "45:line:6"
+    },
+    "p051-n7-1": {
+      "key": "46:hexagram"
+    },
+    "p051-n7-2": {
+      "key": "46:judgment"
+    },
+    "p051-n7-3": {
+      "key": "46:line:1"
+    },
+    "p051-n7-4": {
+      "key": "46:line:2"
+    },
+    "p051-n7-5": {
+      "key": "46:line:3"
+    },
+    "p051-n7-6": {
+      "key": "46:line:4"
+    },
+    "p051-n7-7": {
+      "key": "46:line:5"
+    },
+    "p051-n7-8": {
+      "key": "46:line:6"
+    },
+    "p052-n7-1": {
+      "key": "47:hexagram"
+    },
+    "p052-n7-2": {
+      "key": "47:judgment"
+    },
+    "p052-n7-3": {
+      "key": "47:judgment"
+    },
+    "p052-n7-4": {
+      "key": "47:line:1"
+    },
+    "p052-n7-5": {
+      "key": "47:line:2"
+    },
+    "p052-n7-6": {
+      "key": "47:line:3"
+    },
+    "p052-n7-7": {
+      "key": "47:line:4"
+    },
+    "p052-n7-8": {
+      "key": "47:line:5"
+    },
+    "p052-n7-9": {
+      "key": "47:line:6"
+    },
+    "p053-n7-1": {
+      "key": "48:hexagram"
+    },
+    "p053-n7-2": {
+      "key": "48:hexagram"
+    },
+    "p053-n7-3": {
+      "key": "48:judgment"
+    },
+    "p053-n7-4": {
+      "key": "48:line:1"
+    },
+    "p053-n7-5": {
+      "key": "48:line:2"
+    },
+    "p053-n7-6": {
+      "key": "48:line:3"
+    },
+    "p053-n7-7": {
+      "key": "48:line:4"
+    },
+    "p053-n7-8": {
+      "key": "48:line:5"
+    },
+    "p053-n7-9": {
+      "key": "48:line:6"
+    },
+    "p054-n7-1": {
+      "key": "49:hexagram"
+    },
+    "p054-n7-2": {
+      "key": "49:judgment"
+    },
+    "p054-n7-3": {
+      "key": "49:line:1"
+    },
+    "p054-n7-4": {
+      "key": "49:line:2"
+    },
+    "p054-n7-5": {
+      "key": "49:line:3"
+    },
+    "p054-n7-6": {
+      "key": "49:line:4"
+    },
+    "p054-n7-7": {
+      "key": "49:line:5"
+    },
+    "p054-n7-8": {
+      "key": "49:line:6"
+    },
+    "p055-n7-1": {
+      "key": "50:hexagram"
+    },
+    "p055-n7-2": {
+      "key": "50:hexagram"
+    },
+    "p055-n7-3": {
+      "key": "50:line:1"
+    },
+    "p055-n7-4": {
+      "key": "50:line:2"
+    },
+    "p055-n7-5": {
+      "key": "50:line:3"
+    },
+    "p055-n7-6": {
+      "key": "50:line:4"
+    },
+    "p055-n7-7": {
+      "key": "50:line:5"
+    },
+    "p055-n7-8": {
+      "key": "50:line:6"
+    },
+    "p056-n7-1": {
+      "key": "51:hexagram"
+    },
+    "p056-n7-2": {
+      "key": "51:judgment"
+    },
+    "p056-n7-3": {
+      "key": "51:judgment"
+    },
+    "p056-n7-4": {
+      "key": "51:line:1"
+    },
+    "p056-n7-5": {
+      "key": "51:line:2"
+    },
+    "p056-n7-6": {
+      "key": "51:line:3"
+    },
+    "p056-n7-7": {
+      "key": "51:line:4"
+    },
+    "p056-n7-8": {
+      "key": "51:line:5"
+    },
+    "p056-n7-9": {
+      "key": "51:line:6"
+    },
+    "p057-n7-1": {
+      "key": "52:hexagram"
+    },
+    "p057-n7-2": {
+      "key": "52:judgment"
+    },
+    "p057-n7-3": {
+      "key": "52:line:1"
+    },
+    "p057-n7-4": {
+      "key": "52:line:2"
+    },
+    "p057-n7-5": {
+      "key": "52:line:3"
+    },
+    "p057-n7-6": {
+      "key": "52:line:4"
+    },
+    "p057-n7-7": {
+      "key": "52:line:5"
+    },
+    "p057-n7-8": {
+      "key": "52:line:6"
+    },
+    "p058-n7-1": {
+      "key": "53:hexagram"
+    },
+    "p058-n7-10": {
+      "key": "53:line:6"
+    },
+    "p058-n7-2": {
+      "key": "53:hexagram"
+    },
+    "p058-n7-3": {
+      "key": "53:hexagram"
+    },
+    "p058-n7-4": {
+      "key": "53:judgment"
+    },
+    "p058-n7-5": {
+      "key": "53:line:1"
+    },
+    "p058-n7-6": {
+      "key": "53:line:2"
+    },
+    "p058-n7-7": {
+      "key": "53:line:3"
+    },
+    "p058-n7-8": {
+      "key": "53:line:4"
+    },
+    "p058-n7-9": {
+      "key": "53:line:5"
+    },
+    "p059-n7-1": {
+      "key": "54:hexagram"
+    },
+    "p059-n7-2": {
+      "key": "54:judgment"
+    },
+    "p059-n7-3": {
+      "key": "54:line:1"
+    },
+    "p059-n7-4": {
+      "key": "54:line:2"
+    },
+    "p059-n7-5": {
+      "key": "54:line:3"
+    },
+    "p059-n7-6": {
+      "key": "54:line:4"
+    },
+    "p059-n7-7": {
+      "key": "54:line:5"
+    },
+    "p059-n7-8": {
+      "key": "54:line:6"
+    },
+    "p060-n7-1": {
+      "key": "55:hexagram"
+    },
+    "p060-n7-2": {
+      "key": "55:judgment"
+    },
+    "p060-n7-3": {
+      "key": "55:line:1"
+    },
+    "p060-n7-4": {
+      "key": "55:line:2"
+    },
+    "p060-n7-5": {
+      "key": "55:line:3"
+    },
+    "p060-n7-6": {
+      "key": "55:line:4"
+    },
+    "p060-n7-7": {
+      "key": "55:line:5"
+    },
+    "p060-n7-8": {
+      "key": "55:line:6"
+    },
+    "p061-n7-1": {
+      "key": "56:hexagram"
+    },
+    "p061-n7-2": {
+      "key": "56:hexagram"
+    },
+    "p061-n7-3": {
+      "key": "56:line:1"
+    },
+    "p061-n7-4": {
+      "key": "56:line:2"
+    },
+    "p061-n7-5": {
+      "key": "56:line:3"
+    },
+    "p061-n7-6": {
+      "key": "56:line:4"
+    },
+    "p061-n7-7": {
+      "key": "56:line:5"
+    },
+    "p061-n7-8": {
+      "key": "56:line:6"
+    },
+    "p062-n7-1": {
+      "key": "57:hexagram"
+    },
+    "p062-n7-2": {
+      "key": "57:hexagram"
+    },
+    "p062-n7-3": {
+      "key": "57:judgment"
+    },
+    "p062-n7-4": {
+      "key": "57:line:1"
+    },
+    "p062-n7-5": {
+      "key": "57:line:2"
+    },
+    "p062-n7-6": {
+      "key": "57:line:3"
+    },
+    "p062-n7-7": {
+      "key": "57:line:4"
+    },
+    "p062-n7-8": {
+      "key": "57:line:5"
+    },
+    "p062-n7-9": {
+      "key": "57:line:6"
+    },
+    "p063-n7-1": {
+      "key": "58:hexagram"
+    },
+    "p063-n7-2": {
+      "key": "58:hexagram"
+    },
+    "p063-n7-3": {
+      "key": "58:line:1"
+    },
+    "p063-n7-4": {
+      "key": "58:line:2"
+    },
+    "p063-n7-5": {
+      "key": "58:line:3"
+    },
+    "p063-n7-6": {
+      "key": "58:line:4"
+    },
+    "p063-n7-7": {
+      "key": "58:line:5"
+    },
+    "p063-n7-8": {
+      "key": "58:line:6"
+    },
+    "p064-n7-1": {
+      "key": "59:hexagram"
+    },
+    "p064-n7-2": {
+      "key": "59:hexagram"
+    },
+    "p064-n7-3": {
+      "key": "59:judgment"
+    },
+    "p064-n7-4": {
+      "key": "59:line:1"
+    },
+    "p064-n7-5": {
+      "key": "59:line:2"
+    },
+    "p064-n7-6": {
+      "key": "59:line:3"
+    },
+    "p064-n7-7": {
+      "key": "59:line:4"
+    },
+    "p064-n7-8": {
+      "key": "59:line:5"
+    },
+    "p064-n7-9": {
+      "key": "59:line:6"
+    },
+    "p065-n7-1": {
+      "key": "60:hexagram"
+    },
+    "p065-n7-2": {
+      "key": "60:judgment"
+    },
+    "p065-n7-3": {
+      "key": "60:line:1"
+    },
+    "p065-n7-4": {
+      "key": "60:line:2"
+    },
+    "p065-n7-5": {
+      "key": "60:line:3"
+    },
+    "p065-n7-6": {
+      "key": "60:line:4"
+    },
+    "p065-n7-7": {
+      "key": "60:line:5"
+    },
+    "p065-n7-8": {
+      "key": "60:line:6"
+    },
+    "p066-n7-1": {
+      "key": "61:hexagram"
+    },
+    "p066-n7-2": {
+      "key": "61:judgment"
+    },
+    "p066-n7-3": {
+      "key": "61:line:1"
+    },
+    "p066-n7-4": {
+      "key": "61:line:2"
+    },
+    "p066-n7-5": {
+      "key": "61:line:3"
+    },
+    "p066-n7-6": {
+      "key": "61:line:4"
+    },
+    "p066-n7-7": {
+      "key": "61:line:5"
+    },
+    "p066-n7-8": {
+      "key": "61:line:6"
+    },
+    "p067-n7-1": {
+      "key": "62:hexagram"
+    },
+    "p067-n7-10": {
+      "key": "62:line:6"
+    },
+    "p067-n7-2": {
+      "key": "62:judgment"
+    },
+    "p067-n7-3": {
+      "key": "62:line:1"
+    },
+    "p067-n7-4": {
+      "key": "62:line:2"
+    },
+    "p067-n7-5": {
+      "key": "62:line:3"
+    },
+    "p067-n7-6": {
+      "key": "62:line:4"
+    },
+    "p067-n7-7": {
+      "key": "62:line:5"
+    },
+    "p067-n7-8": {
+      "key": "62:line:5"
+    },
+    "p067-n7-9": {
+      "key": "62:line:5"
+    },
+    "p068-n7-1": {
+      "key": "63:judgment"
+    },
+    "p068-n7-2": {
+      "key": "63:line:1"
+    },
+    "p068-n7-3": {
+      "key": "63:line:2"
+    },
+    "p068-n7-4": {
+      "key": "63:line:3"
+    },
+    "p068-n7-5": {
+      "key": "63:line:4"
+    },
+    "p068-n7-6": {
+      "key": "63:line:5"
+    },
+    "p068-n7-7": {
+      "key": "63:line:6"
+    },
+    "p069-n7-1": {
+      "key": "64:hexagram"
+    },
+    "p069-n7-2": {
+      "key": "64:hexagram"
+    },
+    "p069-n7-3": {
+      "key": "64:judgment"
+    },
+    "p069-n7-4": {
+      "key": "64:line:1"
+    },
+    "p069-n7-5": {
+      "key": "64:line:2"
+    },
+    "p069-n7-6": {
+      "key": "64:line:3"
+    },
+    "p069-n7-7": {
+      "key": "64:line:4"
+    },
+    "p069-n7-8": {
+      "key": "64:line:5"
+    },
+    "p069-n7-9": {
+      "key": "64:line:6"
+    },
+    "p070-n0-1": {
+      "key": "01:book-note"
+    },
+    "p070-n12-10": {
+      "key": "03:judgment"
+    },
+    "p070-n12-8": {
+      "key": "03:judgment"
+    },
+    "p070-n12-9": {
+      "key": "03:judgment"
+    },
+    "p070-n15-11": {
+      "key": "04:judgment"
+    },
+    "p070-n15-12": {
+      "key": "04:judgment"
+    },
+    "p070-n15-13": {
+      "key": "04:judgment"
+    },
+    "p070-n17-14": {
+      "key": "05:judgment"
+    },
+    "p070-n17-15": {
+      "key": "05:judgment"
+    },
+    "p070-n22-16": {
+      "key": "06:judgment"
+    },
+    "p070-n22-17": {
+      "key": "06:judgment"
+    },
+    "p070-n22-18": {
+      "key": "06:judgment"
+    },
+    "p070-n24-19": {
+      "key": "07:judgment"
+    },
+    "p070-n24-20": {
+      "key": "07:judgment"
+    },
+    "p070-n26-21": {
+      "key": "08:judgment"
+    },
+    "p070-n26-22": {
+      "key": "08:judgment"
+    },
+    "p070-n29-23": {
+      "key": "09:judgment"
+    },
+    "p070-n29-24": {
+      "key": "09:judgment"
+    },
+    "p070-n29-25": {
+      "key": "09:judgment"
+    },
+    "p070-n32-26": {
+      "key": "10:judgment"
+    },
+    "p070-n32-27": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p070-n32-28": {
+      "key": "10:judgment"
+    },
+    "p070-n33-29": {
+      "key": "11:judgment"
+    },
+    "p070-n34-30": {
+      "key": "12:judgment"
+    },
+    "p070-n37-31": {
+      "key": "13:judgment"
+    },
+    "p070-n37-32": {
+      "key": "13:judgment"
+    },
+    "p070-n39-33": {
+      "key": "14:judgment"
+    },
+    "p070-n39-34": {
+      "key": "14:judgment"
+    },
+    "p070-n4-2": {
+      "key": "01:judgment"
+    },
+    "p070-n4-3": {
+      "key": "01:judgment"
+    },
+    "p070-n41-35": {
+      "key": "15:judgment"
+    },
+    "p070-n41-36": {
+      "key": "15:judgment"
+    },
+    "p070-n44-37": {
+      "key": "16:judgment"
+    },
+    "p070-n44-38": {
+      "key": "16:judgment"
+    },
+    "p070-n44-39": {
+      "key": "16:judgment"
+    },
+    "p070-n47-40": {
+      "key": "17:judgment"
+    },
+    "p070-n49-41": {
+      "key": "18:judgment"
+    },
+    "p070-n49-42": {
+      "key": "18:judgment"
+    },
+    "p070-n53-43": {
+      "key": "19:judgment"
+    },
+    "p070-n56-44": {
+      "key": "20:judgment"
+    },
+    "p070-n56-45": {
+      "key": "20:judgment"
+    },
+    "p070-n59-46": {
+      "key": "21:judgment"
+    },
+    "p070-n63-47": {
+      "key": "22:judgment"
+    },
+    "p070-n63-48": {
+      "key": "22:judgment"
+    },
+    "p070-n65-49": {
+      "key": "23:judgment"
+    },
+    "p070-n70-50": {
+      "key": "24:judgment"
+    },
+    "p070-n70-51": {
+      "key": "24:judgment"
+    },
+    "p070-n72-52": {
+      "key": "25:judgment"
+    },
+    "p070-n76-53": {
+      "key": "26:judgment"
+    },
+    "p070-n76-54": {
+      "key": "26:judgment"
+    },
+    "p070-n76-55": {
+      "key": "26:judgment"
+    },
+    "p070-n76-56": {
+      "key": "26:judgment"
+    },
+    "p070-n78-57": {
+      "key": "27:judgment"
+    },
+    "p070-n78-58": {
+      "key": "27:judgment"
+    },
+    "p070-n82-59": {
+      "key": "28:judgment"
+    },
+    "p070-n82-60": {
+      "key": "28:judgment"
+    },
+    "p070-n86-61": {
+      "key": "29:judgment"
+    },
+    "p070-n86-62": {
+      "key": "29:judgment"
+    },
+    "p070-n88-63": {
+      "key": "30:judgment"
+    },
+    "p070-n88-64": {
+      "key": "30:judgment"
+    },
+    "p070-n9-4": {
+      "key": "02:judgment"
+    },
+    "p070-n9-5": {
+      "key": "02:judgment"
+    },
+    "p070-n9-6": {
+      "key": "02:judgment"
+    },
+    "p070-n9-7": {
+      "key": "02:judgment"
+    },
+    "p071-n103-73": {
+      "key": "61:judgment"
+    },
+    "p071-n103-74": {
+      "key": "61:judgment"
+    },
+    "p071-n103-75": {
+      "key": "61:judgment"
+    },
+    "p071-n108-76": {
+      "key": "62:judgment"
+    },
+    "p071-n108-77": {
+      "key": "62:judgment"
+    },
+    "p071-n108-78": {
+      "key": "62:judgment"
+    },
+    "p071-n108-79": {
+      "key": "62:judgment"
+    },
+    "p071-n11-6": {
+      "key": "34:judgment"
+    },
+    "p071-n11-7": {
+      "key": "34:judgment"
+    },
+    "p071-n112-80": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p071-n112-81": {
+      "key": "63:judgment"
+    },
+    "p071-n112-82": {
+      "key": "63:judgment"
+    },
+    "p071-n115-83": {
+      "key": "64:judgment"
+    },
+    "p071-n115-84": {
+      "key": "64:judgment"
+    },
+    "p071-n13-8": {
+      "key": "35:judgment"
+    },
+    "p071-n16-10": {
+      "key": "36:judgment"
+    },
+    "p071-n16-9": {
+      "key": "36:judgment"
+    },
+    "p071-n19-11": {
+      "key": "37:judgment"
+    },
+    "p071-n19-12": {
+      "key": "37:judgment"
+    },
+    "p071-n2-1": {
+      "key": "31:judgment"
+    },
+    "p071-n22-13": {
+      "key": "38:judgment"
+    },
+    "p071-n22-14": {
+      "key": "38:judgment"
+    },
+    "p071-n22-15": {
+      "key": "38:judgment"
+    },
+    "p071-n24-16": {
+      "key": "39:judgment"
+    },
+    "p071-n24-17": {
+      "key": "39:judgment"
+    },
+    "p071-n27-18": {
+      "key": "40:judgment"
+    },
+    "p071-n27-19": {
+      "key": "40:judgment"
+    },
+    "p071-n27-20": {
+      "key": "40:judgment"
+    },
+    "p071-n29-21": {
+      "key": "41:judgment"
+    },
+    "p071-n29-22": {
+      "key": "41:judgment"
+    },
+    "p071-n29-23": {
+      "key": "41:judgment"
+    },
+    "p071-n33-24": {
+      "key": "42:judgment"
+    },
+    "p071-n33-25": {
+      "key": "42:judgment",
+      "related_keys": [
+        "59:judgment",
+        "61:judgment"
+      ]
+    },
+    "p071-n33-26": {
+      "key": "42:judgment"
+    },
+    "p071-n33-27": {
+      "key": "42:judgment",
+      "continued_anchors": [
+        "p071-n33-28"
+      ]
+    },
+    "p071-n38-29": {
+      "key": "43:judgment"
+    },
+    "p071-n38-30": {
+      "key": "43:judgment"
+    },
+    "p071-n43-31": {
+      "key": "44:judgment"
+    },
+    "p071-n43-32": {
+      "key": "44:judgment"
+    },
+    "p071-n48-33": {
+      "key": "45:judgment"
+    },
+    "p071-n48-34": {
+      "key": "45:judgment"
+    },
+    "p071-n48-35": {
+      "key": "45:judgment"
+    },
+    "p071-n52-36": {
+      "key": "46:judgment"
+    },
+    "p071-n56-37": {
+      "key": "47:judgment"
+    },
+    "p071-n56-38": {
+      "key": "47:judgment"
+    },
+    "p071-n56-39": {
+      "key": "47:judgment"
+    },
+    "p071-n6-2": {
+      "key": "32:judgment"
+    },
+    "p071-n6-3": {
+      "key": "32:judgment"
+    },
+    "p071-n6-4": {
+      "key": "32:judgment"
+    },
+    "p071-n60-40": {
+      "key": "48:judgment"
+    },
+    "p071-n60-41": {
+      "key": "48:judgment"
+    },
+    "p071-n65-42": {
+      "key": "49:judgment"
+    },
+    "p071-n65-43": {
+      "key": "49:judgment"
+    },
+    "p071-n65-44": {
+      "key": "49:judgment"
+    },
+    "p071-n65-45": {
+      "key": "49:judgment"
+    },
+    "p071-n67-46": {
+      "key": "50:judgment"
+    },
+    "p071-n67-47": {
+      "key": "50:judgment"
+    },
+    "p071-n71-48": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p071-n71-49": {
+      "key": "51:judgment"
+    },
+    "p071-n71-50": {
+      "key": "51:judgment"
+    },
+    "p071-n73-51": {
+      "key": "52:judgment"
+    },
+    "p071-n73-52": {
+      "key": "52:judgment"
+    },
+    "p071-n78-53": {
+      "key": "53:judgment"
+    },
+    "p071-n78-54": {
+      "key": "53:judgment"
+    },
+    "p071-n78-55": {
+      "key": "53:judgment"
+    },
+    "p071-n82-56": {
+      "key": "54:judgment"
+    },
+    "p071-n82-57": {
+      "key": "54:judgment"
+    },
+    "p071-n82-58": {
+      "key": "54:judgment"
+    },
+    "p071-n82-59": {
+      "key": "54:judgment"
+    },
+    "p071-n86-60": {
+      "key": "55:judgment"
+    },
+    "p071-n86-61": {
+      "key": "55:judgment"
+    },
+    "p071-n88-62": {
+      "key": "56:judgment"
+    },
+    "p071-n9-5": {
+      "key": "33:judgment"
+    },
+    "p071-n90-63": {
+      "key": "57:judgment"
+    },
+    "p071-n90-64": {
+      "key": "57:judgment"
+    },
+    "p071-n92-65": {
+      "key": "58:judgment"
+    },
+    "p071-n95-66": {
+      "key": "59:judgment"
+    },
+    "p071-n95-67": {
+      "key": "59:judgment"
+    },
+    "p071-n95-68": {
+      "key": "59:judgment"
+    },
+    "p071-n99-69": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p071-n99-70": {
+      "key": "60:judgment"
+    },
+    "p071-n99-71": {
+      "key": "60:judgment"
+    },
+    "p071-n99-72": {
+      "key": "60:judgment"
+    },
+    "p072-n0-1": {
+      "key": "01:book-note"
+    },
+    "p072-n100-59": {
+      "key": "14:hexagram"
+    },
+    "p072-n100-60": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n107-61": {
+      "key": "15:hexagram"
+    },
+    "p072-n107-62": {
+      "key": "15:line:1"
+    },
+    "p072-n107-63": {
+      "key": "15:line:4"
+    },
+    "p072-n107-64": {
+      "key": "15:line:5"
+    },
+    "p072-n107-65": {
+      "key": "15:line:6"
+    },
+    "p072-n114-66": {
+      "key": "16:hexagram"
+    },
+    "p072-n114-67": {
+      "key": "16:line:1"
+    },
+    "p072-n114-68": {
+      "key": "16:line:2"
+    },
+    "p072-n114-69": {
+      "key": "16:line:5"
+    },
+    "p072-n114-70": {
+      "key": "16:line:6"
+    },
+    "p072-n121-71": {
+      "key": "17:hexagram"
+    },
+    "p072-n121-72": {
+      "key": "17:hexagram"
+    },
+    "p072-n128-73": {
+      "key": "18:hexagram"
+    },
+    "p072-n128-74": {
+      "key": "18:line:1"
+    },
+    "p072-n135-75": {
+      "key": "19:hexagram"
+    },
+    "p072-n135-76": {
+      "key": "19:line:2"
+    },
+    "p072-n135-77": {
+      "key": "19:line:6"
+    },
+    "p072-n142-78": {
+      "key": "20:hexagram"
+    },
+    "p072-n142-79": {
+      "key": "20:line:1"
+    },
+    "p072-n142-80": {
+      "key": "20:line:3"
+    },
+    "p072-n142-81": {
+      "key": "20:line:4"
+    },
+    "p072-n149-82": {
+      "key": "21:hexagram"
+    },
+    "p072-n149-83": {
+      "key": "21:line:1"
+    },
+    "p072-n149-84": {
+      "key": "21:line:2"
+    },
+    "p072-n149-85": {
+      "key": "21:line:4"
+    },
+    "p072-n15-3": {
+      "key": "02:hexagram"
+    },
+    "p072-n15-4": {
+      "key": "02:hexagram"
+    },
+    "p072-n15-5": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n156-86": {
+      "key": "22:hexagram"
+    },
+    "p072-n156-87": {
+      "key": "22:line:1"
+    },
+    "p072-n156-88": {
+      "key": "22:line:3"
+    },
+    "p072-n156-89": {
+      "key": "22:line:4"
+    },
+    "p072-n156-90": {
+      "key": "22:line:5"
+    },
+    "p072-n156-91": {
+      "key": "22:line:6"
+    },
+    "p072-n163-92": {
+      "key": "23:hexagram"
+    },
+    "p072-n163-93": {
+      "key": "23:line:1"
+    },
+    "p072-n163-94": {
+      "key": "23:line:2"
+    },
+    "p072-n163-95": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n163-96": {
+      "key": "23:line:5"
+    },
+    "p072-n163-97": {
+      "key": "23:line:6"
+    },
+    "p072-n170-100": {
+      "key": "24:line:2"
+    },
+    "p072-n170-101": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n170-98": {
+      "key": "24:hexagram"
+    },
+    "p072-n170-99": {
+      "key": "24:hexagram"
+    },
+    "p072-n177-102": {
+      "key": "25:hexagram"
+    },
+    "p072-n177-103": {
+      "key": "25:line:1"
+    },
+    "p072-n177-104": {
+      "key": "25:line:2"
+    },
+    "p072-n177-105": {
+      "key": "25:line:3"
+    },
+    "p072-n177-106": {
+      "key": "25:line:5"
+    },
+    "p072-n177-107": {
+      "key": "25:line:6"
+    },
+    "p072-n184-108": {
+      "key": "26:hexagram"
+    },
+    "p072-n184-109": {
+      "key": "26:line:1"
+    },
+    "p072-n184-110": {
+      "key": "26:line:3"
+    },
+    "p072-n184-111": {
+      "key": "26:line:4"
+    },
+    "p072-n191-112": {
+      "key": "27:hexagram"
+    },
+    "p072-n191-113": {
+      "key": "27:line:1"
+    },
+    "p072-n191-114": {
+      "key": "27:line:2"
+    },
+    "p072-n191-115": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n198-116": {
+      "key": "28:hexagram"
+    },
+    "p072-n198-117": {
+      "key": "28:line:2"
+    },
+    "p072-n198-118": {
+      "key": "28:line:3"
+    },
+    "p072-n198-119": {
+      "key": "28:line:5"
+    },
+    "p072-n205-120": {
+      "key": "29:hexagram"
+    },
+    "p072-n205-121": {
+      "key": "29:line:3"
+    },
+    "p072-n205-122": {
+      "key": "29:line:4"
+    },
+    "p072-n212-123": {
+      "key": "30:hexagram"
+    },
+    "p072-n212-124": {
+      "key": "30:line:2"
+    },
+    "p072-n212-125": {
+      "key": "30:line:3"
+    },
+    "p072-n212-126": {
+      "key": "30:line:4"
+    },
+    "p072-n22-6": {
+      "key": "03:hexagram"
+    },
+    "p072-n22-7": {
+      "key": "03:line:1"
+    },
+    "p072-n22-8": {
+      "key": "03:line:2"
+    },
+    "p072-n22-9": {
+      "key": "03:line:4"
+    },
+    "p072-n29-10": {
+      "key": "04:hexagram"
+    },
+    "p072-n29-11": {
+      "key": "04:line:1"
+    },
+    "p072-n29-12": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n29-13": {
+      "key": "04:line:3"
+    },
+    "p072-n29-14": {
+      "key": "04:line:4"
+    },
+    "p072-n29-15": {
+      "key": "04:line:5"
+    },
+    "p072-n29-16": {
+      "key": "04:line:6"
+    },
+    "p072-n36-17": {
+      "key": "05:hexagram"
+    },
+    "p072-n36-18": {
+      "key": "05:line:1"
+    },
+    "p072-n36-19": {
+      "key": "05:line:2"
+    },
+    "p072-n36-20": {
+      "key": "05:line:4"
+    },
+    "p072-n36-21": {
+      "key": "05:line:6"
+    },
+    "p072-n43-22": {
+      "key": "06:hexagram"
+    },
+    "p072-n43-23": {
+      "key": "06:line:2"
+    },
+    "p072-n43-24": {
+      "key": "06:line:4"
+    },
+    "p072-n43-25": {
+      "key": "06:line:6"
+    },
+    "p072-n50-26": {
+      "key": "07:hexagram"
+    },
+    "p072-n50-27": {
+      "key": "07:line:2"
+    },
+    "p072-n50-28": {
+      "key": "07:line:5"
+    },
+    "p072-n50-29": {
+      "key": "07:line:6"
+    },
+    "p072-n58-30": {
+      "key": "08:hexagram"
+    },
+    "p072-n58-31": {
+      "key": "08:line:1"
+    },
+    "p072-n58-32": {
+      "key": "08:line:5"
+    },
+    "p072-n65-33": {
+      "key": "09:hexagram"
+    },
+    "p072-n65-34": {
+      "key": "09:line:2"
+    },
+    "p072-n65-35": {
+      "key": "09:line:3"
+    },
+    "p072-n65-36": {
+      "key": "09:line:4"
+    },
+    "p072-n65-37": {
+      "key": "09:line:5"
+    },
+    "p072-n65-38": {
+      "key": "09:line:6",
+      "continued_anchors": [
+        "p072-n65-39"
+      ]
+    },
+    "p072-n7-2": {
+      "key": "01:hexagram"
+    },
+    "p072-n72-40": {
+      "key": "10:hexagram"
+    },
+    "p072-n72-41": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n72-42": {
+      "key": "10:line:5"
+    },
+    "p072-n79-43": {
+      "key": "11:hexagram"
+    },
+    "p072-n79-44": {
+      "key": "11:line:1"
+    },
+    "p072-n79-45": {
+      "key": "11:line:4"
+    },
+    "p072-n86-46": {
+      "key": "12:hexagram"
+    },
+    "p072-n86-47": {
+      "key": "12:line:1"
+    },
+    "p072-n86-48": {
+      "key": "12:line:2"
+    },
+    "p072-n86-49": {
+      "key": "12:line:3"
+    },
+    "p072-n86-50": {
+      "key": "12:line:4"
+    },
+    "p072-n86-51": {
+      "key": "12:line:5"
+    },
+    "p072-n93-52": {
+      "key": "13:hexagram"
+    },
+    "p072-n93-53": {
+      "key": "13:line:1"
+    },
+    "p072-n93-54": {
+      "key": "13:line:2"
+    },
+    "p072-n93-55": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n93-56": {
+      "key": "13:line:4"
+    },
+    "p072-n93-57": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p072-n93-58": {
+      "key": "13:line:6"
+    },
+    "p073-n101-62": {
+      "key": "44:hexagram"
+    },
+    "p073-n101-63": {
+      "key": "44:line:1"
+    },
+    "p073-n101-64": {
+      "key": "44:line:2"
+    },
+    "p073-n101-65": {
+      "key": "44:line:3"
+    },
+    "p073-n101-66": {
+      "key": "44:line:4"
+    },
+    "p073-n101-67": {
+      "key": "44:line:5"
+    },
+    "p073-n101-68": {
+      "key": "44:line:6"
+    },
+    "p073-n108-69": {
+      "key": "45:hexagram"
+    },
+    "p073-n108-70": {
+      "key": "45:line:3"
+    },
+    "p073-n108-71": {
+      "key": "45:line:5"
+    },
+    "p073-n108-72": {
+      "key": "45:line:6"
+    },
+    "p073-n115-73": {
+      "key": "46:hexagram"
+    },
+    "p073-n115-74": {
+      "key": "46:line:1"
+    },
+    "p073-n115-75": {
+      "key": "46:line:2"
+    },
+    "p073-n115-76": {
+      "key": "46:line:3"
+    },
+    "p073-n115-77": {
+      "key": "46:line:4"
+    },
+    "p073-n115-78": {
+      "key": "46:line:6"
+    },
+    "p073-n126-79": {
+      "key": "47:hexagram"
+    },
+    "p073-n126-80": {
+      "key": "47:line:1"
+    },
+    "p073-n126-81": {
+      "key": "47:line:2"
+    },
+    "p073-n126-82": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n126-83": {
+      "excluded": "Замечание об отсутствии дополнительного толкования в приложении."
+    },
+    "p073-n13-10": {
+      "key": "32:line:3"
+    },
+    "p073-n13-11": {
+      "key": "32:line:5"
+    },
+    "p073-n13-7": {
+      "key": "32:hexagram"
+    },
+    "p073-n13-8": {
+      "key": "32:line:1"
+    },
+    "p073-n13-9": {
+      "key": "32:line:2"
+    },
+    "p073-n135-84": {
+      "key": "48:hexagram"
+    },
+    "p073-n135-85": {
+      "key": "48:line:1"
+    },
+    "p073-n135-86": {
+      "key": "48:line:4"
+    },
+    "p073-n143-87": {
+      "key": "49:hexagram"
+    },
+    "p073-n143-88": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n152-89": {
+      "key": "50:hexagram"
+    },
+    "p073-n152-90": {
+      "key": "50:line:1"
+    },
+    "p073-n152-91": {
+      "key": "50:line:2"
+    },
+    "p073-n152-92": {
+      "key": "50:line:3"
+    },
+    "p073-n152-93": {
+      "key": "50:line:4"
+    },
+    "p073-n162-94": {
+      "key": "51:hexagram"
+    },
+    "p073-n162-95": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n162-96": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n169-100": {
+      "key": "52:line:4"
+    },
+    "p073-n169-101": {
+      "key": "52:line:5"
+    },
+    "p073-n169-97": {
+      "key": "52:hexagram"
+    },
+    "p073-n169-98": {
+      "key": "52:line:1"
+    },
+    "p073-n169-99": {
+      "key": "52:line:3"
+    },
+    "p073-n178-102": {
+      "key": "53:hexagram"
+    },
+    "p073-n178-103": {
+      "key": "53:line:1"
+    },
+    "p073-n178-104": {
+      "key": "53:line:2"
+    },
+    "p073-n178-105": {
+      "key": "53:line:3"
+    },
+    "p073-n178-106": {
+      "key": "53:line:4"
+    },
+    "p073-n178-107": {
+      "key": "53:line:5"
+    },
+    "p073-n178-108": {
+      "key": "53:line:6"
+    },
+    "p073-n186-109": {
+      "key": "54:hexagram"
+    },
+    "p073-n186-110": {
+      "key": "54:line:1"
+    },
+    "p073-n186-111": {
+      "key": "54:line:4"
+    },
+    "p073-n197-112": {
+      "key": "55:hexagram"
+    },
+    "p073-n197-113": {
+      "key": "55:line:1"
+    },
+    "p073-n197-114": {
+      "key": "55:line:2"
+    },
+    "p073-n197-115": {
+      "key": "55:line:3"
+    },
+    "p073-n197-116": {
+      "key": "55:line:4"
+    },
+    "p073-n197-117": {
+      "key": "55:line:6"
+    },
+    "p073-n20-12": {
+      "key": "33:hexagram"
+    },
+    "p073-n20-13": {
+      "excluded": "Замечание об отсутствии дополнительного толкования в приложении."
+    },
+    "p073-n206-118": {
+      "key": "56:hexagram"
+    },
+    "p073-n206-119": {
+      "key": "56:line:1"
+    },
+    "p073-n206-120": {
+      "key": "56:line:2"
+    },
+    "p073-n206-121": {
+      "key": "56:line:3"
+    },
+    "p073-n206-122": {
+      "key": "56:line:4"
+    },
+    "p073-n206-123": {
+      "key": "56:line:5"
+    },
+    "p073-n206-124": {
+      "key": "56:line:6"
+    },
+    "p073-n215-125": {
+      "key": "57:hexagram"
+    },
+    "p073-n215-126": {
+      "key": "57:line:2"
+    },
+    "p073-n215-127": {
+      "key": "57:line:3"
+    },
+    "p073-n215-128": {
+      "key": "57:line:6"
+    },
+    "p073-n222-129": {
+      "key": "58:hexagram"
+    },
+    "p073-n222-130": {
+      "key": "58:line:1"
+    },
+    "p073-n222-131": {
+      "key": "58:line:3"
+    },
+    "p073-n222-132": {
+      "key": "58:line:5"
+    },
+    "p073-n222-133": {
+      "key": "58:line:6"
+    },
+    "p073-n229-134": {
+      "key": "59:hexagram"
+    },
+    "p073-n229-135": {
+      "key": "59:line:1"
+    },
+    "p073-n229-136": {
+      "key": "59:line:2"
+    },
+    "p073-n229-137": {
+      "key": "59:line:5"
+    },
+    "p073-n229-138": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n236-139": {
+      "key": "60:hexagram"
+    },
+    "p073-n236-140": {
+      "key": "60:line:1"
+    },
+    "p073-n236-141": {
+      "key": "60:line:2"
+    },
+    "p073-n236-142": {
+      "key": "60:line:3"
+    },
+    "p073-n236-143": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n243-144": {
+      "key": "61:hexagram"
+    },
+    "p073-n243-145": {
+      "key": "61:line:1"
+    },
+    "p073-n243-146": {
+      "key": "61:line:2"
+    },
+    "p073-n251-147": {
+      "key": "62:hexagram"
+    },
+    "p073-n251-148": {
+      "key": "62:line:1"
+    },
+    "p073-n251-149": {
+      "key": "62:line:2"
+    },
+    "p073-n251-150": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n251-151": {
+      "key": "62:line:5"
+    },
+    "p073-n259-152": {
+      "key": "63:hexagram"
+    },
+    "p073-n259-153": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n266-154": {
+      "key": "64:hexagram"
+    },
+    "p073-n266-155": {
+      "key": "64:line:1"
+    },
+    "p073-n266-156": {
+      "key": "64:line:2"
+    },
+    "p073-n266-157": {
+      "key": "64:line:4"
+    },
+    "p073-n266-158": {
+      "key": "64:line:6"
+    },
+    "p073-n27-14": {
+      "key": "34:hexagram"
+    },
+    "p073-n27-15": {
+      "key": "34:line:1"
+    },
+    "p073-n27-16": {
+      "key": "34:line:2"
+    },
+    "p073-n27-17": {
+      "excluded": "Замечание об отсутствии дополнительного толкования в приложении."
+    },
+    "p073-n27-18": {
+      "key": "34:line:5"
+    },
+    "p073-n34-19": {
+      "key": "35:hexagram"
+    },
+    "p073-n34-20": {
+      "key": "35:line:1"
+    },
+    "p073-n34-21": {
+      "key": "35:line:2"
+    },
+    "p073-n34-22": {
+      "key": "35:line:6"
+    },
+    "p073-n41-23": {
+      "key": "36:hexagram"
+    },
+    "p073-n41-24": {
+      "key": "36:line:1"
+    },
+    "p073-n41-25": {
+      "key": "36:line:2"
+    },
+    "p073-n41-26": {
+      "key": "36:line:3"
+    },
+    "p073-n41-27": {
+      "key": "36:line:4"
+    },
+    "p073-n48-28": {
+      "key": "37:hexagram"
+    },
+    "p073-n48-29": {
+      "key": "37:line:1"
+    },
+    "p073-n48-30": {
+      "key": "37:line:2"
+    },
+    "p073-n48-31": {
+      "key": "37:line:4"
+    },
+    "p073-n48-32": {
+      "key": "37:line:5"
+    },
+    "p073-n48-33": {
+      "key": "37:line:6"
+    },
+    "p073-n56-34": {
+      "key": "38:hexagram"
+    },
+    "p073-n56-35": {
+      "excluded": "Bare cross-reference, no independent explanation or clarification of the reading."
+    },
+    "p073-n6-1": {
+      "key": "31:hexagram"
+    },
+    "p073-n6-2": {
+      "key": "31:line:1"
+    },
+    "p073-n6-3": {
+      "key": "31:line:2"
+    },
+    "p073-n6-4": {
+      "key": "31:line:3"
+    },
+    "p073-n6-5": {
+      "key": "31:line:4"
+    },
+    "p073-n6-6": {
+      "key": "31:line:5"
+    },
+    "p073-n64-36": {
+      "key": "39:hexagram"
+    },
+    "p073-n64-37": {
+      "key": "39:line:2"
+    },
+    "p073-n64-38": {
+      "key": "39:line:3"
+    },
+    "p073-n64-39": {
+      "key": "39:line:4"
+    },
+    "p073-n64-40": {
+      "key": "39:line:5"
+    },
+    "p073-n64-41": {
+      "key": "39:line:6"
+    },
+    "p073-n71-42": {
+      "key": "40:hexagram"
+    },
+    "p073-n71-43": {
+      "key": "40:line:2"
+    },
+    "p073-n71-44": {
+      "key": "40:line:4"
+    },
+    "p073-n71-45": {
+      "key": "40:line:5"
+    },
+    "p073-n78-46": {
+      "key": "41:hexagram"
+    },
+    "p073-n78-47": {
+      "key": "41:line:1"
+    },
+    "p073-n78-48": {
+      "key": "41:line:2"
+    },
+    "p073-n78-49": {
+      "key": "41:line:3"
+    },
+    "p073-n78-50": {
+      "key": "41:line:5"
+    },
+    "p073-n78-51": {
+      "key": "41:line:6"
+    },
+    "p073-n85-52": {
+      "key": "42:hexagram"
+    },
+    "p073-n85-53": {
+      "key": "42:line:1"
+    },
+    "p073-n85-54": {
+      "key": "42:line:2"
+    },
+    "p073-n85-55": {
+      "key": "42:line:3"
+    },
+    "p073-n85-56": {
+      "key": "42:line:6"
+    },
+    "p073-n93-57": {
+      "key": "43:hexagram"
+    },
+    "p073-n93-58": {
+      "key": "43:hexagram"
+    },
+    "p073-n93-59": {
+      "key": "43:line:2"
+    },
+    "p073-n93-60": {
+      "key": "43:line:3"
+    },
+    "p073-n93-61": {
+      "key": "43:line:5"
+    },
+    "p074-n11-1": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n11-2": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n11-3": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n17-4": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n17-5": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n22-6": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n22-7": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n22-8": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n26-10": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n26-11": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n26-12": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n26-13": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n26-9": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-14": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-15": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-16": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-17": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-18": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-19": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n35-20": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n38-21": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n38-22": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n38-23": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n40-24": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n40-25": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n40-26": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n52-27": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n52-28": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n52-29": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n52-30": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-31": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-32": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-33": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-34": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-35": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-36": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-37": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-38": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-39": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-40": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-41": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n62-42": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n69-43": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n69-44": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n69-45": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n69-46": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n69-47": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n69-48": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-49": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-50": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-51": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-52": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-53": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-54": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-55": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-56": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n80-57": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n88-58": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n88-59": {
+      "excluded": "Identifies an editorial issue of misplaced material, without explaining the line."
+    },
+    "p074-n88-60": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n88-61": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n88-62": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n88-63": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p074-n88-64": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n22-10": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n22-11": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n22-12": {
+      "key": "16:hexagram"
+    },
+    "p075-n22-13": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n22-7": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n22-8": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n22-9": {
+      "key": "42:hexagram",
+      "related_keys": [
+        "21:hexagram"
+      ]
+    },
+    "p075-n26-14": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n26-15": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n26-16": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n26-17": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n29-18": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n29-19": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n29-20": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n29-21": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n43-22": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n43-23": {
+      "key": "31:line:4"
+    },
+    "p075-n43-24": {
+      "key": "47:line:3"
+    },
+    "p075-n43-25": {
+      "excluded": "Только отсылка к верхней черте 40."
+    },
+    "p075-n43-26": {
+      "key": "21:line:1"
+    },
+    "p075-n43-27": {
+      "key": "21:line:6"
+    },
+    "p075-n43-28": {
+      "excluded": "Bare pointer to the corresponding note."
+    },
+    "p075-n43-29": {
+      "excluded": "Subject identification only."
+    },
+    "p075-n43-30": {
+      "key": "16:line:2"
+    },
+    "p075-n43-31": {
+      "key": "24:line:1"
+    },
+    "p075-n43-32": {
+      "key": "41:line:3"
+    },
+    "p075-n43-33": {
+      "excluded": "Чистая отсылка к лемме. Печатное «fifth line» ошибочно. Цитата приложения относится к 42:line:6."
+    },
+    "p075-n47-34": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n47-35": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n47-36": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n51-37": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n51-38": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n51-39": {
+      "key": "10:hexagram",
+      "related_keys": [
+        "15:hexagram",
+        "24:hexagram",
+        "32:hexagram",
+        "41:hexagram",
+        "42:hexagram",
+        "47:hexagram",
+        "48:hexagram",
+        "57:hexagram"
+      ]
+    },
+    "p075-n55-40": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n55-41": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n55-42": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n61-43": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n61-44": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n61-45": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n61-46": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n61-47": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n63-48": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n63-49": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n63-50": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n64-51": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n71-52": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n71-53": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n71-54": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n71-55": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n9-1": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n9-2": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n9-3": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n9-4": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n9-5": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p075-n9-6": {
+      "excluded": "General matter on the chapter, methods, cosmology, or organisation of the classic."
+    },
+    "p076-n0-1": {
+      "excluded": "General appendix title and attribution."
+    },
+    "p076-n0-10": {
+      "excluded": "Summary of chapter arrangement only."
+    },
+    "p076-n0-11": {
+      "key": "01:hexagram",
+      "related_keys": [
+        "01:line:1",
+        "01:line:2"
+      ]
+    },
+    "p076-n0-12": {
+      "excluded": "Bare cross-reference to paragraph 6."
+    },
+    "p076-n0-13": {
+      "key": "01:hexagram",
+      "related_keys": [
+        "01:line:4",
+        "01:line:5",
+        "01:line:6"
+      ]
+    },
+    "p076-n0-14": {
+      "key": "01:special:yong9"
+    },
+    "p076-n0-15": {
+      "excluded": "Summary of chapter arrangement only."
+    },
+    "p076-n0-16": {
+      "key": "01:judgment"
+    },
+    "p076-n0-17": {
+      "key": "01:line:5",
+      "related_keys": [
+        "01:hexagram"
+      ]
+    },
+    "p076-n0-18": {
+      "excluded": "General transition between chapters."
+    },
+    "p076-n0-19": {
+      "key": "01:line:1"
+    },
+    "p076-n0-2": {
+      "key": "01:judgment"
+    },
+    "p076-n0-20": {
+      "key": "01:line:2"
+    },
+    "p076-n0-21": {
+      "key": "01:line:3"
+    },
+    "p076-n0-22": {
+      "key": "01:line:4"
+    },
+    "p076-n0-23": {
+      "key": "01:line:5"
+    },
+    "p076-n0-24": {
+      "key": "01:line:6"
+    },
+    "p076-n0-3": {
+      "key": "01:judgment"
+    },
+    "p076-n0-4": {
+      "key": "01:hexagram"
+    },
+    "p076-n0-5": {
+      "key": "01:line:2"
+    },
+    "p076-n0-6": {
+      "key": "01:line:5"
+    },
+    "p076-n0-7": {
+      "key": "01:line:6"
+    },
+    "p076-n0-8": {
+      "key": "01:hexagram"
+    },
+    "p076-n0-9": {
+      "key": "01:special:yong9"
+    },
+    "p077-n0-1": {
+      "excluded": "Section synopsis and reference to the introduction, without exegesis of the quoted line."
+    },
+    "p080-n0-1": {
+      "excluded": "General preface or reference without a separate explanation."
+    },
+    "p080-n0-2": {
+      "key": "03:hexagram"
+    },
+    "p080-n0-3": {
+      "key": "05:hexagram",
+      "related_keys": [
+        "06:hexagram"
+      ]
+    },
+    "p080-n0-4": {
+      "key": "07:hexagram"
+    },
+    "p080-n0-5": {
+      "key": "10:hexagram"
+    },
+    "p080-n0-6": {
+      "key": "14:hexagram",
+      "related_keys": [
+        "15:hexagram"
+      ]
+    },
+    "p080-n0-7": {
+      "excluded": "General preface or reference without a separate explanation."
+    },
+    "p080-n0-8": {
+      "excluded": "General preface or reference without a separate explanation."
+    }
+  },
+  "note_pages": {
+    "p038-n7-1": [
+      {
+        "start": "128",
+        "end": "129"
+      }
+    ],
+    "p075-n43-24": [
+      {
+        "start": "394",
+        "end": "394"
+      }
+    ],
+    "p075-n43-25": [
+      {
+        "start": "394",
+        "end": "394"
+      }
+    ],
+    "p075-n43-26": [
+      {
+        "start": "394",
+        "end": "394"
+      }
+    ],
+    "p075-n43-27": [
+      {
+        "start": "394",
+        "end": "394"
+      }
+    ],
+    "p075-n43-28": [
+      {
+        "start": "394",
+        "end": "394"
+      }
+    ],
+    "p075-n43-29": [
+      {
+        "start": "394",
+        "end": "394"
+      }
+    ],
+    "p075-n43-30": [
+      {
+        "start": "394",
+        "end": "395"
+      }
+    ],
+    "p075-n43-31": [
+      {
+        "start": "395",
+        "end": "395"
+      }
+    ],
+    "p075-n43-32": [
+      {
+        "start": "395",
+        "end": "395"
+      }
+    ],
+    "p075-n43-33": [
+      {
+        "start": "395",
+        "end": "395"
+      }
+    ]
+  },
+  "note_scans": {
+    "p038-n7-1": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n161",
+      "https://archive.org/details/sacredbooksofchi16conf/page/n162"
+    ],
+    "p075-n43-24": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427"
+    ],
+    "p075-n43-25": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427"
+    ],
+    "p075-n43-26": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427"
+    ],
+    "p075-n43-27": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427"
+    ],
+    "p075-n43-28": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427"
+    ],
+    "p075-n43-29": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427"
+    ],
+    "p075-n43-30": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n427",
+      "https://archive.org/details/sacredbooksofchi16conf/page/n428"
+    ],
+    "p075-n43-31": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n428"
+    ],
+    "p075-n43-32": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n428"
+    ],
+    "p075-n43-33": [
+      "https://archive.org/details/sacredbooksofchi16conf/page/n428"
+    ]
+  },
+  "passages": [
+    {
+      "layer": "xici-shang",
+      "key": "61:line:2",
+      "spans": [
+        [
+          5369
+        ],
+        [
+          5370
+        ],
+        [
+          5371
+        ],
+        [
+          5372
+        ],
+        [
+          5374
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "13:line:5",
+      "spans": [
+        [
+          5376
+        ],
+        [
+          5377
+        ],
+        [
+          5378
+        ],
+        [
+          5379
+        ],
+        [
+          5380
+        ],
+        [
+          5381
+        ],
+        [
+          5382
+        ],
+        [
+          5383
+        ],
+        [
+          5384
+        ],
+        [
+          5385
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "28:line:1",
+      "spans": [
+        [
+          5387
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "15:line:3",
+      "spans": [
+        [
+          5389
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "01:line:6",
+      "spans": [
+        [
+          5391
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "60:line:1",
+      "spans": [
+        [
+          5393
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "40:line:3",
+      "spans": [
+        [
+          5395
+        ]
+      ]
+    },
+    {
+      "layer": "xici-shang",
+      "key": "14:line:6",
+      "spans": [
+        [
+          5504
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "30:hexagram",
+      "spans": [
+        [
+          5569
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "42:hexagram",
+      "spans": [
+        [
+          5571
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "21:hexagram",
+      "spans": [
+        [
+          5573
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "14:line:6",
+      "spans": [
+        [
+          5575,
+          "After the death of Shăn-năng, there arose Hwang Tî, Yâo, and Shun. They carried through the (necessarily occurring) changes, so that the people did (what was required of them) without being wearied; yea, they exerted such a spirit-like transformation, that the people felt constrained to approve their (ordinances) as right. When a series of changes has run all its course, another change ensues. When it obtains free course, it will continue long. Hence it was that ‘these (sovereigns) were helped by Heaven; they had good fortune, and their every movement was advantageous.’"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "01:hexagram",
+      "spans": [
+        [
+          5575,
+          "Hwang Tî, Yâo, and Shun (simply) wore their upper and [384] lower garments (as patterns to the people), and good order was secured all under heaven. The idea of all this was taken, probably, from Khien and Khwăn (the first and eighth trigrams, or the first and second hexagrams)."
+        ]
+      ],
+      "related_keys": [
+        "02:hexagram"
+      ],
+      "case_id": "legge-appendix-iii-5575-robes",
+      "mapping_note": "Образ одежды включён по согласованному прецеденту «Чжоу и». Оговорка Легга о триграммах и гексаграммах сохранена."
+    },
+    {
+      "layer": "xici-xia",
+      "key": "59:hexagram",
+      "spans": [
+        [
+          5577
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "17:hexagram",
+      "spans": [
+        [
+          5579
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "16:hexagram",
+      "spans": [
+        [
+          5581
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "62:hexagram",
+      "spans": [
+        [
+          5583
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "38:hexagram",
+      "spans": [
+        [
+          5585
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "34:hexagram",
+      "spans": [
+        [
+          5587
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "28:hexagram",
+      "spans": [
+        [
+          5589
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "43:hexagram",
+      "spans": [
+        [
+          5591
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "31:line:4",
+      "spans": [
+        [
+          5639
+        ],
+        [
+          5641
+        ],
+        [
+          5643
+        ],
+        [
+          5645
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "47:line:3",
+      "spans": [
+        [
+          5647
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "40:line:6",
+      "spans": [
+        [
+          5649
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "21:line:1",
+      "spans": [
+        [
+          5651
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "21:line:6",
+      "spans": [
+        [
+          5653
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "12:line:5",
+      "spans": [
+        [
+          5655
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "50:line:4",
+      "spans": [
+        [
+          5657
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "16:line:2",
+      "spans": [
+        [
+          5659
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "24:line:1",
+      "spans": [
+        [
+          5661
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "41:line:3",
+      "spans": [
+        [
+          5663
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "42:line:6",
+      "spans": [
+        [
+          5665
+        ]
+      ],
+      "mapping_note": "Примечание Легга указывает пятую черту. Цитата соответствует шестой черте 益.",
+      "scans": [
+        "https://archive.org/details/sacredbooksofchi16conf/page/n428"
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "10:hexagram",
+      "spans": [
+        [
+          5702,
+          "Therefore (the 10th diagram), Lî, shows us the foundation of virtue;"
+        ],
+        [
+          5704,
+          "In Lî we have the perfection of harmony;"
+        ],
+        [
+          5706,
+          "(The use of) Lî appears in the harmony of the conduct;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "15:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 15th), Hsien, its handle;"
+        ],
+        [
+          5704,
+          "in Hsien, we have the giving honour to others, [398] and the distinction thence arising;"
+        ],
+        [
+          5706,
+          "of Hsien, in the regulation of ceremonies;"
+        ]
+      ],
+      "mapping_note": "Написание Hsien подтверждено печатью. Печатный номер 15 и лемма 謙 в 繫辭 определяют структурный ключ.",
+      "scans": [
+        "https://archive.org/details/sacredbooksofchi16conf/page/n430"
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "24:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 24th), Fû, its root;"
+        ],
+        [
+          5704,
+          "in Fû we have what is small (at first), but there is in it a (nice) discrimination of (the qualities of) things;"
+        ],
+        [
+          5706,
+          "of Fû, in self-knowledge;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "32:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 32nd), Hăng, its solidity;"
+        ],
+        [
+          5704,
+          "in Hăng we have a mixed experience, but without any weariness;"
+        ],
+        [
+          5706,
+          "of Hăng, in uniformity of virtue;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "41:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 41st), Sun, its cultivation;"
+        ],
+        [
+          5704,
+          "in Sun we have difficulty in the beginning and ease in the end;"
+        ],
+        [
+          5706,
+          "of Sun, in keeping what is harmful at a distance;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "42:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 42nd), Yî, its abundance;"
+        ],
+        [
+          5704,
+          "in Yî we have abundance of growth without any contrivance;"
+        ],
+        [
+          5706,
+          "of Yî, in the promotion of what is advantageous;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "47:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 47th), Khwăn, its exercise of discrimination;"
+        ],
+        [
+          5704,
+          "in Khwăn we have the pressure of extreme difficulty, ending in a free course;"
+        ],
+        [
+          5706,
+          "of Khwăn, in the diminution of resentments;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "48:hexagram",
+      "spans": [
+        [
+          5702,
+          "(the 48th), ȝing, its field;"
+        ],
+        [
+          5704,
+          "in ȝing we have abiding in one’s place and at the same time removal (to meet the movement of others);"
+        ],
+        [
+          5706,
+          "of ȝing, in the discrimination of what is righteous;"
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "57:hexagram",
+      "spans": [
+        [
+          5702,
+          "and (the 57th), Sun, its regulation."
+        ],
+        [
+          5704,
+          "and in Sun we have the weighing of things (and action accordingly), but secretly and unobserved."
+        ],
+        [
+          5706,
+          "and of Sun, in the doing of what is appropriate to time and to circumstances."
+        ]
+      ]
+    },
+    {
+      "layer": "xici-xia",
+      "key": "01:hexagram",
+      "related_keys": [
+        "02:hexagram"
+      ],
+      "spans": [
+        [
+          5774
+        ]
+      ],
+      "mapping_note": "Легг прямо обозначает оба предмета как гексаграммы."
+    },
+    {
+      "layer": "xugua",
+      "key": "03:hexagram",
+      "spans": [
+        [
+          6053,
+          "Kun denotes filling up."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "03:hexagram",
+      "spans": [
+        [
+          6055,
+          "Kun is descriptive of things on their first production."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "04:hexagram",
+      "spans": [
+        [
+          6055,
+          "Măng is descriptive of what is undeveloped, — the young of creatures and things."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "05:hexagram",
+      "spans": [
+        [
+          6055,
+          "Hsü is descriptive of the way in which meat and drink (come to be supplied)²."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "07:hexagram",
+      "spans": [
+        [
+          6057,
+          "Sze has the signification of multitudes³"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "08:hexagram",
+      "spans": [
+        [
+          6057,
+          "between multitudes there must be some bond of union. Hence it is followed by Pî, which denotes being attached to."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "10:hexagram",
+      "spans": [
+        [
+          6059,
+          "The treading (on what is proper) leads to Thâi, which issues in a state of freedom and repose"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "11:hexagram",
+      "spans": [
+        [
+          6061,
+          "Thâi denotes things having free course."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "12:hexagram",
+      "spans": [
+        [
+          6061,
+          "Phî (denoting being shut up and restricted)."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "18:hexagram",
+      "spans": [
+        [
+          6063,
+          "Kû means (the performance of) services."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "19:hexagram",
+      "spans": [
+        [
+          6063,
+          "Lin means great⁶."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "21:hexagram",
+      "spans": [
+        [
+          6065,
+          "Shih Ho means union."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "22:hexagram",
+      "spans": [
+        [
+          6065,
+          "Pî denotes adorning."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "23:hexagram",
+      "spans": [
+        [
+          6065,
+          "Po denotes decay and overthrow."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "24:hexagram",
+      "spans": [
+        [
+          6067,
+          "Things cannot be done away for ever. When decadence and overthrow have completed their work at one end, redintegration commences at the other; and hence Po is followed by Fû."
+        ]
+      ],
+      "related_keys": [
+        "23:hexagram"
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "25:hexagram",
+      "spans": [
+        [
+          6067,
+          "the freedom from disorder and insincerity (which this name denotes)"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "27:hexagram",
+      "spans": [
+        [
+          6069,
+          "Î denotes nourishing."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "29:hexagram",
+      "spans": [
+        [
+          6069,
+          "Khân denotes falling into peril."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "30:hexagram",
+      "spans": [
+        [
+          6069,
+          "Lî denotes being attached, or adhering, to."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "32:hexagram",
+      "spans": [
+        [
+          6093,
+          "The rule for the relation of husband and wife is that it should be long-enduring. Hence Hsien is followed by Hăng. Hăng denotes long enduring⁷."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "33:hexagram",
+      "spans": [
+        [
+          6095,
+          "Thun denotes withdrawing."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "35:hexagram",
+      "spans": [
+        [
+          6095,
+          "ȝin denotes advancing."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "36:hexagram",
+      "spans": [
+        [
+          6095,
+          "Î denotes being wounded."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "38:hexagram",
+      "spans": [
+        [
+          6097,
+          "Khwei denotes misunderstanding and division"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "39:hexagram",
+      "spans": [
+        [
+          6097,
+          "Kien denotes difficulties"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "40:hexagram",
+      "spans": [
+        [
+          6097,
+          "Kieh, which denotes relaxation and ease."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "43:hexagram",
+      "spans": [
+        [
+          6099,
+          "Kwai denotes dispersion."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "44:hexagram",
+      "spans": [
+        [
+          6099,
+          "Kâu, which denotes such meeting."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "45:hexagram",
+      "spans": [
+        [
+          6101,
+          "When things meet together, a collection is then formed. Hence Kâu is followed by Ȝhui, which name denotes being collected."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "46:hexagram",
+      "spans": [
+        [
+          6101,
+          "When (good men) are collected and mount to the highest places, there results what we call an upward advance; and hence Ȝhui is followed by Shăng."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "49:hexagram",
+      "spans": [
+        [
+          6103,
+          "Ko (denoting change)."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "50:hexagram",
+      "spans": [
+        [
+          6105,
+          "For changing the substance of things there is nothing equal to the caldron; and hence Kŏ is followed by Ting."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "51:hexagram",
+      "spans": [
+        [
+          6105,
+          "Kăn conveys the idea of putting in motion."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "52:hexagram",
+      "spans": [
+        [
+          6105,
+          "Kăn, which gives the idea of arresting or stopping."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "53:hexagram",
+      "spans": [
+        [
+          6105,
+          "Kien, which gives the idea of [438] (gradually) advancing."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "55:hexagram",
+      "spans": [
+        [
+          6105,
+          "Făng, which conveys the idea of being great."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "56:hexagram",
+      "spans": [
+        [
+          6107,
+          "Lü (denoting travellers or strangers). We have in it the idea of strangers who have no place to receive them"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "57:hexagram",
+      "spans": [
+        [
+          6107,
+          "Sûn, which gives the idea of (penetrating and) entering."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "58:hexagram",
+      "spans": [
+        [
+          6109,
+          "Tui denotes pleasure and satisfaction."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "59:hexagram",
+      "spans": [
+        [
+          6109,
+          "Hwan, which denotes separation and division."
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "60:hexagram",
+      "spans": [
+        [
+          6111,
+          "Ȝieh (or the system of regulations) having been established, men believe in it"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "61:hexagram",
+      "spans": [
+        [
+          6111,
+          "When men have the belief which Kung Fû implies, they are sure to carry it into practice"
+        ]
+      ]
+    },
+    {
+      "layer": "xugua",
+      "key": "62:hexagram",
+      "spans": [
+        [
+          6113,
+          "He that surpasses others is sure to remedy (evils that exist), and therefore Hsiâo Kwo is succeeded by Kî Ȝî."
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "01:hexagram",
+      "spans": [
+        [
+          6121
+        ]
+      ],
+      "related_keys": [
+        "02:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "08:hexagram",
+      "spans": [
+        [
+          6122
+        ]
+      ],
+      "related_keys": [
+        "07:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "19:hexagram",
+      "spans": [
+        [
+          6123
+        ],
+        [
+          6124
+        ]
+      ],
+      "related_keys": [
+        "20:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "03:hexagram",
+      "spans": [
+        [
+          6126
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "04:hexagram",
+      "spans": [
+        [
+          6127
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "41:hexagram",
+      "related_keys": [
+        "42:hexagram"
+      ],
+      "spans": [
+        [
+          6129,
+          "In Sun and Yî are seen  "
+        ],
+        [
+          6130
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "51:hexagram",
+      "spans": [
+        [
+          6129,
+          "51, 52. Kăn starts; Kăn stops."
+        ]
+      ],
+      "related_keys": [
+        "52:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "26:hexagram",
+      "spans": [
+        [
+          6132
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "25:hexagram",
+      "spans": [
+        [
+          6133
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "45:hexagram",
+      "spans": [
+        [
+          6137
+        ]
+      ],
+      "related_keys": [
+        "46:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "15:hexagram",
+      "spans": [
+        [
+          6138
+        ]
+      ],
+      "related_keys": [
+        "16:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "21:hexagram",
+      "spans": [
+        [
+          6140
+        ],
+        [
+          6141
+        ]
+      ],
+      "related_keys": [
+        "22:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "58:hexagram",
+      "spans": [
+        [
+          6142
+        ]
+      ],
+      "related_keys": [
+        "57:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "17:hexagram",
+      "spans": [
+        [
+          6143
+        ]
+      ],
+      "related_keys": [
+        "18:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "23:hexagram",
+      "spans": [
+        [
+          6145
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "24:hexagram",
+      "spans": [
+        [
+          6146
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "35:hexagram",
+      "spans": [
+        [
+          6148
+        ],
+        [
+          6149
+        ]
+      ],
+      "related_keys": [
+        "36:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "48:hexagram",
+      "spans": [
+        [
+          6150
+        ]
+      ],
+      "related_keys": [
+        "47:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "31:hexagram",
+      "spans": [
+        [
+          6152
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "32:hexagram",
+      "spans": [
+        [
+          6153
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "59:hexagram",
+      "spans": [
+        [
+          6154
+        ]
+      ],
+      "related_keys": [
+        "60:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "40:hexagram",
+      "spans": [
+        [
+          6156
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "39:hexagram",
+      "spans": [
+        [
+          6157
+        ]
+      ],
+      "mapping_note": "В печати указан № 41. Kien и описание соответствуют № 39 蹇.",
+      "scans": [
+        "https://archive.org/details/sacredbooksofchi16conf/page/n475"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "38:hexagram",
+      "spans": [
+        [
+          6159
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "37:hexagram",
+      "spans": [
+        [
+          6160
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "12:hexagram",
+      "related_keys": [
+        "11:hexagram"
+      ],
+      "spans": [
+        [
+          6164
+        ]
+      ],
+      "case_id": "legge-appendix-vii-6164-opposition",
+      "mapping_note": "Противопоставление 否 и 泰 включено по аналогии с китайскими источниками."
+    },
+    {
+      "layer": "zagua",
+      "key": "34:hexagram",
+      "spans": [
+        [
+          6165
+        ]
+      ],
+      "related_keys": [
+        "33:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "14:hexagram",
+      "spans": [
+        [
+          6167
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "13:hexagram",
+      "spans": [
+        [
+          6168
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "50:hexagram",
+      "spans": [
+        [
+          6170
+        ]
+      ],
+      "related_keys": [
+        "49:hexagram"
+      ],
+      "mapping_note": "В печати указаны № 50 и № 51. Ko и описание соответствуют № 49 革.",
+      "scans": [
+        "https://archive.org/details/sacredbooksofchi16conf/page/n476"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "61:hexagram",
+      "spans": [
+        [
+          6171
+        ]
+      ],
+      "related_keys": [
+        "62:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "55:hexagram",
+      "spans": [
+        [
+          6173
+        ]
+      ],
+      "related_keys": [
+        "56:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "30:hexagram",
+      "spans": [
+        [
+          6174
+        ]
+      ],
+      "related_keys": [
+        "29:hexagram"
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "09:hexagram",
+      "spans": [
+        [
+          6175
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "10:hexagram",
+      "spans": [
+        [
+          6176
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "05:hexagram",
+      "spans": [
+        [
+          6178
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "06:hexagram",
+      "spans": [
+        [
+          6179
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "28:hexagram",
+      "spans": [
+        [
+          6180
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "44:hexagram",
+      "spans": [
+        [
+          6182
+        ],
+        [
+          6183
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "53:hexagram",
+      "spans": [
+        [
+          6185
+        ],
+        [
+          6186
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "27:hexagram",
+      "spans": [
+        [
+          6188
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "63:hexagram",
+      "spans": [
+        [
+          6189
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "54:hexagram",
+      "spans": [
+        [
+          6193
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "64:hexagram",
+      "spans": [
+        [
+          6194
+        ]
+      ]
+    },
+    {
+      "layer": "zagua",
+      "key": "43:hexagram",
+      "spans": [
+        [
+          6196
+        ],
+        [
+          6197
+        ]
+      ]
+    }
+  ],
+  "note_annotation": "Согласование содержательной разметки по локальным якорям после независимой сверки. См. docs/chunking/legge-reconciliation.json."
+}

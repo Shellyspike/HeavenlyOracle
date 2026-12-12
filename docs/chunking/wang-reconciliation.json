@@ -1,0 +1,5639 @@
+{
+  "matched_characters_by_attribution": {
+    "Древнекитайский канон (текст в редакции 四部叢刊本)": 15927,
+    "Ван Би": 31925,
+    "Хань Канбо 韓康伯": 957
+  },
+  "differences_by_line_and_key": [
+    {
+      "line": 57,
+      "final_assignment": [
+        "tuan",
+        "01:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 71,
+      "final_assignment": [
+        "da-xiang",
+        "01:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 79,
+      "final_assignment": [
+        "wenyan",
+        "01:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "文"
+    },
+    {
+      "line": 81,
+      "final_assignment": [
+        "wenyan",
+        "01:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "言曰"
+    },
+    {
+      "line": 151,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:special:yong9",
+        "Ван Би"
+      ],
+      "comparison_text": "此一章全以人事明之也九陽也陽剛直之物也夫"
+    },
+    {
+      "line": 153,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:special:yong9",
+        "Ван Би"
+      ],
+      "comparison_text": "能全用剛直放逺善柔非天下至理未之能也故乾元用九則天下治也夫識物之動則其所以然之理皆可知也龍之爲德"
+    },
+    {
+      "line": 155,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:special:yong9",
+        "Ван Би"
+      ],
+      "comparison_text": "不爲妄者也潛而勿用何乎必窮處於下也見而在田必以時之通舎也以爻爲人以位爲時人不妄動則時皆可知也文王"
+    },
+    {
+      "line": 157,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:special:yong9",
+        "Ван Би"
+      ],
+      "comparison_text": "明夷則主可知矣仲尼旅人則國可知矣"
+    },
+    {
+      "line": 165,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:special:yong9",
+        "Ван Би"
+      ],
+      "comparison_text": "此一章全說天氣以明之也九剛直之物唯乾體能用之用純剛以觀天天則可見矣"
+    },
+    {
+      "line": 167,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:judgment",
+        "Ван Би"
+      ],
+      "comparison_text": "不爲乾元何能通物之始不性其情何能"
+    },
+    {
+      "line": 169,
+      "final_assignment": [
+        "wenyan",
+        "01:hexagram",
+        "Ван Би"
+      ],
+      "independent_assignment": [
+        "wenyan",
+        "01:judgment",
+        "Ван Би"
+      ],
+      "comparison_text": "乆行其正是故始而亨者必乾元也利而正者必性情也"
+    },
+    {
+      "line": 211,
+      "final_assignment": [
+        "tuan",
+        "02:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 225,
+      "final_assignment": [
+        "da-xiang",
+        "02:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 231,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 235,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 243,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 249,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 253,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 257,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 259,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 261,
+      "final_assignment": [
+        "xiao-xiang",
+        "02:special:yong6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 261,
+      "final_assignment": [
+        "wenyan",
+        "02:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "文言曰"
+    },
+    {
+      "line": 301,
+      "final_assignment": [
+        "tuan",
+        "03:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 309,
+      "final_assignment": [
+        "da-xiang",
+        "03:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 315,
+      "final_assignment": [
+        "xiao-xiang",
+        "03:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 327,
+      "final_assignment": [
+        "xiao-xiang",
+        "03:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 335,
+      "final_assignment": [
+        "xiao-xiang",
+        "03:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 339,
+      "final_assignment": [
+        "xiao-xiang",
+        "03:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 345,
+      "final_assignment": [
+        "xiao-xiang",
+        "03:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 349,
+      "final_assignment": [
+        "xiao-xiang",
+        "03:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 359,
+      "final_assignment": [
+        "tuan",
+        "04:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 371,
+      "final_assignment": [
+        "da-xiang",
+        "04:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 377,
+      "final_assignment": [
+        "xiao-xiang",
+        "04:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 383,
+      "final_assignment": [
+        "xiao-xiang",
+        "04:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 391,
+      "final_assignment": [
+        "xiao-xiang",
+        "04:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 395,
+      "final_assignment": [
+        "xiao-xiang",
+        "04:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 397,
+      "final_assignment": [
+        "xiao-xiang",
+        "04:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 403,
+      "final_assignment": [
+        "xiao-xiang",
+        "04:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 407,
+      "final_assignment": [
+        "tuan",
+        "05:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 415,
+      "final_assignment": [
+        "da-xiang",
+        "05:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 419,
+      "final_assignment": [
+        "xiao-xiang",
+        "05:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 425,
+      "final_assignment": [
+        "xiao-xiang",
+        "05:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 429,
+      "final_assignment": [
+        "xiao-xiang",
+        "05:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 435,
+      "final_assignment": [
+        "xiao-xiang",
+        "05:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 439,
+      "final_assignment": [
+        "xiao-xiang",
+        "05:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 447,
+      "final_assignment": [
+        "xiao-xiang",
+        "05:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 455,
+      "final_assignment": [
+        "tuan",
+        "06:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 467,
+      "final_assignment": [
+        "da-xiang",
+        "06:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 475,
+      "final_assignment": [
+        "xiao-xiang",
+        "06:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 481,
+      "final_assignment": [
+        "xiao-xiang",
+        "06:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 489,
+      "final_assignment": [
+        "xiao-xiang",
+        "06:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 493,
+      "final_assignment": [
+        "xiao-xiang",
+        "06:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 497,
+      "final_assignment": [
+        "xiao-xiang",
+        "06:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 501,
+      "final_assignment": [
+        "xiao-xiang",
+        "06:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 507,
+      "final_assignment": [
+        "tuan",
+        "07:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 511,
+      "final_assignment": [
+        "da-xiang",
+        "07:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 517,
+      "final_assignment": [
+        "xiao-xiang",
+        "07:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 521,
+      "final_assignment": [
+        "xiao-xiang",
+        "07:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 525,
+      "final_assignment": [
+        "xiao-xiang",
+        "07:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 529,
+      "final_assignment": [
+        "xiao-xiang",
+        "07:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 537,
+      "final_assignment": [
+        "xiao-xiang",
+        "07:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 543,
+      "final_assignment": [
+        "xiao-xiang",
+        "07:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 549,
+      "final_assignment": [
+        "tuan",
+        "08:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 559,
+      "final_assignment": [
+        "da-xiang",
+        "08:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 561,
+      "final_assignment": [
+        "da-xiang",
+        "08:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 569,
+      "final_assignment": [
+        "xiao-xiang",
+        "08:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 573,
+      "final_assignment": [
+        "xiao-xiang",
+        "08:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 575,
+      "final_assignment": [
+        "xiao-xiang",
+        "08:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 579,
+      "final_assignment": [
+        "xiao-xiang",
+        "08:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 589,
+      "final_assignment": [
+        "xiao-xiang",
+        "08:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 593,
+      "final_assignment": [
+        "xiao-xiang",
+        "08:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 599,
+      "final_assignment": [
+        "tuan",
+        "09:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 615,
+      "final_assignment": [
+        "da-xiang",
+        "09:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 619,
+      "final_assignment": [
+        "xiao-xiang",
+        "09:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 623,
+      "final_assignment": [
+        "xiao-xiang",
+        "09:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 627,
+      "final_assignment": [
+        "xiao-xiang",
+        "09:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 633,
+      "final_assignment": [
+        "xiao-xiang",
+        "09:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 637,
+      "final_assignment": [
+        "xiao-xiang",
+        "09:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 645,
+      "final_assignment": [
+        "xiao-xiang",
+        "09:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 655,
+      "final_assignment": [
+        "tuan",
+        "10:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 663,
+      "final_assignment": [
+        "da-xiang",
+        "10:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 667,
+      "final_assignment": [
+        "xiao-xiang",
+        "10:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 673,
+      "final_assignment": [
+        "xiao-xiang",
+        "10:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 679,
+      "final_assignment": [
+        "xiao-xiang",
+        "10:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 687,
+      "final_assignment": [
+        "xiao-xiang",
+        "10:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 691,
+      "final_assignment": [
+        "xiao-xiang",
+        "10:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 695,
+      "final_assignment": [
+        "xiao-xiang",
+        "10:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 707,
+      "final_assignment": [
+        "tuan",
+        "11:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 713,
+      "final_assignment": [
+        "da-xiang",
+        "11:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 715,
+      "final_assignment": [
+        "da-xiang",
+        "11:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 721,
+      "final_assignment": [
+        "xiao-xiang",
+        "11:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 727,
+      "final_assignment": [
+        "xiao-xiang",
+        "11:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 737,
+      "final_assignment": [
+        "xiao-xiang",
+        "11:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 743,
+      "final_assignment": [
+        "xiao-xiang",
+        "11:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 749,
+      "final_assignment": [
+        "xiao-xiang",
+        "11:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 755,
+      "final_assignment": [
+        "xiao-xiang",
+        "11:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 757,
+      "final_assignment": [
+        "tuan",
+        "12:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖"
+    },
+    {
+      "line": 759,
+      "final_assignment": [
+        "tuan",
+        "12:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 765,
+      "final_assignment": [
+        "da-xiang",
+        "12:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 771,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 775,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 777,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 779,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 783,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 789,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 791,
+      "final_assignment": [
+        "xiao-xiang",
+        "12:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 797,
+      "final_assignment": [
+        "tuan",
+        "13:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 805,
+      "final_assignment": [
+        "da-xiang",
+        "13:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 811,
+      "final_assignment": [
+        "xiao-xiang",
+        "13:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 815,
+      "final_assignment": [
+        "xiao-xiang",
+        "13:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 821,
+      "final_assignment": [
+        "xiao-xiang",
+        "13:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 827,
+      "final_assignment": [
+        "xiao-xiang",
+        "13:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 835,
+      "final_assignment": [
+        "xiao-xiang",
+        "13:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 839,
+      "final_assignment": [
+        "xiao-xiang",
+        "13:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 845,
+      "final_assignment": [
+        "tuan",
+        "14:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 853,
+      "final_assignment": [
+        "da-xiang",
+        "14:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 859,
+      "final_assignment": [
+        "xiao-xiang",
+        "14:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 863,
+      "final_assignment": [
+        "xiao-xiang",
+        "14:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 867,
+      "final_assignment": [
+        "xiao-xiang",
+        "14:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 873,
+      "final_assignment": [
+        "xiao-xiang",
+        "14:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 879,
+      "final_assignment": [
+        "xiao-xiang",
+        "14:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 887,
+      "final_assignment": [
+        "xiao-xiang",
+        "14:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 889,
+      "final_assignment": [
+        "tuan",
+        "15:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 897,
+      "final_assignment": [
+        "da-xiang",
+        "15:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 903,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 905,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 909,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 913,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 917,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 919,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 921,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 923,
+      "final_assignment": [
+        "xiao-xiang",
+        "15:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 929,
+      "final_assignment": [
+        "tuan",
+        "16:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 937,
+      "final_assignment": [
+        "da-xiang",
+        "16:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 941,
+      "final_assignment": [
+        "xiao-xiang",
+        "16:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 947,
+      "final_assignment": [
+        "xiao-xiang",
+        "16:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 951,
+      "final_assignment": [
+        "xiao-xiang",
+        "16:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 957,
+      "final_assignment": [
+        "xiao-xiang",
+        "16:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 961,
+      "final_assignment": [
+        "xiao-xiang",
+        "16:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 965,
+      "final_assignment": [
+        "xiao-xiang",
+        "16:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 969,
+      "final_assignment": [
+        "tuan",
+        "17:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 977,
+      "final_assignment": [
+        "da-xiang",
+        "17:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 983,
+      "final_assignment": [
+        "xiao-xiang",
+        "17:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 989,
+      "final_assignment": [
+        "xiao-xiang",
+        "17:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 997,
+      "final_assignment": [
+        "xiao-xiang",
+        "17:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1003,
+      "final_assignment": [
+        "xiao-xiang",
+        "17:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1007,
+      "final_assignment": [
+        "xiao-xiang",
+        "17:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1013,
+      "final_assignment": [
+        "xiao-xiang",
+        "17:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1019,
+      "final_assignment": [
+        "tuan",
+        "18:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1029,
+      "final_assignment": [
+        "da-xiang",
+        "18:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1037,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1041,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1043,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1045,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1047,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1049,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1053,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1057,
+      "final_assignment": [
+        "xiao-xiang",
+        "18:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1059,
+      "final_assignment": [
+        "tuan",
+        "19:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1065,
+      "final_assignment": [
+        "da-xiang",
+        "19:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1071,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1073,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1077,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1083,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1087,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1091,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1095,
+      "final_assignment": [
+        "xiao-xiang",
+        "19:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1101,
+      "final_assignment": [
+        "tuan",
+        "20:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1109,
+      "final_assignment": [
+        "da-xiang",
+        "20:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1115,
+      "final_assignment": [
+        "xiao-xiang",
+        "20:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1121,
+      "final_assignment": [
+        "xiao-xiang",
+        "20:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1123,
+      "final_assignment": [
+        "xiao-xiang",
+        "20:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1129,
+      "final_assignment": [
+        "xiao-xiang",
+        "20:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1133,
+      "final_assignment": [
+        "xiao-xiang",
+        "20:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1139,
+      "final_assignment": [
+        "xiao-xiang",
+        "20:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1153,
+      "final_assignment": [
+        "tuan",
+        "21:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1161,
+      "final_assignment": [
+        "da-xiang",
+        "21:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1169,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1173,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1179,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1183,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1191,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1193,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1195,
+      "final_assignment": [
+        "xiao-xiang",
+        "21:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1197,
+      "final_assignment": [
+        "tuan",
+        "22:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1209,
+      "final_assignment": [
+        "da-xiang",
+        "22:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1215,
+      "final_assignment": [
+        "xiao-xiang",
+        "22:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1219,
+      "final_assignment": [
+        "xiao-xiang",
+        "22:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1223,
+      "final_assignment": [
+        "xiao-xiang",
+        "22:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1229,
+      "final_assignment": [
+        "xiao-xiang",
+        "22:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1235,
+      "final_assignment": [
+        "xiao-xiang",
+        "22:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1239,
+      "final_assignment": [
+        "xiao-xiang",
+        "22:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1241,
+      "final_assignment": [
+        "tuan",
+        "23:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1247,
+      "final_assignment": [
+        "da-xiang",
+        "23:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1253,
+      "final_assignment": [
+        "xiao-xiang",
+        "23:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1257,
+      "final_assignment": [
+        "xiao-xiang",
+        "23:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1261,
+      "final_assignment": [
+        "xiao-xiang",
+        "23:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1265,
+      "final_assignment": [
+        "xiao-xiang",
+        "23:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1271,
+      "final_assignment": [
+        "xiao-xiang",
+        "23:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1275,
+      "final_assignment": [
+        "xiao-xiang",
+        "23:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1281,
+      "final_assignment": [
+        "tuan",
+        "24:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1293,
+      "final_assignment": [
+        "da-xiang",
+        "24:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1301,
+      "final_assignment": [
+        "xiao-xiang",
+        "24:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1305,
+      "final_assignment": [
+        "xiao-xiang",
+        "24:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1309,
+      "final_assignment": [
+        "xiao-xiang",
+        "24:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1313,
+      "final_assignment": [
+        "xiao-xiang",
+        "24:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1317,
+      "final_assignment": [
+        "xiao-xiang",
+        "24:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1323,
+      "final_assignment": [
+        "xiao-xiang",
+        "24:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1329,
+      "final_assignment": [
+        "tuan",
+        "25:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1343,
+      "final_assignment": [
+        "da-xiang",
+        "25:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1349,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1353,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1359,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1361,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1363,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1367,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1371,
+      "final_assignment": [
+        "xiao-xiang",
+        "25:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1373,
+      "final_assignment": [
+        "tuan",
+        "26:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖"
+    },
+    {
+      "line": 1375,
+      "final_assignment": [
+        "tuan",
+        "26:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1383,
+      "final_assignment": [
+        "da-xiang",
+        "26:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1387,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1389,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1393,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1401,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1405,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1409,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1411,
+      "final_assignment": [
+        "xiao-xiang",
+        "26:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1415,
+      "final_assignment": [
+        "tuan",
+        "27:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1421,
+      "final_assignment": [
+        "da-xiang",
+        "27:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1429,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1435,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1439,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1441,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1447,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1453,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1459,
+      "final_assignment": [
+        "xiao-xiang",
+        "27:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1461,
+      "final_assignment": [
+        "tuan",
+        "28:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1469,
+      "final_assignment": [
+        "da-xiang",
+        "28:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1473,
+      "final_assignment": [
+        "xiao-xiang",
+        "28:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1481,
+      "final_assignment": [
+        "xiao-xiang",
+        "28:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1485,
+      "final_assignment": [
+        "xiao-xiang",
+        "28:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1489,
+      "final_assignment": [
+        "xiao-xiang",
+        "28:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1495,
+      "final_assignment": [
+        "xiao-xiang",
+        "28:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1499,
+      "final_assignment": [
+        "xiao-xiang",
+        "28:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1505,
+      "final_assignment": [
+        "tuan",
+        "29:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1519,
+      "final_assignment": [
+        "da-xiang",
+        "29:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1527,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1533,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1537,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1539,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1545,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1551,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1555,
+      "final_assignment": [
+        "xiao-xiang",
+        "29:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1563,
+      "final_assignment": [
+        "tuan",
+        "30:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1569,
+      "final_assignment": [
+        "da-xiang",
+        "30:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1575,
+      "final_assignment": [
+        "xiao-xiang",
+        "30:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1577,
+      "final_assignment": [
+        "xiao-xiang",
+        "30:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1583,
+      "final_assignment": [
+        "xiao-xiang",
+        "30:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1589,
+      "final_assignment": [
+        "xiao-xiang",
+        "30:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1595,
+      "final_assignment": [
+        "xiao-xiang",
+        "30:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1599,
+      "final_assignment": [
+        "xiao-xiang",
+        "30:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1613,
+      "final_assignment": [
+        "tuan",
+        "31:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1625,
+      "final_assignment": [
+        "da-xiang",
+        "31:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1629,
+      "final_assignment": [
+        "xiao-xiang",
+        "31:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1633,
+      "final_assignment": [
+        "xiao-xiang",
+        "31:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1637,
+      "final_assignment": [
+        "xiao-xiang",
+        "31:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1645,
+      "final_assignment": [
+        "xiao-xiang",
+        "31:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1651,
+      "final_assignment": [
+        "xiao-xiang",
+        "31:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1653,
+      "final_assignment": [
+        "xiao-xiang",
+        "31:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1659,
+      "final_assignment": [
+        "tuan",
+        "32:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1675,
+      "final_assignment": [
+        "da-xiang",
+        "32:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1681,
+      "final_assignment": [
+        "xiao-xiang",
+        "32:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1683,
+      "final_assignment": [
+        "xiao-xiang",
+        "32:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1689,
+      "final_assignment": [
+        "xiao-xiang",
+        "32:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1691,
+      "final_assignment": [
+        "xiao-xiang",
+        "32:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1695,
+      "final_assignment": [
+        "xiao-xiang",
+        "32:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1701,
+      "final_assignment": [
+        "xiao-xiang",
+        "32:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1703,
+      "final_assignment": [
+        "tuan",
+        "33:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1709,
+      "final_assignment": [
+        "da-xiang",
+        "33:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1715,
+      "final_assignment": [
+        "xiao-xiang",
+        "33:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1719,
+      "final_assignment": [
+        "xiao-xiang",
+        "33:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1725,
+      "final_assignment": [
+        "xiao-xiang",
+        "33:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1729,
+      "final_assignment": [
+        "xiao-xiang",
+        "33:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1733,
+      "final_assignment": [
+        "xiao-xiang",
+        "33:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1737,
+      "final_assignment": [
+        "xiao-xiang",
+        "33:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1739,
+      "final_assignment": [
+        "tuan",
+        "34:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1745,
+      "final_assignment": [
+        "da-xiang",
+        "34:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1751,
+      "final_assignment": [
+        "xiao-xiang",
+        "34:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1753,
+      "final_assignment": [
+        "xiao-xiang",
+        "34:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1759,
+      "final_assignment": [
+        "xiao-xiang",
+        "34:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1765,
+      "final_assignment": [
+        "xiao-xiang",
+        "34:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1771,
+      "final_assignment": [
+        "xiao-xiang",
+        "34:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1777,
+      "final_assignment": [
+        "xiao-xiang",
+        "34:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1781,
+      "final_assignment": [
+        "tuan",
+        "35:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖"
+    },
+    {
+      "line": 1783,
+      "final_assignment": [
+        "tuan",
+        "35:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1789,
+      "final_assignment": [
+        "da-xiang",
+        "35:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1795,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1805,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1807,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1811,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1815,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1817,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1821,
+      "final_assignment": [
+        "xiao-xiang",
+        "35:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1825,
+      "final_assignment": [
+        "tuan",
+        "36:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1831,
+      "final_assignment": [
+        "da-xiang",
+        "36:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1841,
+      "final_assignment": [
+        "xiao-xiang",
+        "36:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1847,
+      "final_assignment": [
+        "xiao-xiang",
+        "36:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1853,
+      "final_assignment": [
+        "xiao-xiang",
+        "36:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1857,
+      "final_assignment": [
+        "xiao-xiang",
+        "36:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1861,
+      "final_assignment": [
+        "xiao-xiang",
+        "36:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1865,
+      "final_assignment": [
+        "xiao-xiang",
+        "36:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1871,
+      "final_assignment": [
+        "tuan",
+        "37:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1879,
+      "final_assignment": [
+        "da-xiang",
+        "37:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1885,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1889,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1895,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1899,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1901,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1905,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1911,
+      "final_assignment": [
+        "xiao-xiang",
+        "37:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1915,
+      "final_assignment": [
+        "tuan",
+        "38:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1925,
+      "final_assignment": [
+        "da-xiang",
+        "38:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1933,
+      "final_assignment": [
+        "xiao-xiang",
+        "38:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1937,
+      "final_assignment": [
+        "xiao-xiang",
+        "38:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1945,
+      "final_assignment": [
+        "xiao-xiang",
+        "38:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1953,
+      "final_assignment": [
+        "xiao-xiang",
+        "38:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1957,
+      "final_assignment": [
+        "xiao-xiang",
+        "38:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1967,
+      "final_assignment": [
+        "xiao-xiang",
+        "38:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1975,
+      "final_assignment": [
+        "tuan",
+        "39:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 1983,
+      "final_assignment": [
+        "da-xiang",
+        "39:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1987,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1991,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 1993,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 1995,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 1999,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2003,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2007,
+      "final_assignment": [
+        "xiao-xiang",
+        "39:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2017,
+      "final_assignment": [
+        "tuan",
+        "40:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2027,
+      "final_assignment": [
+        "da-xiang",
+        "40:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2031,
+      "final_assignment": [
+        "xiao-xiang",
+        "40:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2039,
+      "final_assignment": [
+        "xiao-xiang",
+        "40:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2043,
+      "final_assignment": [
+        "xiao-xiang",
+        "40:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2047,
+      "final_assignment": [
+        "xiao-xiang",
+        "40:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2053,
+      "final_assignment": [
+        "xiao-xiang",
+        "40:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2059,
+      "final_assignment": [
+        "xiao-xiang",
+        "40:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2063,
+      "final_assignment": [
+        "tuan",
+        "41:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2081,
+      "final_assignment": [
+        "da-xiang",
+        "41:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2087,
+      "final_assignment": [
+        "xiao-xiang",
+        "41:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2093,
+      "final_assignment": [
+        "xiao-xiang",
+        "41:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2101,
+      "final_assignment": [
+        "xiao-xiang",
+        "41:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2105,
+      "final_assignment": [
+        "xiao-xiang",
+        "41:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2111,
+      "final_assignment": [
+        "xiao-xiang",
+        "41:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2119,
+      "final_assignment": [
+        "xiao-xiang",
+        "41:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2121,
+      "final_assignment": [
+        "tuan",
+        "42:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2133,
+      "final_assignment": [
+        "da-xiang",
+        "42:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2139,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2149,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2159,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2163,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2165,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2171,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2177,
+      "final_assignment": [
+        "xiao-xiang",
+        "42:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2197,
+      "final_assignment": [
+        "tuan",
+        "43:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2207,
+      "final_assignment": [
+        "da-xiang",
+        "43:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2215,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2219,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2229,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2235,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2241,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2243,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2245,
+      "final_assignment": [
+        "xiao-xiang",
+        "43:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2249,
+      "final_assignment": [
+        "tuan",
+        "44:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2257,
+      "final_assignment": [
+        "da-xiang",
+        "44:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2267,
+      "final_assignment": [
+        "xiao-xiang",
+        "44:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2273,
+      "final_assignment": [
+        "xiao-xiang",
+        "44:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2277,
+      "final_assignment": [
+        "xiao-xiang",
+        "44:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2281,
+      "final_assignment": [
+        "xiao-xiang",
+        "44:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2287,
+      "final_assignment": [
+        "xiao-xiang",
+        "44:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2291,
+      "final_assignment": [
+        "xiao-xiang",
+        "44:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2299,
+      "final_assignment": [
+        "tuan",
+        "45:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2311,
+      "final_assignment": [
+        "da-xiang",
+        "45:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2319,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2325,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2327,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2333,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2337,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2341,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2347,
+      "final_assignment": [
+        "xiao-xiang",
+        "45:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2351,
+      "final_assignment": [
+        "tuan",
+        "46:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2357,
+      "final_assignment": [
+        "da-xiang",
+        "46:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2359,
+      "final_assignment": [
+        "da-xiang",
+        "46:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2363,
+      "final_assignment": [
+        "xiao-xiang",
+        "46:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2367,
+      "final_assignment": [
+        "xiao-xiang",
+        "46:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2369,
+      "final_assignment": [
+        "xiao-xiang",
+        "46:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2375,
+      "final_assignment": [
+        "xiao-xiang",
+        "46:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2377,
+      "final_assignment": [
+        "xiao-xiang",
+        "46:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2381,
+      "final_assignment": [
+        "xiao-xiang",
+        "46:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2387,
+      "final_assignment": [
+        "tuan",
+        "47:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2395,
+      "final_assignment": [
+        "da-xiang",
+        "47:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2403,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2405,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2415,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2421,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2429,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2439,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2449,
+      "final_assignment": [
+        "xiao-xiang",
+        "47:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2457,
+      "final_assignment": [
+        "tuan",
+        "48:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2463,
+      "final_assignment": [
+        "da-xiang",
+        "48:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2471,
+      "final_assignment": [
+        "xiao-xiang",
+        "48:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2479,
+      "final_assignment": [
+        "xiao-xiang",
+        "48:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2485,
+      "final_assignment": [
+        "xiao-xiang",
+        "48:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2489,
+      "final_assignment": [
+        "xiao-xiang",
+        "48:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2493,
+      "final_assignment": [
+        "xiao-xiang",
+        "48:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2497,
+      "final_assignment": [
+        "xiao-xiang",
+        "48:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2505,
+      "final_assignment": [
+        "tuan",
+        "49:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2517,
+      "final_assignment": [
+        "da-xiang",
+        "49:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2523,
+      "final_assignment": [
+        "xiao-xiang",
+        "49:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2529,
+      "final_assignment": [
+        "xiao-xiang",
+        "49:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2533,
+      "final_assignment": [
+        "xiao-xiang",
+        "49:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2539,
+      "final_assignment": [
+        "xiao-xiang",
+        "49:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2543,
+      "final_assignment": [
+        "xiao-xiang",
+        "49:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2549,
+      "final_assignment": [
+        "xiao-xiang",
+        "49:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2557,
+      "final_assignment": [
+        "tuan",
+        "50:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2567,
+      "final_assignment": [
+        "da-xiang",
+        "50:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2575,
+      "final_assignment": [
+        "xiao-xiang",
+        "50:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2583,
+      "final_assignment": [
+        "xiao-xiang",
+        "50:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2591,
+      "final_assignment": [
+        "xiao-xiang",
+        "50:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2597,
+      "final_assignment": [
+        "xiao-xiang",
+        "50:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2601,
+      "final_assignment": [
+        "xiao-xiang",
+        "50:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2607,
+      "final_assignment": [
+        "xiao-xiang",
+        "50:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2617,
+      "final_assignment": [
+        "tuan",
+        "51:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2623,
+      "final_assignment": [
+        "da-xiang",
+        "51:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2627,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2635,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2639,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2643,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2647,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2655,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2657,
+      "final_assignment": [
+        "xiao-xiang",
+        "51:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2667,
+      "final_assignment": [
+        "tuan",
+        "52:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2677,
+      "final_assignment": [
+        "da-xiang",
+        "52:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2681,
+      "final_assignment": [
+        "xiao-xiang",
+        "52:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2685,
+      "final_assignment": [
+        "xiao-xiang",
+        "52:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2691,
+      "final_assignment": [
+        "xiao-xiang",
+        "52:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2695,
+      "final_assignment": [
+        "xiao-xiang",
+        "52:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2699,
+      "final_assignment": [
+        "xiao-xiang",
+        "52:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2701,
+      "final_assignment": [
+        "xiao-xiang",
+        "52:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2707,
+      "final_assignment": [
+        "tuan",
+        "53:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2711,
+      "final_assignment": [
+        "da-xiang",
+        "53:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2719,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2721,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2723,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2725,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2731,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2737,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2743,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2747,
+      "final_assignment": [
+        "xiao-xiang",
+        "53:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2753,
+      "final_assignment": [
+        "tuan",
+        "54:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2761,
+      "final_assignment": [
+        "da-xiang",
+        "54:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2769,
+      "final_assignment": [
+        "xiao-xiang",
+        "54:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2773,
+      "final_assignment": [
+        "xiao-xiang",
+        "54:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2777,
+      "final_assignment": [
+        "xiao-xiang",
+        "54:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2781,
+      "final_assignment": [
+        "xiao-xiang",
+        "54:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2789,
+      "final_assignment": [
+        "xiao-xiang",
+        "54:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2797,
+      "final_assignment": [
+        "xiao-xiang",
+        "54:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2815,
+      "final_assignment": [
+        "tuan",
+        "55:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2823,
+      "final_assignment": [
+        "da-xiang",
+        "55:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2825,
+      "final_assignment": [
+        "da-xiang",
+        "55:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2829,
+      "final_assignment": [
+        "xiao-xiang",
+        "55:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2839,
+      "final_assignment": [
+        "xiao-xiang",
+        "55:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2845,
+      "final_assignment": [
+        "xiao-xiang",
+        "55:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2849,
+      "final_assignment": [
+        "xiao-xiang",
+        "55:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2855,
+      "final_assignment": [
+        "xiao-xiang",
+        "55:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2863,
+      "final_assignment": [
+        "xiao-xiang",
+        "55:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2871,
+      "final_assignment": [
+        "tuan",
+        "56:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2879,
+      "final_assignment": [
+        "da-xiang",
+        "56:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 2881,
+      "final_assignment": [
+        "da-xiang",
+        "56:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2885,
+      "final_assignment": [
+        "xiao-xiang",
+        "56:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2891,
+      "final_assignment": [
+        "xiao-xiang",
+        "56:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2895,
+      "final_assignment": [
+        "xiao-xiang",
+        "56:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2901,
+      "final_assignment": [
+        "xiao-xiang",
+        "56:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2907,
+      "final_assignment": [
+        "xiao-xiang",
+        "56:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2915,
+      "final_assignment": [
+        "xiao-xiang",
+        "56:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2921,
+      "final_assignment": [
+        "tuan",
+        "57:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖"
+    },
+    {
+      "line": 2923,
+      "final_assignment": [
+        "tuan",
+        "57:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 2927,
+      "final_assignment": [
+        "da-xiang",
+        "57:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2931,
+      "final_assignment": [
+        "xiao-xiang",
+        "57:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2939,
+      "final_assignment": [
+        "xiao-xiang",
+        "57:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2941,
+      "final_assignment": [
+        "xiao-xiang",
+        "57:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2947,
+      "final_assignment": [
+        "xiao-xiang",
+        "57:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2955,
+      "final_assignment": [
+        "xiao-xiang",
+        "57:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2959,
+      "final_assignment": [
+        "xiao-xiang",
+        "57:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2963,
+      "final_assignment": [
+        "tuan",
+        "58:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 2971,
+      "final_assignment": [
+        "da-xiang",
+        "58:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2975,
+      "final_assignment": [
+        "xiao-xiang",
+        "58:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2977,
+      "final_assignment": [
+        "xiao-xiang",
+        "58:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2981,
+      "final_assignment": [
+        "xiao-xiang",
+        "58:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2985,
+      "final_assignment": [
+        "xiao-xiang",
+        "58:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2989,
+      "final_assignment": [
+        "xiao-xiang",
+        "58:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2991,
+      "final_assignment": [
+        "xiao-xiang",
+        "58:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 2995,
+      "final_assignment": [
+        "tuan",
+        "59:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖"
+    },
+    {
+      "line": 2997,
+      "final_assignment": [
+        "tuan",
+        "59:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 3005,
+      "final_assignment": [
+        "da-xiang",
+        "59:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3009,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3013,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3017,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3021,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 3023,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 3027,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3031,
+      "final_assignment": [
+        "xiao-xiang",
+        "59:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3033,
+      "final_assignment": [
+        "tuan",
+        "60:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 3043,
+      "final_assignment": [
+        "da-xiang",
+        "60:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3047,
+      "final_assignment": [
+        "xiao-xiang",
+        "60:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3051,
+      "final_assignment": [
+        "xiao-xiang",
+        "60:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3055,
+      "final_assignment": [
+        "xiao-xiang",
+        "60:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3057,
+      "final_assignment": [
+        "xiao-xiang",
+        "60:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3061,
+      "final_assignment": [
+        "xiao-xiang",
+        "60:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3065,
+      "final_assignment": [
+        "xiao-xiang",
+        "60:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3069,
+      "final_assignment": [
+        "tuan",
+        "61:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 3081,
+      "final_assignment": [
+        "da-xiang",
+        "61:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3085,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 3087,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 3093,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3099,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3105,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3109,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3113,
+      "final_assignment": [
+        "xiao-xiang",
+        "61:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3121,
+      "final_assignment": [
+        "tuan",
+        "62:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3125,
+      "final_assignment": null,
+      "independent_assignment": [
+        "tuan",
+        "62:judgment",
+        "Ван Би"
+      ],
+      "comparison_text": "施遇放秣儼利㒵![（⿱艹石）](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SKQS2_0590.svg/20px-SKQS2_0590.svg.png)也"
+    },
+    {
+      "line": 3133,
+      "final_assignment": [
+        "da-xiang",
+        "62:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3137,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3143,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 3145,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 3149,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3159,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3171,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3175,
+      "final_assignment": [
+        "xiao-xiang",
+        "62:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3179,
+      "final_assignment": [
+        "tuan",
+        "63:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 3189,
+      "final_assignment": [
+        "da-xiang",
+        "63:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3195,
+      "final_assignment": [
+        "xiao-xiang",
+        "63:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3203,
+      "final_assignment": [
+        "xiao-xiang",
+        "63:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3209,
+      "final_assignment": [
+        "xiao-xiang",
+        "63:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3213,
+      "final_assignment": [
+        "xiao-xiang",
+        "63:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3219,
+      "final_assignment": [
+        "xiao-xiang",
+        "63:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3225,
+      "final_assignment": [
+        "xiao-xiang",
+        "63:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3229,
+      "final_assignment": [
+        "tuan",
+        "64:judgment",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "彖曰"
+    },
+    {
+      "line": 3237,
+      "final_assignment": [
+        "da-xiang",
+        "64:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3243,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象"
+    },
+    {
+      "line": 3245,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:1",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "曰"
+    },
+    {
+      "line": 3249,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:2",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3255,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:3",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3263,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:4",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3269,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:5",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    },
+    {
+      "line": 3277,
+      "final_assignment": [
+        "xiao-xiang",
+        "64:line:6",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "象曰"
+    }
+  ],
+  "appendices_differences_by_line_and_key": [
+    {
+      "line": 4293,
+      "final_assignment": [
+        "xugua",
+        "23:hexagram",
+        "Хань Канбо 韓康伯"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "極飾則實䘮也"
+    },
+    {
+      "line": 4309,
+      "final_assignment": [
+        "xugua",
+        "31:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "有天地然後有萬物有萬物然後有男女"
+    },
+    {
+      "line": 4311,
+      "final_assignment": [
+        "xugua",
+        "31:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "有男女然後有夫婦有夫婦然後有父子"
+    },
+    {
+      "line": 4313,
+      "final_assignment": [
+        "xugua",
+        "31:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "有父子然後有君臣有君臣然後有上下"
+    },
+    {
+      "line": 4315,
+      "final_assignment": [
+        "xugua",
+        "31:hexagram",
+        "Древнекитайский канон (текст в редакции 四部叢刊本)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "有上下然後禮義有所錯"
+    },
+    {
+      "line": 4349,
+      "final_assignment": [
+        "xugua",
+        "44:hexagram",
+        "Хань Канбо 韓康伯"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "以正決邪必有嘉遇也"
+    }
+  ]
+}

@@ -1,0 +1,3628 @@
+{
+  "access": "public",
+  "cases": [
+    {
+      "case_id": "wang-bi-xici-3289-scope",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              3289,
+              3289
+            ]
+          ],
+          "section": "卷七 / 繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%83&oldid=2652378"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "〈乾坤其易之門戸先明天尊地卑以定乾坤之體〉",
+      "reason": "Рассуждение о 乾 и 坤 может относиться к двум фигурам или выступать как общая характеристика канона.",
+      "options": [
+        {
+          "id": "hexagram-context",
+          "classification": "Комментарий к обеим фигурам в целом",
+          "evidence": "Пара 乾 и 坤 названа явно; изречение и черта не названы."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный пассаж без ключа гексаграммы",
+          "evidence": "Помета связывает пару с устройством канона и противопоставлением неба и земли."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общая характеристика канона и противопоставление неба и земли. Справочный материал #11.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "wang-bi-xici-3545-stalk-count",
+      "former_chunk_id": "wang-bi:xici-shang:01:hexagram:stalk-count",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              3543,
+              3545
+            ]
+          ],
+          "section": "卷七 / 繫辭上 / 乾之策",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B8%83&oldid=2652378"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "〈陽爻六一爻三十六策六爻二百一十六策〉",
+      "reason": "Помета поясняет число стеблей в общем числовом изложении 繫辭上.",
+      "options": [
+        {
+          "id": "hexagram-context",
+          "classification": "Помета к образу 乾",
+          "evidence": "乾 назван в лемме."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Помета объясняет общий подсчёт стеблей и находится в числовом сопоставлении 乾 и 坤."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Число стеблей относится к справочным материалам #11 и #13. Бывший ID сохранён для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "wang-bi-xici-xia-3779-boat",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              3779,
+              3783
+            ]
+          ],
+          "section": "卷八",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E5%85%AB&oldid=2652379"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "刳木\n\n爲舟剡木爲楫舟楫之利以濟不通致逺\n\n以利天下盖耴諸隨",
+      "reason": "В местном тексте пассаж о лодке сразу заканчивается ссылкой на 隨. Примечание Хань Канбо относится к использованию волов и коней. Переход между двумя пассажами требует сверки.",
+      "options": [
+        {
+          "id": "huan",
+          "classification": "Образ лодки под 59:hexagram",
+          "evidence": "Параллельный текст «Чжоу и», строка 3366, связывает лодку с 渙."
+        },
+        {
+          "id": "sui",
+          "classification": "Чтение данного экземпляра под 17:hexagram",
+          "evidence": "В данной транскрипции после лодки прямо напечатано 隨."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Исключить нарушенный пассаж",
+          "evidence": "Привязка леммы расходится с содержанием примечания, которое уверенно относится к 隨."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Кадр 51 подтверждает печатную лакуну. Повреждённая каноническая лемма исключена по согласованному Review #5.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7647810634"
+      },
+      "verification": [
+        {
+          "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/51",
+          "finding": "Пропуск виден в самой печати."
+        },
+        {
+          "url": "https://zh.wikisource.org/w/index.php?title=周易註_(四庫全書本)/卷08&oldid=9741375",
+          "finding": "Раздельные пассажи о 渙 и 隨 и глосса 渙者乘理以散動也."
+        },
+        {
+          "path": "docs/chunking/wang-facsimile-review.md"
+        }
+      ]
+    },
+    {
+      "case_id": "wang-bi-tuan-3125-reading",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              3125,
+              3125
+            ]
+          ],
+          "section": "卷六",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E5%85%AD&oldid=2652377"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "〈施遇放秣儼利㒵![（⿱艹石）](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SKQS2_0590.svg/20px-SKQS2_0590.svg.png)也〉",
+      "reason": "В крайнем левом столбце кадра 17 мелкие знаки бледны. Чтение всего продолжения в данном свидетеле пока не подтверждено.",
+      "options": [
+        {
+          "id": "verified",
+          "classification": "Подтвердить дипломатическое чтение по кадру",
+          "evidence": "Уточнить остаток глоссы в более чётком экземпляре той же печати."
+        },
+        {
+          "id": "retain-excluded",
+          "classification": "Оставить как повреждённое и отложить включение",
+          "evidence": "Параллельное чтение помогает, но относится к другой редакции."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "retain-excluded",
+        "reason": "Бледный остаток пометы не подтверждён по данному свидетелю. Подтверждённая часть сохраняется.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7648340212"
+      },
+      "verification": [
+        {
+          "url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17"
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06",
+          "reading": "施過於恭儉利貞者也"
+        }
+      ]
+    },
+    {
+      "case_id": "wang-bi-xugua-4309-scope",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              4309,
+              4315
+            ]
+          ],
+          "section": "卷九",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "有天地然後有萬物有萬物然後有男女\n\n有男女然後有夫婦有夫婦然後有父子\n\n有父子然後有君臣有君臣然後有上下\n\n有上下然後禮義有所錯",
+      "reason": "Внешний пассаж описывает возникновение человеческих институтов. Глосса прямо относит его к 咸, но канонический пассаж имени фигуры не содержит.",
+      "options": [
+        {
+          "id": "figure",
+          "classification": "Смысловая характеристика № 31",
+          "evidence": "Внешний пассаж описывает возникновение человеческих институтов. Глосса прямо относит его к 咸, но канонический пассаж имени фигуры не содержит."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный переход или общий пассаж",
+          "evidence": "Смысл раскрывается в последовательности трактата."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "figure",
+        "reason": "Непосредственная помета Хань Канбо называет внешний пассаж объяснением 咸.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7648340212"
+      }
+    },
+    {
+      "case_id": "wang-bi-xugua-4293-scope",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              4293,
+              4293
+            ]
+          ],
+          "section": "卷九",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "〈極飾則實䘮也〉",
+      "reason": "Фраза об утрате основы из-за избыточного украшения может характеризовать 剝 либо служить только переходом от 賁.",
+      "options": [
+        {
+          "id": "figure",
+          "classification": "Смысловая характеристика № 23",
+          "evidence": "Фраза об утрате основы из-за избыточного украшения может характеризовать 剝 либо служить только переходом от 賁."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный переход или общий пассаж",
+          "evidence": "Смысл раскрывается в последовательности трактата."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "figure",
+        "reason": "Утрата основы вследствие чрезмерного украшения характеризует 剝 и прямо связывает её с 賁.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7648340212"
+      }
+    },
+    {
+      "case_id": "wang-bi-xugua-4349-scope",
+      "source_id": "wang-bi",
+      "locator": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              4349,
+              4349
+            ]
+          ],
+          "section": "卷九",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E4%B9%9D&oldid=2652380"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "〈以正決邪必有嘉遇也〉",
+      "reason": "Фраза связывает решение против зла с благоприятной встречей. Возможно пояснение 夬, 姤 или последовательности.",
+      "options": [
+        {
+          "id": "figure",
+          "classification": "Смысловая характеристика № 44",
+          "evidence": "Фраза связывает решение против зла с благоприятной встречей. Возможно пояснение 夬, 姤 или последовательности."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный переход или общий пассаж",
+          "evidence": "Смысл раскрывается в последовательности трактата."
+        },
+        {
+          "id": "preceding",
+          "classification": "Пояснение № 43",
+          "evidence": "Первая часть подчёркивает отсечение зла."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "figure",
+        "reason": "Благоприятная встреча раскрывает 姤, а решительное устранение дурного связывает пассаж с 夬.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7648340212"
+      }
+    },
+    {
+      "case_id": "zhu-xi-xiao-xiang-10-line-6-absent",
+      "source_id": "zhu-xi",
+      "locator": [
+        {
+          "path": "sources/zhu-xi/text.md",
+          "ranges": [
+            [
+              1617,
+              1617
+            ]
+          ],
+          "section": "卷05",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%8E%9F%E6%9C%AC%E5%91%A8%E6%98%93%E6%9C%AC%E7%BE%A9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705&oldid=12946253"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "貞厲位正當也",
+      "reason": "В 卷05 после пятой черты следует 大象 泰. Отдельный 小象 шестой черты 履 отсутствует в локальной транскрипции.",
+      "options": [
+        {
+          "id": "1",
+          "classification": "Учесть как лакуну данного свидетеля",
+          "evidence": "Параллельное чтение 元吉在上大有慶也 есть в «Чжоу и»."
+        },
+        {
+          "id": "2",
+          "classification": "Восстановить по факсимиле",
+          "evidence": "Включение возможно после подтверждения текста в этой редакции."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "1",
+        "reason": "На кадре 677 подтверждена лакуна данного печатного свидетеля. Чтение другой редакции остаётся под его собственным источником.",
+        "author": "Codex",
+        "date": "2026-12-12"
+      },
+      "verification": [
+        {
+          "url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/677",
+          "finding": "После 小象 пятой черты 履 и пометы 傷於所恃 сразу следует 大象 泰."
+        }
+      ]
+    },
+    {
+      "case_id": "zhu-xi-xici-shang-1909-qian-kun",
+      "source_id": "zhu-xi",
+      "locator": [
+        {
+          "path": "sources/zhu-xi/text.md",
+          "ranges": [
+            [
+              1909,
+              1912
+            ]
+          ],
+          "section": "卷07",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%8E%9F%E6%9C%AC%E5%91%A8%E6%98%93%E6%9C%AC%E7%BE%A9_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B707&oldid=12946255"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "〈天地者隂陽形氣之實體乾坤者易中純隂純陽之卦名也卑高者天地萬物上下之位貴賤者易中卦爻上下之位也〉  \n〈動者陽之常静者隂之常剛柔者易中卦爻隂陽之稱也方謂事情所向言事物善惡各以𩔖分而吉凶者易中卦爻占决之辭也〉  \n〈𧰼者日月星辰之屬形者山川動植之屬變化者易中蓍䇿卦爻隂變為陽陽化為隂者也此言聖人作易因隂陽之實體為卦爻〉  \n〈之法𧰼莊周所謂易以道隂陽此之謂也〉",
+      "reason": "Пассаж содержит прямое определение 乾 и 坤 как имён удвоенных фигур, но помещает его внутри целостного объяснения общих терминов канона.",
+      "options": [
+        {
+          "id": "reference-only",
+          "classification": "Справочная терминология для #11",
+          "evidence": "Подавляющая часть пометы посвящена общим понятиям и методу."
+        },
+        {
+          "id": "paired-definition",
+          "classification": "Определение пары фигур под 01:hexagram со связью на 02:hexagram",
+          "evidence": "Фраза 純隂純陽之卦名 прямо определяет предмет."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общее пояснение терминологии канона. Учитывать при подготовке справочной выжимки для Skill (#11).",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7648754061"
+      }
+    },
+    {
+      "case_id": "legge-appendix-iii-5575-robes",
+      "source_id": "legge-1882",
+      "locator": [
+        {
+          "path": "sources/legge-1882/proofread-1882.md",
+          "ranges": [
+            [
+              5575,
+              5575
+            ]
+          ],
+          "section": "Appendix III, Section II",
+          "source_urls": [
+            "https://theemeraldtablet.com/books/legge-i-ching-1882/appendix-3-2/"
+          ],
+          "printed_pages": [
+            {
+              "start": "383",
+              "end": "384"
+            }
+          ]
+        }
+      ],
+      "original_text": "Hwang Tî, Yâo, and Shun (simply) wore their upper and [384] lower garments (as patterns to the people), and good order was secured all under heaven. The idea of all this was taken, probably, from Khien and Khwăn (the first and eighth trigrams, or the first and second hexagrams).",
+      "reason": "Легг прямо допускает прочтение 乾 и 坤 как двух триграмм или как двух гексаграмм. Китайская параллель допускает привязку к обеим фигурам.",
+      "options": [
+        {
+          "id": "paired",
+          "classification": "Один чанк с двумя ключами гексаграмм",
+          "evidence": "Образ верхней и нижней одежды конкретен. Английский перевод называет обе первые гексаграммы.",
+          "key": "01:hexagram",
+          "related_keys": [
+            "02:hexagram"
+          ]
+        },
+        {
+          "id": "reference",
+          "classification": "Справочный фрагмент",
+          "evidence": "Английский перевод одновременно называет первую и восьмую триграммы."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "paired",
+        "reason": "Образ одежды включён по согласованному прецеденту «Чжоу и». Оговорка Легга о триграммах и гексаграммах сохранена.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7653417378"
+      }
+    },
+    {
+      "case_id": "legge-appendix-vii-6164-opposition",
+      "source_id": "legge-1882",
+      "locator": [
+        {
+          "path": "sources/legge-1882/proofread-1882.md",
+          "ranges": [
+            [
+              6164,
+              6164
+            ]
+          ],
+          "section": "Appendix VII: Treatise on the Hexagrams Taken Promiscuously, According to the Opposition or Diversity of Their Meaning",
+          "source_urls": [
+            "https://theemeraldtablet.com/books/legge-i-ching-1882/appendix-7/"
+          ],
+          "printed_pages": [
+            {
+              "start": "443",
+              "end": "443"
+            }
+          ]
+        }
+      ],
+      "original_text": "12, 11. While Phî and Thâi their different scopes prefer,  ",
+      "reason": "Английский перевод отмечает противопоставление Phî и Thâi без самостоятельного пояснения свойств каждой фигуры.",
+      "options": [
+        {
+          "id": "paired",
+          "classification": "Один чанк с двумя ключами гексаграмм",
+          "evidence": "Прямо названы обе фигуры и указана противоположность их областей.",
+          "key": "12:hexagram",
+          "related_keys": [
+            "11:hexagram"
+          ]
+        },
+        {
+          "id": "reference",
+          "classification": "Справочный фрагмент",
+          "evidence": "Английская формулировка не уточняет содержание противопоставления."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "paired",
+        "reason": "Противопоставление 否 и 泰 включено по аналогии с китайскими источниками.",
+        "author": "Shellyspike",
+        "date": "2026-12-12",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5#issuecomment-7653417378"
+      }
+    },
+    {
+      "case_id": "zhouyi-tuan-2215-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2215,
+              2215
+            ]
+          ],
+          "section": "彖",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%BD%96&oldid=2492524"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "屯，剛柔始交而難生。動乎險中，大亨貞。雷雨之動滿盈，天造草昧。宜尋建侯而不寧。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: ∅ → 寻.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 03:judgment",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:tuan:03:judgment."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-tuan-2391-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2391,
+              2391
+            ]
+          ],
+          "section": "彖",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%BD%96&oldid=2492524"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "“困”，剛掩也。險以説，因而不失其所，亨，其唯君子乎。“貞大人吉”，以剛中也。“有言不信”，尚口乃窮也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 困 → 因.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 47:judgment",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:tuan:47:judgment."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2623-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2623,
+              2623
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "3. 「眇能视」，不足以有明也。「跛能履」， 不足以与行也。「喹人」 之「凶」，位不当也。「武人为于大君」，志刚也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 咥 → 喹.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 10:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:10:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2624-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2624,
+              2624
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「想想终吉」，志行也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 愬愬 → 想想.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 10:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:10:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2625-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2625,
+              2625
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "5. 「央履 贞厉」，位正当也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 夬 → 央.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 10:line:5",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:10:line:5."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2668-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2668,
+              2668
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "3. 「老谦君子」，万民服也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 劳 → 老.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 15:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:15:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2671-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2671,
+              2671
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「鸣谦」，志伟得也。可「用行师」，「征邑国」也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 未 → 伟.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 15:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:15:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2699-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2699,
+              2699
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "5. 「千父用誉」，承以德也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 干 → 千.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 18:line:5",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:18:line:5."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2704-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2704,
+              2704
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "1. 「威临贞吉」，志行正也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 咸 → 威.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 19:line:1",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:19:line:1."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2714-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2714,
+              2714
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "2. 「阙观女贞」，亦可丑也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 窥 → 阙.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 20:line:2",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:20:line:2."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2796-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2796,
+              2796
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "1. 「习坎人坎」，失道「凶」也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 入 → 人.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 29:line:1",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:29:line:1."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2818-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2818,
+              2818
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "5. 「咸其胸」，志未也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 脢 → 胸; 末 → 未.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 31:line:5",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:31:line:5."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2833-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2833,
+              2833
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "1. 「遜尾」之「厉」，不往何灾也。」",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 遯 → 逊.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 33:line:1",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:33:line:1."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2835-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2835,
+              2835
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "3. 「系遜」之「厉」，有疾惫也。「畜臣妾吉」，不可大事也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 遯 → 逊.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 33:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:33:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2836-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2836,
+              2836
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「君子好遜，小人否也。’",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 遯 → 逊.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 33:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:33:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2837-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2837,
+              2837
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "5. 「嘉遜贞吉」，以正志也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 遯 → 逊.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 33:line:5",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:33:line:5."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2838-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2838,
+              2838
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「肥逐无不利」，无所疑也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 遯 → 逐.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 33:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:33:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2845-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2845,
+              2845
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「藩决不赢」，尚往也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 羸 → 赢.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 34:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:34:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2854-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2854,
+              2854
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「跖鼠贞厉」，位不当也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 鼫 → 跖.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 35:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:35:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2863-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2863,
+              2863
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「人于左腹」，获心意也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 入 → 人.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 36:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:36:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2865-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2865,
+              2865
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「初登于天」，照四国也。「后人于地」，失则也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 入 → 人.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 36:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:36:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2870-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2870,
+              2870
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "2. 「家人嗝嗝」，未失也。「妇子嘻嘻」，失家节也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 嗃嗃 → 嗝嗝.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 37:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:37:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2879-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2879,
+              2879
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "3. 「见奥曳」，位不当也。「无初有终」， 遇刚也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 舆 → 奥.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 38:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:38:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2909-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2909,
+              2909
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「弗损益之」，打得志也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 大 → 打.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 41:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:41:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2917-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2917,
+              2917
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "5. 「有孚惠心」，勿问之也。「惠我德」，打得志也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 矣 → 也; 大 → 打.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 42:line:5",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:42:line:5."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "author": "Пользователь проекта, приёмка повторного Review «Чжоу и»",
+        "date": "2026-12-12",
+        "reason": "Чтение 勿問之也 / 打得志 не подтверждено перечисленными свидетелями. Предлагается исключение из корпуса с сохранением исходного чтения в журнале.",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "verification": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              2171,
+              2173
+            ]
+          ],
+          "reading": "勿問之矣 / 大得志"
+        },
+        {
+          "path": "sources/zhu-xi/text.md",
+          "ranges": [
+            [
+              1782,
+              1782
+            ]
+          ],
+          "reading": "勿問之矣 / 大得志"
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/周易註疏_(阮元校刻本)/卷四#益",
+          "reading": "勿問之矣 / 大得志"
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/周易集解/卷八",
+          "reading": "勿問之矣 / 大得志"
+        }
+      ]
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2924-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2924,
+              2924
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "3. 「君子夫夫」，终「无咎」也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 夬夬 → 夫夫.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 43:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:43:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2931-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2931,
+              2931
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "1. 「系于金 坭」，柔道牵也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 柅 → 坭.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 44:line:1",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:44:line:1."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2945-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2945,
+              2945
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「赍咨涕漠」，未安上也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 洟 → 漠.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 45:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:45:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2958-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2958,
+              2958
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "1. 「人于幽谷」，幽不明也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 入 → 人.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 47:line:1",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:47:line:1."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2960-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2960,
+              2960
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "3. 「据于蒺藜」，乘刚也。「人于其宫，不见其妻」，不祥也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 入 → 人.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 47:line:3",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:47:line:3."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2962-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2962,
+              2962
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "5. 「剝刖」，志未得也。「乃徐有说」，以中直也。「利用祭祀」，受福也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 劓 → 剥.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 47:line:5",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:47:line:5."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2963-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2963,
+              2963
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「困于葛矗」，未当也。「动悔有悔」，「吉」行也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 藟 → 矗.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 47:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:47:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2970-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2970,
+              2970
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「井 卺无咎」，修井也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 甃 → 卺.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 48:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:48:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2977-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2977,
+              2977
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "2. 「巳日革之」，行有嘉也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 已 → 巳.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 49:line:2",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:49:line:2."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "variant",
+        "reason": "Чтение 巳日革之 подтверждается двумя указанными редакциями. Основное чтение 已日革之 сохраняется.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "verification": [
+        {
+          "path": "sources/wang-bi-han-kangbo/text.md",
+          "ranges": [
+            [
+              2529,
+              2529
+            ]
+          ]
+        },
+        {
+          "url": "https://zh.wikisource.org/zh-hant/周易註疏_(阮元校刻本)/卷五#革"
+        }
+      ]
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2988-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2988,
+              2988
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "4. 「覆公馆」，信如何也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 餗 → 馆.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 50:line:4",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:50:line:4."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2994-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              2994,
+              2994
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "1. 「震来就就」，恐致福也。「笑言哑哑」，「后」有则也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 虩虩 → 就就.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 51:line:1",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:51:line:1."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-3013-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3013,
+              3013
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "2. 「饮食行行」，不素饱也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 衎衎 → 行行.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 53:line:2",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:53:line:2."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-3035-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3035,
+              3035
+            ]
+          ],
+          "section": "小象",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E5%B0%8F%E8%B1%A1&oldid=10420459"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "6. 「丰其屋」，天际翔也。「阙其户，阒其无人」，自藏也。",
+      "reason": "Возможен дефект электронной транскрипции. Сверить альтернативное издание. Разница после нормализации для сравнения: 窥 → 阙.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное разночтение под 55:line:6",
+          "evidence": "В электронной редакции зафиксировано отдельное чтение."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Параллельный или дефектный текст",
+          "evidence": "Сопоставить со свидетельством zhouyi:xiao-xiang:55:line:6."
+        },
+        {
+          "id": "unconfirmed",
+          "classification": "Исключить неподтверждённое разночтение",
+          "evidence": "Исходное чтение и различия остаются в журнале."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3132-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3132,
+              3132
+            ],
+            [
+              3134,
+              3134
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "初九曰：「潛龍勿用。」\n:   何謂也？子曰：「龍，德而隱者也。不易乎世、不成乎名，遯世無悶不見。是而無悶，樂則行之、憂則違之，確乎其不可拔，潛龍也。」",
+      "reason": "Пунктуация присоединяет 不見 к предшествующей фразе 遯世無悶.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 01:line:1",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3177-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3177,
+              3177
+            ],
+            [
+              3179,
+              3179
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "        :   君子，以成德為行日，可見之行也。\n:   潛，之為言也，隱而未見、行而未成，是以君子弗用也。",
+      "reason": "Пунктуация 行日，可見 меняет синтаксическую границу в комментарии к первой черте.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 01:line:1",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3136-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3136,
+              3136
+            ],
+            [
+              3138,
+              3138
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "九二曰：「見龍在田，利見大人。」\n:   何謂也？子曰：「龍，德而正中者也。庸言之信，庸行之謹。閑邪存其誠，善世而不伐德，博而化。易曰：『見龍在田，利見大人。』，君，德也。」",
+      "reason": "Пунктуация меняет границы фраз 不伐德 и 君，德也.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 01:line:2",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3180-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3180,
+              3180
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": ":   君子，學以聚之、問以辯之、寬以居之、仁以行之。易曰：「見龍在田，利見大人」，君，德也。",
+      "reason": "Пунктуация 君，德也 допускает иной разбор.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 01:line:2",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3181-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3181,
+              3181
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": ":   九三，重剛而不中，上不在天、下不在田，故乾乾。因其時而惕，雖危無咎矣。",
+      "reason": "Пунктуация 故乾乾。因其時 меняет границы фразы.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 01:line:3",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3144-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3144,
+              3144
+            ],
+            [
+              3146,
+              3146
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "九四曰：「或躍在淵，無咎。」\n:   何謂也？子曰：「上下無常，非為邪也。進退無恆，非離羣也。君子，進德脩業欲及。時也，故無咎。」",
+      "reason": "Пунктуация выделяет 欲及。時也 вместо 欲及時也.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 01:line:4",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3223-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3223,
+              3223
+            ],
+            [
+              3225,
+              3225
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "文言曰：「坤，至柔而動也，剛至靜而德方。後得主而有，常含萬物而化光。」\n:   坤，道其順乎，承天而時行。",
+      "reason": "Пунктуация в 動也，剛至靜 и 後得主而有，常含 допускает иной разбор.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 02:judgment",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-wenyan-3226-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3226,
+              3228
+            ]
+          ],
+          "section": "文言",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E5%91%A8%E6%98%93/%E6%96%87%E8%A8%80&oldid=2615215"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": ":   積善之家，必有餘慶。積不善之家，必有餘殃。\n:   臣弒其君，子弒其父，非一朝一夕之故，其所由來者漸矣，由辯之不早辯也。\n:   易曰：「履霜，堅冰至。」，蓋言「順」也。",
+      "reason": "辯 в двух позициях может быть графическим вариантом 辨. Справочный 校詁版 даёт 辨.",
+      "options": [
+        {
+          "id": "variant",
+          "classification": "Самостоятельное чтение под 02:line:1",
+          "evidence": "Пунктуация или графика меняет возможный разбор."
+        },
+        {
+          "id": "duplicate",
+          "classification": "Редакционное оформление того же текста",
+          "evidence": "Сопоставить с основным блоком 文言."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "辯/辨 учтено как графическое различие.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3270-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3270,
+              3270
+            ]
+          ],
+          "section": "繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A&oldid=2611140"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "天尊地卑，乾坤定矣。卑高以陳，貴賤位矣。動靜有常，剛柔斷矣。方以類聚，物以羣分，吉凶生矣。在天成象，在地成形，變化見矣。是故剛柔相摩，八卦相荡，鼓之以雷霆，潤之以風雨，日月運行，一寒一暑。乾道成男，坤道成女；乾知大始，坤作成物；乾以易知，坤以簡能；易則易知，簡則易從；易知則有親，易從則有功；有親則可久，有功則可大；可久則賢人之德，可大則賢人之業。易簡，而天下之理得矣。天下之理得，而成位乎其中矣。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3286-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3286,
+              3286
+            ]
+          ],
+          "section": "繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A&oldid=2611140"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "一陰一陽之謂道：繼之者善也，成之者性也；仁者見之謂之仁，知者見之謂之知；百姓日用而不知，故君子之道鮮矣。顯諸仁，藏諸用，鼓萬物而不與聖人同憂，盛德大業至矣哉！富有之謂大業，日新之謂盛德，生生之謂易，成象之謂乾，效法之謂坤，極數知來之謂占，通變之謂事，陰陽不測之謂神。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3290-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3290,
+              3290
+            ]
+          ],
+          "section": "繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A&oldid=2611140"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "夫易，廣矣！大矣！以言乎遠則不禦，以言乎邇則靜而正，以言乎天地之間則備矣！夫乾，其靜也專，其動也直，是以大生焉。夫坤，其靜也翕，其動也闢，是以廣生焉。廣大配天地，變通配四時，陰陽之義配日月，易簡之善配至德。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3316-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3316,
+              3316
+            ]
+          ],
+          "section": "繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A&oldid=2611140"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "乾之策，二百一十有六，坤之策，百四十有四，凡三百有六十，當期之日。二篇之策，萬有一千五百二十，當萬物之數也。是故四營而成易，十有八變而成卦，八卦而小成；引而伸之，觸類而長之，天下之能事畢矣。顯道神德行，是故可與酬酢，可與祐神矣。子曰：「知變化之道者，其知神之所為乎！」",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3332-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3332,
+              3332
+            ]
+          ],
+          "section": "繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A&oldid=2611140"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "子曰：「夫易，何為者也？夫易，開物成務，冒天下之道，如斯而已者也。」是故聖人以通天下之志，以定天下之業，以斷天下之疑。是故蓍之德圓而神，卦之德方以知，六爻之義易以貢；聖人以此洗心，退藏於密，吉凶與民同患，神以知來，知以藏往，其孰能與此哉？古之聦明叡知神武而不殺者夫！是以明於天之道，而察於民之故，是興神物以前民用；聖人以此齊戒以神明其德夫！是故闔戶謂之坤，闢戶謂之乾，一闔一闢謂之變；往來不窮謂之通，見乃謂之象，形乃謂之器，制而用之謂之法，利用出入，民咸用之謂之神。是故易有太極，是生兩儀，兩儀生四象，四象生八卦，八卦定吉凶，吉凶生大業。是故法象莫大乎天地；變通莫大乎四時；縣象著明莫大乎日月；崇高莫大乎富貴；備物致用，立成器以為天下利，莫大乎聖人；探賾索隱，鉤深致遠，以定天下之吉凶，成天下之亹亹者，莫大乎蓍龜。是故天生神物，聖人則之。天地變化，聖人效之。天垂象，見吉凶，聖人象之。河出圖，洛出書，聖人則之。易有四象，所以示也。繫辭焉，所以告也。定之以吉凶，所以斷也。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3340-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3340,
+              3340
+            ]
+          ],
+          "section": "繫辭上",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A&oldid=2611140"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "乾坤，其易之縕邪！乾坤成列，而易立乎其中矣。乾坤毀，則无以見易，易不可見，則乾坤或幾乎息矣。是故形而上者謂之道，形而下者謂之器，化而裁之謂之變，推而行之謂之通，舉而錯之天下之民謂之事業。是故夫象，聖人有以見天下之賾，而擬諸其形容，象其物宜，是故謂之象。聖人有以見天下之動，而觀其會通，以行其典禮，繫辭焉以斷其吉凶，是故謂之爻。極天下之賾者存乎卦；鼓天下之動者存乎辭；化而裁之存乎變；推而行之存乎通；神而明之，存乎其人；默而成之，不言而信，存乎德行。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3356-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3356,
+              3356
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "八卦成列，象在其中矣；因而重之，爻在其中矣；剛柔相推，變在其中矣；繫辭焉而命之，動在其中矣。吉凶悔吝者，生乎動者也。剛柔者，立本者也；變通者，趣時者也；吉凶者，貞勝者也。天地之道，貞觀者也；日月之道，貞明者也；天下之動，貞夫一者也。夫乾，確然示人易矣；夫坤，隤然示人簡矣。爻也者，效此者也；象也者，像此者也。爻象動乎內，吉凶見乎外，功業見乎變，聖人之情見乎辭。天地之大德曰生，聖人之大寶曰位，何以守位曰仁，何以聚人曰財，理財正辭，禁民為非曰義。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3402-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3402,
+              3402
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "子曰：「乾坤，其易之門邪！乾，陽物也；坤，陰物也。陰陽合德，而剛柔有體，以體天地之撰，以通神明之德。」其稱名也，雜而不越，於稽其類，其衰世之意邪！夫易，彰往而察來，而微顯闡幽，開而當名辨物，正言斷辭，則備矣。其稱名也小，其取類也大，其旨遠，其辭文，其言曲而中，其事肆而隱，因貳以濟民行，以明失得之報。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3428-0",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3428,
+              3428
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "夫乾，天下之至健也；德行恒易以知險。夫坤，天下之至順也；德行恒簡以知阻。能說諸心，能研諸侯之慮，定天下之吉凶，成天下之亹亹者。是故變化云為，吉事有祥，象事知器，占事知來。",
+      "reason": "乾 и 坤 могут обозначать гексаграммы, триграммы или общие категории. В пассаже конкретный уровень не определён.",
+      "options": [
+        {
+          "id": "hexagram-pair",
+          "classification": "Комментарий о паре гексаграмм",
+          "evidence": "Раскрываются различия 乾 и 坤."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Справочный материал",
+          "evidence": "Пассаж описывает устройство канона или космологические начала."
+        }
+      ],
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3360-67",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3360,
+              3360
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "作結繩而為罔罟，以佃以漁，蓋取諸[離](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9B%A2 \"周易/離\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 30:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3362-5",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3362,
+              3362
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "神農氏作，斲木為耜，揉木為耒，耒耨之利，以教天下，蓋取諸益。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 42:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3362-35",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3362,
+              3362
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "日中為市，致天下之民，聚天下之貨，交易而退，各得其所，蓋取諸[噬嗑](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%99%AC%E5%97%91 \"周易/噬嗑\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 21:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3364-58",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3364,
+              3364
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "黃帝、堯、舜垂衣裳而天下治，蓋取諸[乾](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%B9%BE \"周易/乾\")[坤](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%A4 \"周易/坤\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 01:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3366-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3366,
+              3366
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "刳木為舟，剡木為楫，舟楫之利以濟不通，致遠以利天下，蓋取諸[渙](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%B8%99 \"周易/渙\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 59:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3367-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3367,
+              3367
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "服牛乘馬，引重致遠以利天下，蓋取諸隨。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 17:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3367-23",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3367,
+              3367
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "重門擊柝以待暴客，蓋取諸[豫](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B1%AB \"周易/豫\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 16:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3368-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3368,
+              3368
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "斷木為杵，掘地為臼，臼杵之利，萬民以濟，蓋取諸[小過](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B0%8F%E9%81%8E \"周易/小過\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 62:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3369-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3369,
+              3369
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "弦木為弧，剡木為矢，弧矢之利，以威天下，蓋取諸[睽](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%9D%BD \"周易/睽\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 38:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3370-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3370,
+              3370
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "上古穴居而野處，後世聖人易之以宮室，上棟下宇，以待風雨，蓋取諸[大壯](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E5%A3%AF \"周易/大壯\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 34:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3371-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3371,
+              3371
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "古之葬者，厚衣之以薪，葬之中野，不封不樹，喪期无數，後世聖人易之以棺槨，蓋取諸[大過](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E9%81%8E \"周易/大過\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 28:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3372-4",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3372,
+              3372
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "上古結繩而治，後世聖人易之以書契，百官以治，萬民以察，蓋取諸[周易/夬](https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%AC \"周易/夬\")。",
+      "reason": "Законченный рассказ связывает технический образ с названной фигурой, но не выводит образ из свойств фигуры.",
+      "options": [
+        {
+          "id": "application",
+          "classification": "Считать применением образа к 43:hexagram",
+          "evidence": "Формула 蓋取諸 прямо называет фигуру."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Оставить историческим примером",
+          "evidence": "Свойства фигуры в тексте не раскрыты."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3364-33",
+      "source_id": "zhouyi",
+      "locator": [
+        {
+          "path": "sources/zhou-yi/text.md",
+          "ranges": [
+            [
+              3364,
+              3364
+            ]
+          ],
+          "section": "繫辭下",
+          "source_urls": [
+            "https://zh.wikisource.org/w/index.php?title=%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B&oldid=2611136"
+          ],
+          "printed_pages": []
+        }
+      ],
+      "original_text": "易窮則變，變則通，通則久；是以自天祐之，吉无不利。",
+      "reason": "Цитата № 14 встроена в рассказ о переменах. Соседняя фраза может читаться как объяснение или как общий тезис.",
+      "options": [
+        {
+          "id": "line-commentary",
+          "classification": "Привязать к 14:line:6",
+          "evidence": "Рядом находится формула 易窮則變."
+        },
+        {
+          "id": "reference-only",
+          "classification": "Считать аллюзией",
+          "evidence": "Прямое объяснение изречения находится на строке 3336."
+        }
+      ],
+      "decision": {
+        "status": "approved",
+        "selected_option": "line-commentary",
+        "reason": "Формула о переменах непосредственно связана с цитатой верхней черты 大有.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    }
+  ]
+}

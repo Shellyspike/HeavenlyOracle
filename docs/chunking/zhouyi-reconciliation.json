@@ -1,0 +1,3785 @@
+{
+  "matched_primary_records": 979,
+  "differences_by_line_and_status": [
+    {
+      "line": 2207,
+      "initial_fragment_id": "zhouyi-L2207-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2207,
+            2207
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2215,
+      "initial_fragment_id": "zhouyi-L2215-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "03:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2215,
+            2215
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2271,
+      "initial_fragment_id": "zhouyi-L2271-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "17:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2271,
+            2271
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2279,
+      "initial_fragment_id": "zhouyi-L2279-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "19:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2279,
+            2279
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2327,
+      "initial_fragment_id": "zhouyi-L2327-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "31:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2327,
+            2327
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2355,
+      "initial_fragment_id": "zhouyi-L2355-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "38:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2355,
+            2355
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2371,
+      "initial_fragment_id": "zhouyi-L2371-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "42:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2371,
+            2371
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2375,
+      "initial_fragment_id": "zhouyi-L2375-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "43:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2375,
+            2375
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2383,
+      "initial_fragment_id": "zhouyi-L2383-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "45:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2383,
+            2383
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2391,
+      "initial_fragment_id": "zhouyi-L2391-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "47:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2391,
+            2391
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2395,
+      "initial_fragment_id": "zhouyi-L2395-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "48:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2395,
+            2395
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2419,
+      "initial_fragment_id": "zhouyi-L2419-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "54:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2419,
+            2419
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2435,
+      "initial_fragment_id": "zhouyi-L2435-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "58:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2435,
+            2435
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2443,
+      "initial_fragment_id": "zhouyi-L2443-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "60:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2443,
+            2443
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2447,
+      "initial_fragment_id": "zhouyi-L2447-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "61:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            2447,
+            2447
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2473,
+      "initial_fragment_id": "zhouyi-L2473-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "07:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            2473,
+            2473
+          ],
+          "columns_1_based_half_open": [
+            6,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2623,
+      "initial_fragment_id": "zhouyi-L2623-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "10:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2623,
+            2623
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2624,
+      "initial_fragment_id": "zhouyi-L2624-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "10:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2624,
+            2624
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2625,
+      "initial_fragment_id": "zhouyi-L2625-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "10:line:5",
+      "independent_spans": [
+        {
+          "lines": [
+            2625,
+            2625
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2651,
+      "initial_fragment_id": "zhouyi-L2651-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "13:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2651,
+            2651
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2658,
+      "initial_fragment_id": "zhouyi-L2658-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "14:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            2658,
+            2658
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2668,
+      "initial_fragment_id": "zhouyi-L2668-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "15:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2668,
+            2668
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2671,
+      "initial_fragment_id": "zhouyi-L2671-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "15:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2671,
+            2671
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2679,
+      "initial_fragment_id": "zhouyi-L2679-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "16:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2679,
+            2679
+          ],
+          "columns_1_based_half_open": [
+            8,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2699,
+      "initial_fragment_id": "zhouyi-L2699-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "18:line:5",
+      "independent_spans": [
+        {
+          "lines": [
+            2699,
+            2699
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2704,
+      "initial_fragment_id": "zhouyi-L2704-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "19:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2704,
+            2704
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2714,
+      "initial_fragment_id": "zhouyi-L2714-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "20:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            2714,
+            2714
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2733,
+      "initial_fragment_id": "zhouyi-L2733-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "22:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            2733,
+            2733
+          ],
+          "columns_1_based_half_open": [
+            8,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2742,
+      "initial_fragment_id": "zhouyi-L2742-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "23:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2742,
+            2742
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2743,
+      "initial_fragment_id": "zhouyi-L2743-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "23:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            2743,
+            2743
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2745,
+      "initial_fragment_id": "zhouyi-L2745-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "23:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2745,
+            2745
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2796,
+      "initial_fragment_id": "zhouyi-L2796-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "29:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2796,
+            2796
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2818,
+      "initial_fragment_id": "zhouyi-L2818-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "31:line:5",
+      "independent_spans": [
+        {
+          "lines": [
+            2818,
+            2818
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2820,
+      "initial_fragment_id": "zhouyi-L2820-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "31:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2820,
+            2820
+          ],
+          "columns_1_based_half_open": [
+            8,
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2833,
+      "initial_fragment_id": "zhouyi-L2833-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "33:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2833,
+            2833
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2835,
+      "initial_fragment_id": "zhouyi-L2835-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "33:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2835,
+            2835
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2836,
+      "initial_fragment_id": "zhouyi-L2836-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "33:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2836,
+            2836
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2837,
+      "initial_fragment_id": "zhouyi-L2837-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "33:line:5",
+      "independent_spans": [
+        {
+          "lines": [
+            2837,
+            2837
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2838,
+      "initial_fragment_id": "zhouyi-L2838-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "33:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2838,
+            2838
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2845,
+      "initial_fragment_id": "zhouyi-L2845-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "34:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2845,
+            2845
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2854,
+      "initial_fragment_id": "zhouyi-L2854-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "35:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2854,
+            2854
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2863,
+      "initial_fragment_id": "zhouyi-L2863-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "36:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2863,
+            2863
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2865,
+      "initial_fragment_id": "zhouyi-L2865-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "36:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2865,
+            2865
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2869,
+      "initial_fragment_id": "zhouyi-L2869-14",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "37:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2869,
+            2869
+          ],
+          "columns_1_based_half_open": [
+            4,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2869,
+      "initial_fragment_id": "zhouyi-L2869-14",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "37:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            2869,
+            2869
+          ],
+          "columns_1_based_half_open": [
+            22,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2870,
+      "initial_fragment_id": "zhouyi-L2870-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "37:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2870,
+            2870
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2879,
+      "initial_fragment_id": "zhouyi-L2879-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "38:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2879,
+            2879
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2909,
+      "initial_fragment_id": "zhouyi-L2909-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "41:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2909,
+            2909
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2917,
+      "initial_fragment_id": "zhouyi-L2917-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "42:line:5",
+      "independent_spans": [
+        {
+          "lines": [
+            2917,
+            2917
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2924,
+      "initial_fragment_id": "zhouyi-L2924-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "43:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2924,
+            2924
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2931,
+      "initial_fragment_id": "zhouyi-L2931-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "44:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2931,
+            2931
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2945,
+      "initial_fragment_id": "zhouyi-L2945-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "45:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2945,
+            2945
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2958,
+      "initial_fragment_id": "zhouyi-L2958-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "47:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2958,
+            2958
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2960,
+      "initial_fragment_id": "zhouyi-L2960-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "47:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            2960,
+            2960
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2962,
+      "initial_fragment_id": "zhouyi-L2962-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "47:line:5",
+      "independent_spans": [
+        {
+          "lines": [
+            2962,
+            2962
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2963,
+      "initial_fragment_id": "zhouyi-L2963-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "47:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            2963,
+            2963
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2970,
+      "initial_fragment_id": "zhouyi-L2970-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "48:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2970,
+            2970
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2977,
+      "initial_fragment_id": "zhouyi-L2977-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "49:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            2977,
+            2977
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2988,
+      "initial_fragment_id": "zhouyi-L2988-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "50:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            2988,
+            2988
+          ]
+        }
+      ]
+    },
+    {
+      "line": 2994,
+      "initial_fragment_id": "zhouyi-L2994-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "51:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            2994,
+            2994
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3005,
+      "initial_fragment_id": "zhouyi-L3005-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "52:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            3005,
+            3005
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3013,
+      "initial_fragment_id": "zhouyi-L3013-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "53:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            3013,
+            3013
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3035,
+      "initial_fragment_id": "zhouyi-L3035-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "55:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            3035,
+            3035
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3053,
+      "initial_fragment_id": "zhouyi-L3053-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "57:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            3053,
+            3053
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3126,
+      "initial_fragment_id": "zhouyi-L3126-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            3126,
+            3130
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3128,
+      "initial_fragment_id": "zhouyi-L3126-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            3126,
+            3130
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3129,
+      "initial_fragment_id": "zhouyi-L3126-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            3126,
+            3130
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3130,
+      "initial_fragment_id": "zhouyi-L3126-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            3126,
+            3130
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3132,
+      "initial_fragment_id": "zhouyi-L3132-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3132,
+            3134
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3134,
+      "initial_fragment_id": "zhouyi-L3132-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3132,
+            3134
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3136,
+      "initial_fragment_id": "zhouyi-L3136-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            3136,
+            3138
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3138,
+      "initial_fragment_id": "zhouyi-L3136-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            3136,
+            3138
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3144,
+      "initial_fragment_id": "zhouyi-L3144-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            3144,
+            3146
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3146,
+      "initial_fragment_id": "zhouyi-L3144-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            3144,
+            3146
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3156,
+      "initial_fragment_id": "zhouyi-L3132-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3156,
+            3156
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3157,
+      "initial_fragment_id": "zhouyi-L3136-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            3157,
+            3157
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3158,
+      "initial_fragment_id": "zhouyi-L3140-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            3158,
+            3158
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3159,
+      "initial_fragment_id": "zhouyi-L3144-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            3159,
+            3159
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3164,
+      "initial_fragment_id": "zhouyi-L3132-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3164,
+            3164
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3165,
+      "initial_fragment_id": "zhouyi-L3136-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            3165,
+            3165
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3166,
+      "initial_fragment_id": "zhouyi-L3140-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            3166,
+            3166
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3167,
+      "initial_fragment_id": "zhouyi-L3144-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            3167,
+            3167
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3177,
+      "initial_fragment_id": "zhouyi-L3132-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3177,
+            3179
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3179,
+      "initial_fragment_id": "zhouyi-L3132-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3177,
+            3179
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3180,
+      "initial_fragment_id": "zhouyi-L3136-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:2",
+      "independent_spans": [
+        {
+          "lines": [
+            3180,
+            3180
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3181,
+      "initial_fragment_id": "zhouyi-L3140-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:line:3",
+      "independent_spans": [
+        {
+          "lines": [
+            3181,
+            3181
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3182,
+      "initial_fragment_id": "zhouyi-L3144-0",
+      "initial_status": "included",
+      "independent_status": "duplicate",
+      "independent_key": "01:line:4",
+      "independent_spans": [
+        {
+          "lines": [
+            3182,
+            3182
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3223,
+      "initial_fragment_id": "zhouyi-L3223-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "02:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            3223,
+            3225
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3225,
+      "initial_fragment_id": "zhouyi-L3223-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "02:judgment",
+      "independent_spans": [
+        {
+          "lines": [
+            3223,
+            3225
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3226,
+      "initial_fragment_id": "zhouyi-L3226-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "02:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3226,
+            3228
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3227,
+      "initial_fragment_id": "zhouyi-L3226-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "02:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3226,
+            3228
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3228,
+      "initial_fragment_id": "zhouyi-L3226-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "02:line:1",
+      "independent_spans": [
+        {
+          "lines": [
+            3226,
+            3228
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3332,
+      "initial_fragment_id": "zhouyi-L3332-0",
+      "initial_status": "excluded",
+      "independent_status": "pending",
+      "independent_key": "01:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3332,
+            3332
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3360,
+      "initial_fragment_id": "zhouyi-L3360-0",
+      "initial_status": "excluded",
+      "independent_status": "pending",
+      "independent_key": "30:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3360,
+            3360
+          ],
+          "columns_1_based_half_open": [
+            68,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3360,
+      "initial_fragment_id": "zhouyi-L3360-67",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "30:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3360,
+            3360
+          ],
+          "columns_1_based_half_open": [
+            68,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3362,
+      "initial_fragment_id": "zhouyi-L3362-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "42:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3362,
+            3362
+          ],
+          "columns_1_based_half_open": [
+            6,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3362,
+      "initial_fragment_id": "zhouyi-L3362-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "21:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3362,
+            3362
+          ],
+          "columns_1_based_half_open": [
+            36,
+            149
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3362,
+      "initial_fragment_id": "zhouyi-L3362-35",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "42:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3362,
+            3362
+          ],
+          "columns_1_based_half_open": [
+            6,
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3362,
+      "initial_fragment_id": "zhouyi-L3362-35",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "21:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3362,
+            3362
+          ],
+          "columns_1_based_half_open": [
+            36,
+            149
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3364,
+      "initial_fragment_id": "zhouyi-L3364-0",
+      "initial_status": "excluded",
+      "independent_status": "pending",
+      "independent_key": "01:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3364,
+            3364
+          ],
+          "columns_1_based_half_open": [
+            59,
+            219
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3364,
+      "initial_fragment_id": "zhouyi-L3364-0",
+      "initial_status": "excluded",
+      "independent_status": "pending",
+      "independent_key": "14:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            3364,
+            3364
+          ],
+          "columns_1_based_half_open": [
+            34,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3364,
+      "initial_fragment_id": "zhouyi-L3364-58",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "01:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3364,
+            3364
+          ],
+          "columns_1_based_half_open": [
+            59,
+            219
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3364,
+      "initial_fragment_id": "zhouyi-L3364-58",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "14:line:6",
+      "independent_spans": [
+        {
+          "lines": [
+            3364,
+            3364
+          ],
+          "columns_1_based_half_open": [
+            34,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3366,
+      "initial_fragment_id": "zhouyi-L3366-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "59:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3366,
+            3366
+          ],
+          "columns_1_based_half_open": [
+            5,
+            106
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3367,
+      "initial_fragment_id": "zhouyi-L3367-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "17:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3367,
+            3367
+          ],
+          "columns_1_based_half_open": [
+            5,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3367,
+      "initial_fragment_id": "zhouyi-L3367-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "16:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3367,
+            3367
+          ],
+          "columns_1_based_half_open": [
+            24,
+            108
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3367,
+      "initial_fragment_id": "zhouyi-L3367-23",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "17:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3367,
+            3367
+          ],
+          "columns_1_based_half_open": [
+            5,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3367,
+      "initial_fragment_id": "zhouyi-L3367-23",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "16:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3367,
+            3367
+          ],
+          "columns_1_based_half_open": [
+            24,
+            108
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3368,
+      "initial_fragment_id": "zhouyi-L3368-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "62:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3368,
+            3368
+          ],
+          "columns_1_based_half_open": [
+            5,
+            111
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3369,
+      "initial_fragment_id": "zhouyi-L3369-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "38:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3369,
+            3369
+          ],
+          "columns_1_based_half_open": [
+            5,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3370,
+      "initial_fragment_id": "zhouyi-L3370-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "34:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3370,
+            3370
+          ],
+          "columns_1_based_half_open": [
+            5,
+            119
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3371,
+      "initial_fragment_id": "zhouyi-L3371-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "28:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3371,
+            3371
+          ],
+          "columns_1_based_half_open": [
+            5,
+            127
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3372,
+      "initial_fragment_id": "zhouyi-L3372-0",
+      "initial_status": "included",
+      "independent_status": "pending",
+      "independent_key": "43:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3372,
+            3372
+          ],
+          "columns_1_based_half_open": [
+            5,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "10:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            5,
+            12
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            5,
+            11
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            5,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "15:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            12,
+            19
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            11,
+            17
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            11,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "24:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            19,
+            26
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            17,
+            25
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            17,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "32:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            26,
+            33
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            25,
+            32
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            23,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "41:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            33,
+            40
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            32,
+            40
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            29,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "42:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            40,
+            47
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            40,
+            48
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            35,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "47:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            47,
+            54
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            48,
+            54
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            41,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "48:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            54,
+            61
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            54,
+            62
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            47,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3408,
+      "initial_fragment_id": "zhouyi-L3408-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "57:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            61,
+            68
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            62,
+            68
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            53,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "10:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            5,
+            12
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            5,
+            11
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            5,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "15:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            12,
+            19
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            11,
+            17
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            11,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "24:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            19,
+            26
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            17,
+            25
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            17,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "32:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            26,
+            33
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            25,
+            32
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            23,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "41:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            33,
+            40
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            32,
+            40
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            29,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "42:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            40,
+            47
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            40,
+            48
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            35,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "47:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            47,
+            54
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            48,
+            54
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            41,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "48:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            54,
+            61
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            54,
+            62
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            47,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3409,
+      "initial_fragment_id": "zhouyi-L3409-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "57:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            61,
+            68
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            62,
+            68
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            53,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "10:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            5,
+            12
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            5,
+            11
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            5,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "15:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            12,
+            19
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            11,
+            17
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            11,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "24:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            19,
+            26
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            17,
+            25
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            17,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "32:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            26,
+            33
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            25,
+            32
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            23,
+            29
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "41:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            33,
+            40
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            32,
+            40
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            29,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "42:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            40,
+            47
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            40,
+            48
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            35,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "47:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            47,
+            54
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            48,
+            54
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            41,
+            47
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "48:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            54,
+            61
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            54,
+            62
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            47,
+            53
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3410,
+      "initial_fragment_id": "zhouyi-L3410-0",
+      "initial_status": "pending",
+      "independent_status": "include",
+      "independent_key": "57:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3408,
+            3408
+          ],
+          "columns_1_based_half_open": [
+            61,
+            68
+          ]
+        },
+        {
+          "lines": [
+            3409,
+            3409
+          ],
+          "columns_1_based_half_open": [
+            62,
+            68
+          ]
+        },
+        {
+          "lines": [
+            3410,
+            3410
+          ],
+          "columns_1_based_half_open": [
+            53,
+            59
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3564,
+      "initial_fragment_id": "zhouyi-L3564-0",
+      "initial_status": "included",
+      "independent_status": "excluded",
+      "independent_key": null,
+      "independent_spans": [
+        {
+          "lines": [
+            3564,
+            3564
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3582,
+      "initial_fragment_id": "zhouyi-L3582-0",
+      "initial_status": "excluded",
+      "independent_status": "include",
+      "independent_key": "24:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3582,
+            3582
+          ]
+        }
+      ]
+    },
+    {
+      "line": 3611,
+      "initial_fragment_id": "zhouyi-L3608-0",
+      "initial_status": "excluded",
+      "independent_status": "include",
+      "independent_key": "50:hexagram",
+      "independent_spans": [
+        {
+          "lines": [
+            3611,
+            3611
+          ]
+        }
+      ]
+    }
+  ],
+  "review_resolution": [
+    {
+      "case_id": "wang-bi-xici-3289-scope",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общая характеристика канона и противопоставление неба и земли. Справочный материал #11.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      }
+    },
+    {
+      "case_id": "wang-bi-xici-3545-stalk-count",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Число стеблей относится к справочным материалам #11 и #13. Бывший ID сохранён для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "former_chunk_id": "wang-bi:xici-shang:01:hexagram:stalk-count"
+    },
+    {
+      "case_id": "zhouyi-tuan-2215-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2215-0"
+    },
+    {
+      "case_id": "zhouyi-tuan-2391-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2391-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2623-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2623-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2624-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2624-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2625-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2625-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2668-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2668-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2671-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2671-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2699-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2699-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2704-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2704-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2714-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2714-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2796-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2796-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2818-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2818-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2833-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2833-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2835-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2835-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2836-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2836-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2837-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2837-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2838-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2838-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2845-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2845-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2854-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2854-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2863-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2863-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2865-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2865-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2870-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2870-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2879-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2879-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2909-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2909-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2917-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "author": "Пользователь проекта, приёмка повторного Review «Чжоу и»",
+        "date": "2026-12-12",
+        "reason": "Чтение 勿問之也 / 打得志 не подтверждено перечисленными свидетелями. Предлагается исключение из корпуса с сохранением исходного чтения в журнале.",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2917-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2924-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2924-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2931-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2931-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2945-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2945-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2958-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2958-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2960-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2960-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2962-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2962-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2963-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2963-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2970-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2970-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2977-0",
+      "decision": {
+        "status": "approved",
+        "selected_option": "variant",
+        "reason": "Чтение 巳日革之 подтверждается двумя указанными редакциями. Основное чтение 已日革之 сохраняется.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2977-0",
+      "chunk_ids": [
+        "zhouyi:xiao-xiang:49:line:2:standalone"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2988-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2988-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-2994-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L2994-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-3013-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3013-0"
+    },
+    {
+      "case_id": "zhouyi-xiao-xiang-3035-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "unconfirmed",
+        "reason": "Самостоятельное разночтение не подтверждено по итогам Review #5. Исходное чтение и различия сохранены для сверки.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3035-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3132-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3132-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3177-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3177-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3136-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3136-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3180-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3180-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3181-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3181-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3144-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3144-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3223-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "Пунктуационное отличие учтено в журнале. Отдельная запись исключена по итогам Review #5.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3223-0"
+    },
+    {
+      "case_id": "zhouyi-wenyan-3226-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "duplicate",
+        "reason": "辯/辨 учтено как графическое различие.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3226-0"
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3270-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3270-0"
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3286-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3286-0"
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3290-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3290-0"
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3316-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3316-0"
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3332-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3332-0"
+    },
+    {
+      "case_id": "zhouyi-xici-shang-3340-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3340-0"
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3356-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3356-0"
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3402-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3402-0"
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3428-0",
+      "decision": {
+        "status": "excluded",
+        "selected_option": "reference-only",
+        "reason": "Общетеоретическое рассуждение о 乾 и 坤. Справочный материал для #11 и #13.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3428-0"
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3360-67",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3360-67",
+      "chunk_ids": [
+        "zhouyi:xici-xia:30:hexagram:l3360"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3362-5",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3362-5",
+      "chunk_ids": [
+        "zhouyi:xici-xia:42:hexagram:l3362"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3362-35",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3362-35",
+      "chunk_ids": [
+        "zhouyi:xici-xia:21:hexagram:l3362"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3364-58",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3364-58",
+      "chunk_ids": [
+        "zhouyi:xici-xia:01:hexagram:l3364"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3366-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3366-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:59:hexagram:l3366"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3367-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3367-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:17:hexagram:l3367"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3367-23",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3367-23",
+      "chunk_ids": [
+        "zhouyi:xici-xia:16:hexagram:l3367"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3368-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3368-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:62:hexagram:l3368"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3369-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3369-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:38:hexagram:l3369"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3370-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3370-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:34:hexagram:l3370"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3371-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3371-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:28:hexagram:l3371"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3372-4",
+      "decision": {
+        "status": "approved",
+        "selected_option": "application",
+        "reason": "Формула 蓋取諸 прямо связывает описанное применение с образом конкретной гексаграммы.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3372-4",
+      "chunk_ids": [
+        "zhouyi:xici-xia:43:hexagram:l3372"
+      ]
+    },
+    {
+      "case_id": "zhouyi-xici-xia-3364-33",
+      "decision": {
+        "status": "approved",
+        "selected_option": "line-commentary",
+        "reason": "Формула о переменах непосредственно связана с цитатой верхней черты 大有.",
+        "date": "2026-12-12",
+        "author": "Пользователь проекта, промежуточное Review #5",
+        "authority": "https://github.com/Shellyspike/HeavenlyOracle/issues/5"
+      },
+      "fragment_id": "zhouyi-L3364-33",
+      "chunk_ids": [
+        "zhouyi:xici-xia:14:line:6:l3364"
+      ]
+    }
+  ]
+}

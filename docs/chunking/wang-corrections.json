@@ -1,0 +1,266 @@
+{
+  "source": "sources/wang-bi-han-kangbo/text.md",
+  "source_sha256": "d3f0b661589554c1a52b24fc0ed1d5081586ba53b632c06f8f19136d24a2a9c6",
+  "replacements": [
+    {
+      "id": "wang-f17-l3107-2",
+      "offsets": [
+        54122,
+        54132
+      ],
+      "lines": [
+        3107,
+        3107
+      ],
+      "original": "𩔖謂三俱陣受故曰𩔖也",
+      "replacement": "類謂三俱陰爻故曰類也",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "1, верх",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3107-13",
+      "offsets": [
+        54133,
+        54141
+      ],
+      "lines": [
+        3107,
+        3107
+      ],
+      "original": "丸五有孚寜如无咎",
+      "replacement": "九五有孚攣如无咎",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "1, крупный текст",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3107-22",
+      "offsets": [
+        54142,
+        54156
+      ],
+      "lines": [
+        3107,
+        3107
+      ],
+      "original": "窣如者駝韋信之蘇也麨中請以相",
+      "replacement": "攣如者繫其信之辭也處中誠以相",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "1, мелкая помета после 无咎",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3109-2",
+      "offsets": [
+        54160,
+        54186
+      ],
+      "lines": [
+        3109,
+        3109
+      ],
+      "original": "交之時層専但峽爲窶拘之王信何可舎故有孚擊如乃得无槃也",
+      "replacement": "交之時居尊位以爲羣物之主信何可舎故有孚攣如乃得无咎也",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "2, мелкая помета",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3111-6",
+      "offsets": [
+        54201,
+        54206
+      ],
+      "lines": [
+        3111,
+        3111
+      ],
+      "original": "翰青登于天",
+      "replacement": "翰音登于天",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "3, крупный текст",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3111-14",
+      "offsets": [
+        54209,
+        54223
+      ],
+      "lines": [
+        3111,
+        3111
+      ],
+      "original": "輪髙飛也狀音堵昔莊而寳才從之",
+      "replacement": "翰高飛也飛音者音飛而實不從之",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "3, две мелкие строки",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3113-2",
+      "offsets": [
+        54227,
+        54265
+      ],
+      "lines": [
+        3113,
+        3113
+      ],
+      "original": "謂也届卦之上處信芝絃信終剛唐志罵内喪筆美外揚故曰翰青盤于反也翰昔登𡘜正亦滅姜",
+      "replacement": "謂也居卦之上處信之終信終則衰忠篤內喪華美外揚故曰翰音登于天也翰音登天正亦滅矣",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "4, мелкая помета",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3115-1",
+      "offsets": [
+        54271,
+        54275
+      ],
+      "lines": [
+        3115,
+        3115
+      ],
+      "original": "昔聲于天",
+      "replacement": "音登于天",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "5, крупный текст",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3119-1",
+      "offsets": [
+        54303,
+        54307
+      ],
+      "lines": [
+        3119,
+        3119
+      ],
+      "original": "鳥遺之昔",
+      "replacement": "鳥遺之音",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "7, крупный текст",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3119-13",
+      "offsets": [
+        54315,
+        54429
+      ],
+      "lines": [
+        3119,
+        3119
+      ],
+      "original": "灑鳥遺反昔聲哀以求處![𠥾](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/SKQS_2715.svg/20px-SKQS_2715.svg.png)種先所漣下",
+      "replacement": "飛鳥遺其音聲哀以求處上愈无所適下",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "7, мелкая помета",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3121-2",
+      "offsets": [
+        54433,
+        54550
+      ],
+      "lines": [
+        3121,
+        3121
+      ],
+      "original": "則得安宜上則愈窮冀![（⿱艹石）](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SKQS2_0590.svg/20px-SKQS2_0590.svg.png)飛鳥也",
+      "replacement": "則得安愈上則愈窮莫若飛鳥也",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "8, верх",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3123-2",
+      "offsets": [
+        54568,
+        54582
+      ],
+      "lines": [
+        3123,
+        3123
+      ],
+      "original": "謂凢讟小事也過聲小事而通音匕",
+      "replacement": "謂凡諸小事也過於小事而通者也",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "9, верх",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    },
+    {
+      "id": "wang-f17-l3123-26",
+      "offsets": [
+        54592,
+        54602
+      ],
+      "lines": [
+        3123,
+        3123
+      ],
+      "original": "遇而得以刹貞魔府宜也",
+      "replacement": "過而得以利貞應時宜也",
+      "status": "confirmed",
+      "date": "2026-12-12",
+      "author": "Codex",
+      "reason": "Чтение вычитано по крупному или мелкому печатному тексту кадра 17.",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:Sibu_Congkan0002-王弼-周易-2-2.djvu/17",
+      "facsimile_column": "9, нижняя помета",
+      "parallel_url": "https://zh.wikisource.org/zh-hant/周易註_(四庫全書本)/卷06"
+    }
+  ]
+}

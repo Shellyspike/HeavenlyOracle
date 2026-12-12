@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HeavenlyOracle knowledge index v2",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "access",
+    "hexagrams",
+    "sources",
+    "source_files",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "access": {
+      "enum": [
+        "public",
+        "private"
+      ]
+    },
+    "hexagrams": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "minItems": 1
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "title",
+          "author",
+          "edition",
+          "language",
+          "path",
+          "url",
+          "rights"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": "string",
+            "minLength": 1
+          },
+          "edition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "language": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rights": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "source_files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      },
+      "minItems": 0
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "key",
+        "hexagram",
+        "source_id",
+        "material",
+        "layer",
+        "kind",
+        "file",
+        "anchor",
+        "locator"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "key": {
+          "$ref": "#/$defs/key"
+        },
+        "hexagram": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Автор этого фрагмента, если он отличается от автора в sources[source_id]. При отсутствии поля используется автор источника."
+        },
+        "material": {
+          "enum": [
+            "original",
+            "translation",
+            "commentary",
+            "interpretation"
+          ]
+        },
+        "layer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "judgment",
+            "line",
+            "special",
+            "hexagram",
+            "book-note"
+          ]
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/locator"
+          },
+          "minItems": 1
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "special": {
+          "enum": [
+            "yong9",
+            "yong6"
+          ]
+        },
+        "scope": {
+          "const": "book"
+        },
+        "related_keys": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/key"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "mapping_note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "key": {
+      "type": "string",
+      "pattern": "^(0[1-9]|[1-5][0-9]|6[0-4]):(judgment|line:[1-6]|special:yong[69]|hexagram|book-note)$"
+    },
+    "locator": {
+      "type": "object",
+      "required": [
+        "path",
+        "ranges",
+        "source_urls",
+        "printed_pages"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ranges": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "integer",
+                "minimum": 1
+              }
+            ],
+            "minItems": 2,
+            "items": false
+          },
+          "minItems": 1
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "printed_pages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "start",
+              "end"
+            ],
+            "properties": {
+              "start": {
+                "type": "string",
+                "minLength": 1
+              },
+              "end": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

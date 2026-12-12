@@ -1,0 +1,9 @@
+# Keep the checkout bytes used by the corpus manifests and source checksums.
+/sources/zhou-yi/text.md text eol=crlf
+/sources/zhou-yi/pages.json text eol=crlf
+/sources/wang-bi-han-kangbo/text.md text eol=crlf
+/sources/wang-bi-han-kangbo/pages.json text eol=crlf
+/sources/zhu-xi/text.md text eol=crlf
+/sources/zhu-xi/pages.json text eol=crlf
+/sources/legge-1882/proofread-1882.md text eol=crlf
+/sources/zhouyi-siku-han/juan08-huan.md text eol=lf

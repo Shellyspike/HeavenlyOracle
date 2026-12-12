@@ -1,0 +1,240 @@
+{
+  "source": "sources/zhu-xi/text.md",
+  "source_sha256": "d077e58cf912f2dc03c029321e833a4a116dad080db00218c7004a55f8e32dea",
+  "replacements": [
+    {
+      "id": "zhu-f643-l379-c30",
+      "offsets": [
+        12068,
+        12071
+      ],
+      "lines": [
+        379,
+        379
+      ],
+      "original": "利用怕",
+      "replacement": "利用恒",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/643"
+    },
+    {
+      "id": "zhu-f650-l646-c14",
+      "offsets": [
+        21841,
+        21845
+      ],
+      "lines": [
+        646,
+        646
+      ],
+      "original": "朋來元咎",
+      "replacement": "朋來无咎",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/650"
+    },
+    {
+      "id": "zhu-f652-l700-c8",
+      "offsets": [
+        23769,
+        23771
+      ],
+      "lines": [
+        700,
+        700
+      ],
+      "original": "天過",
+      "replacement": "大過",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/652"
+    },
+    {
+      "id": "zhu-f654-l769-c8",
+      "offsets": [
+        26001,
+        26005
+      ],
+      "lines": [
+        769,
+        769
+      ],
+      "original": "怕亨尤咎",
+      "replacement": "恒亨无咎",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f654-l769-c19",
+      "offsets": [
+        26012,
+        26016
+      ],
+      "lines": [
+        769,
+        769
+      ],
+      "original": "怕常久也",
+      "replacement": "恒常久也",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f654-l770-c32",
+      "offsets": [
+        26061,
+        26064
+      ],
+      "lines": [
+        770,
+        770
+      ],
+      "original": "故為怕",
+      "replacement": "故為恒",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f654-l771-c30",
+      "offsets": [
+        26106,
+        26108
+      ],
+      "lines": [
+        771,
+        771
+      ],
+      "original": "浚怕",
+      "replacement": "浚恒",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f654-l779-c11",
+      "offsets": [
+        26391,
+        26394
+      ],
+      "lines": [
+        779,
+        779
+      ],
+      "original": "怕其德",
+      "replacement": "恒其德",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f654-l780-c26",
+      "offsets": [
+        26443,
+        26446
+      ],
+      "lines": [
+        780,
+        780
+      ],
+      "original": "振怕凶",
+      "replacement": "振恒凶",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f654-l781-c33",
+      "offsets": [
+        26493,
+        26497
+      ],
+      "lines": [
+        781,
+        781
+      ],
+      "original": "振怕之象",
+      "replacement": "振恒之象",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/654"
+    },
+    {
+      "id": "zhu-f658-l925-c3",
+      "offsets": [
+        31699,
+        31703
+      ],
+      "lines": [
+        925,
+        925
+      ],
+      "original": "立心勿怕",
+      "replacement": "立心勿恒",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/658"
+    },
+    {
+      "id": "zhu-f658-l925-c26",
+      "offsets": [
+        31722,
+        31726
+      ],
+      "lines": [
+        925,
+        925
+      ],
+      "original": "立心勿怕",
+      "replacement": "立心勿恒",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/658"
+    },
+    {
+      "id": "zhu-f663-l1115-c13",
+      "offsets": [
+        38389,
+        38393
+      ],
+      "lines": [
+        1115,
+        1115
+      ],
+      "original": "雖旬尤咎",
+      "replacement": "雖旬无咎",
+      "status": "confirmed",
+      "reason": "Кадр факсимиле подтверждает указанное чтение. В исходной электронной транскрипции перепутаны знаки.",
+      "author": "Codex",
+      "date": "2026-12-12",
+      "facsimile_url": "https://zh.wikisource.org/wiki/Page:文淵閣四庫全書_0012冊.djvu/663"
+    }
+  ]
+}

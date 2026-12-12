@@ -1,0 +1,44 @@
+{
+  "matched_characters_by_layer": {
+    "jing": 29708,
+    "tuan": 5975,
+    "da-xiang": 2037,
+    "xiao-xiang": 5260,
+    "xici": 2256,
+    "wenyan": 2524,
+    "xugua": 190,
+    "zagua": 379
+  },
+  "differences_by_line_and_key": [
+    {
+      "line": 2188,
+      "final_assignment": [
+        "xici",
+        "14:line:6",
+        "Древнекитайский канон (текст в редакции 原本周易本義)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "易窮則變"
+    },
+    {
+      "line": 2189,
+      "final_assignment": [
+        "xici",
+        "14:line:6",
+        "Древнекитайский канон (текст в редакции 原本周易本義)"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "變則通通則久是以自天祐之吉无不利"
+    },
+    {
+      "line": 2363,
+      "final_assignment": [
+        "wenyan",
+        "01:line:2",
+        "朱熹"
+      ],
+      "independent_assignment": null,
+      "comparison_text": "二"
+    }
+  ]
+}
