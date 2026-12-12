@@ -1,6 +1,6 @@
 # Сегментация исторических текстов и трассируемость
 
-Задачи: #4, #5, #16, #17.
+Задачи: [#4](https://github.com/Shellyspike/HeavenlyOracle/issues/4), [#5](https://github.com/Shellyspike/HeavenlyOracle/issues/5), [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#17](https://github.com/Shellyspike/HeavenlyOracle/issues/17).
 
 ## Цифровая синология
 
