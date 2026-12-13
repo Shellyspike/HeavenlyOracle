@@ -15,6 +15,9 @@
 - **OpenAI. GPT-5.6 Sol Model.** [Документация модели](https://developers.openai.com/api/docs/models/gpt-5.6-sol). Документированные размер контекстного окна и максимальный вывод upstream-модели; использовано в #18 для отделения характеристик модели от ограничений текущего клиента Codex.
 - **OpenAI Codex. ModelInfo.** [Исходный код](https://github.com/openai/codex/blob/main/codex-rs/protocol/src/openai_models.rs). Реализация расчёта полезного контекстного окна и порога автоматического сжатия из локального каталога моделей.
 - **OpenAI tiktoken. Model-to-encoding mapping.** [Исходный код](https://github.com/openai/tiktoken/blob/main/tiktoken/model.py). Сопоставление моделей семейства GPT-5 с кодировкой `o200k_base`, использованной для точного подсчёта токенов в #18.
+- **OpenAI. Hooks.** [Документация Codex](https://learn.chatgpt.com/docs/hooks). Событие `PostToolUse`, формат `additionalContext`, порог `additionalContextLimit`, spilling больших результатов и покрытие Unified Exec; использовано в дополнительных проверках #18.
+- **OpenAI. Codex configuration reference.** [Справочник](https://learn.chatgpt.com/docs/config-file/config-reference#tool_output_token_limit). Назначение `tool_output_token_limit` как бюджета отдельного результата инструмента в истории.
+- **OpenAI Codex 0.162.1.** [Тег исходного кода](https://github.com/openai/codex/tree/rust-v0.162.1). Версия, на которой проверены отдельные лимиты Unified Exec и обработка `PostToolUse`.
 
 ## Хранение и производительность
 
