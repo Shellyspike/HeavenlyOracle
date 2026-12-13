@@ -1,6 +1,6 @@
 # Поиск и извлечение текстов
 
-Связанные задачи: [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#11](https://github.com/Shellyspike/HeavenlyOracle/issues/11).
+Связанные задачи: [#18](https://github.com/Shellyspike/HeavenlyOracle/issues/18), [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#11](https://github.com/Shellyspike/HeavenlyOracle/issues/11).
 
 ## Структурированный поиск
 
@@ -12,6 +12,9 @@
 
 - **Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang. Lost in the Middle: How Language Models Use Long Contexts (2024).** [ACL Anthology](https://aclanthology.org/2024.tacl-1.9/). Исследование зависимости качества использования информации от её расположения в длинном контексте.
 - **Chen Amiraz, Florin Cuconasu, Simone Filice, Zohar Karnin. The Distracting Effect: Understanding Irrelevant Passages in RAG (2025).** [ACL Anthology](https://aclanthology.org/2025.acl-long.892/). Исследование влияния нерелевантных пассажей на точность ответов при генерации с извлечением информации.
+- **OpenAI. GPT-5.6 Sol Model.** [Документация модели](https://developers.openai.com/api/docs/models/gpt-5.6-sol). Документированные размер контекстного окна и максимальный вывод upstream-модели; использовано в #18 для отделения характеристик модели от ограничений текущего клиента Codex.
+- **OpenAI Codex. ModelInfo.** [Исходный код](https://github.com/openai/codex/blob/main/codex-rs/protocol/src/openai_models.rs). Реализация расчёта полезного контекстного окна и порога автоматического сжатия из локального каталога моделей.
+- **OpenAI tiktoken. Model-to-encoding mapping.** [Исходный код](https://github.com/openai/tiktoken/blob/main/tiktoken/model.py). Сопоставление моделей семейства GPT-5 с кодировкой `o200k_base`, использованной для точного подсчёта токенов в #18.
 
 ## Хранение и производительность
 
