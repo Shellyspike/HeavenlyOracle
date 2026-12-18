@@ -13,6 +13,9 @@
 
 - [國語 — «Речи царств», том 10, 重耳親筮得晉國](https://zh.wikisource.org/wiki/國語/卷10#重耳親筮得晉國). Исторический пример совместного толкования общих изречений № 3 и № 16 в связи с вопросом Чунъэра о получении царства Цзинь (Q5).
 
+- Чжу Си (朱熹). [朱子語類, том 74](https://ctext.org/text.pl?if=gb&node=595328). Значения гадательных оценок и их соотношение (Q6).
+- Чжу Си. Письмо Люй Богуну, воспроизведённое в [朱子年譜考異附錄, с. 72](https://upload.wikimedia.org/wikipedia/commons/1/12/SSID-11193684_%E6%9C%B1%E5%AD%90%E5%B9%B4%E8%AD%9C_%E8%80%83%E7%95%B0%E9%99%84%E9%8C%84_%E5%85%B1%E5%85%AD%E5%86%8A.pdf#page=87). Применение смысла изречения и образа к делу (Q6).
+
 ## Научные исследования
 
 - Joseph A. Adler. *Chu Hsi and Divination*. В составе *Sung Dynasty Uses of the I Ching*. Princeton University Press, 1990. [Библиография автора](https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Writings.htm) · [Полный текст](https://www2.kenyon.edu/Depts/Religion/Fac/Adler/Writings/Divination.htm). Методика интерпретации, письма и беседы Чжу Си, роль гадания в самосовершенствовании.
