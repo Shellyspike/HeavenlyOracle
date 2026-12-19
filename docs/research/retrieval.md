@@ -19,6 +19,12 @@
 - **OpenAI. Codex configuration reference.** [Справочник](https://learn.chatgpt.com/docs/config-file/config-reference#tool_output_token_limit). Назначение `tool_output_token_limit` как бюджета отдельного результата инструмента в истории.
 - **OpenAI Codex 0.162.1.** [Тег исходного кода](https://github.com/openai/codex/tree/rust-v0.162.1). Версия, на которой проверены отдельные лимиты Unified Exec и обработка `PostToolUse`.
 
+## Агентное извлечение контекста
+
+- **Anthropic. Effective context engineering for AI agents (2025).** [Статья](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents). Получение контекста по мере необходимости, компактные ссылки на материалы и сочетание первоначальной загрузки с агентным поиском.
+- **Anthropic. Writing effective tools for agents — with agents (2025).** [Статья](https://www.anthropic.com/research/writing-tools-for-agents). Информативные метаданные, экономия токенов и экспериментальная оценка инструментов.
+- **OpenAI. Building MCP servers for plugins and API integrations.** [Документация](https://developers.openai.com/api/docs/mcp). Разделение поиска с выдачей идентификаторов и получения полного текста по идентификатору; архитектурный ориентир, не требование использовать MCP.
+
 ## Хранение и производительность
 
 - **SQLite. Appropriate Uses For SQLite.** [Документация](https://www.sqlite.org/whentouse.html). Сценарии применения встроенной СУБД и критерии выбора способа хранения.
