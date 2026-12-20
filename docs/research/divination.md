@@ -1,11 +1,12 @@
 # Гадание и правила толкования
 
-Связанные задачи: [#6](https://github.com/Shellyspike/HeavenlyOracle/issues/6), [#7](https://github.com/Shellyspike/HeavenlyOracle/issues/7), [#8](https://github.com/Shellyspike/HeavenlyOracle/issues/8), [#13](https://github.com/Shellyspike/HeavenlyOracle/issues/13), [#11](https://github.com/Shellyspike/HeavenlyOracle/issues/11).
+Связанные задачи: [#6](https://github.com/Shellyspike/HeavenlyOracle/issues/6), [#7](https://github.com/Shellyspike/HeavenlyOracle/issues/7), [#8](https://github.com/Shellyspike/HeavenlyOracle/issues/8), [#13](https://github.com/Shellyspike/HeavenlyOracle/issues/13), [#11](https://github.com/Shellyspike/HeavenlyOracle/issues/11), [#19](https://github.com/Shellyspike/HeavenlyOracle/issues/19).
 
 ## Классические источники
 
 - [周易 — «Чжоу и»](https://zh.wikisource.org/wiki/周易). Древнекитайский канон: изречения гексаграмм и черт, особые изречения, традиционные приложения. Раздел 繫辭上 содержит описание числовых соответствий и работы со стеблями тысячелистника.
 - Ху Фанпин (胡方平). [易學啟蒙通釋 — «Разъяснение введения в изучение Перемен», нижний том](https://zh.wikisource.org/wiki/易學啟蒙通釋_(四庫全書本)/卷下). Комментарии к трактату Чжу Си 易學啟蒙 (1186), включая правила выбора изречений при различных сочетаниях изменяющихся черт.
+- Ху Фанпин (胡方平). *易學啟蒙通釋*, факсимиле 文淵閣四庫全書, том 20, 臺湾商務印書館. [Оригинал DjVu, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:文淵閣四庫全書_0020冊.djvu) · [Индекс](https://zh.wikisource.org/wiki/Index:文淵閣四庫全書_0020冊.djvu). 32 схемы превращений на с. 723–741 DjVu, печатные страницы 20-718–20-736; общественное достояние. Сверка знаков, подписей и приоритетов выполнена в [отчёте № 19](../iching_three_changes_facsimile_research.md).
 - James Legge. [The Yî King](https://theemeraldtablet.com/books/legge-i-ching-1882/), 1882. Английский перевод Книги перемен с введением, комментариями и приложениями; материал для изучения традиционных методов гадания и толкования.
 
 - Чжу Си (朱熹). [周易本義 — «Основной смысл Чжоу и»](https://zh.wikisource.org/wiki/周易本義_(四庫全書本)), раздел 筮儀. Ритуал обращения к оракулу и формулировка вопроса; методологические тексты 周易五贊: [稽類](../../sources/zhu-xi/text.md#L2705-L2714) — закономерности и ограничения применения символики, [警學](../../sources/zhu-xi/text.md#L2715-L2725) — принципы чтения и толкования (Q4).
