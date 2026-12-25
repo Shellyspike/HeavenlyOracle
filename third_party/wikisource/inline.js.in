@@ -1,0 +1,36 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later
+ * MediaWiki and DismissableSiteNotice contributors. No warranty.
+ * 2026-12-25: HeavenlyOracle contributors extracted the generated JavaScript
+ * into editable templates. See NOTICE.md for source files and authors.
+ * Each @@ section is independent. Uppercase slots take JSON literals.
+ */
+
+@@ config
+RLCONF = $CONFIG;
+RLSTATE = $STATE;
+RLPAGEMODULES = $MODULES;
+
+@@ options
+(RLQ = window.RLQ || []).push(function() {
+    mw.loader.impl(function() {
+        return ["user.options@12s5i", function($, jQuery, require, module) {
+            mw.user.tokens.set($TOKENS);
+        }];
+    });
+});
+
+@@ notice
+(function() {
+    var node = document.getElementById("mw-dismissablenotice-anonplace");
+    if (node) {
+        node.outerHTML = $NOTICE;
+    }
+}());
+
+@@ report
+(RLQ = window.RLQ || []).push(function() {
+    mw.config.set($REPORT);
+});
+
+@@ print
+javascript:print();
