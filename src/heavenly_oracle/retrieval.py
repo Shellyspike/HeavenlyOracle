@@ -100,6 +100,15 @@ METADATA_FIELDS = (
 )
 
 
+Q9_FIELDS = ("id", "key", "related_keys", "source_id", "source", "author",
+             "material", "layer", "kind", "locator", "text")
+
+
+def compact_record(item: Mapping[str, Any]) -> dict[str, Any]:
+    """Проекция Q9 для основного текста, дозапроса и перечня."""
+    return {field: item[field] for field in Q9_FIELDS if field in item}
+
+
 def _nonempty(value: Any) -> bool:
     return (
         isinstance(value, str)
@@ -811,7 +820,7 @@ class Corpus:
         keys: Iterable[str] | None = None,
     ) -> list[dict[str, Any]]:
         """Находит материалы и извлекает их тексты."""
-        return self._extract_ids(self.lookup(ids=ids, keys=keys))
+        return [compact_record(item) for item in self._extract_ids(self.lookup(ids=ids, keys=keys))]
 
     def validate_files(self) -> int:
         """Проверяет все файлы и якоря без накопления текстов корпуса."""
@@ -839,6 +848,7 @@ class Corpus:
         calculation: Mapping[str, Any],
         *,
         policy: Policy = DEFAULT_POLICY,
+        include_additional: bool = True,
     ) -> Plan:
         """Формирует план выдачи на основании готового результата #8."""
 
@@ -943,15 +953,15 @@ class Corpus:
                     wings_only=True,
                 )
 
-        candidates: set[str] = set()
-
-        for number in numbers:
-            candidates.update(self._by_hexagram.get(number, ()))
-
-        additional = tuple(sorted(
-            candidates.difference(initial),
-            key=self._order.__getitem__,
-        ))
+        additional = ()
+        if include_additional:
+            candidates: set[str] = set()
+            for number in numbers:
+                candidates.update(self._by_hexagram.get(number, ()))
+            additional = tuple(sorted(
+                candidates.difference(initial),
+                key=self._order.__getitem__,
+            ))
 
         return Plan(
             groups=tuple(groups),
@@ -970,7 +980,7 @@ class Corpus:
         plan = self.plan(calculation, policy=policy)
 
         return [
-            self._metadata(record_id)
+            compact_record(self._metadata(record_id))
             for record_id in plan.additional_ids
         ]
 
@@ -982,7 +992,7 @@ class Corpus:
     ) -> dict[str, Any]:
         """Формирует полную первоначальную выдачу Q8."""
 
-        plan = self.plan(calculation, policy=policy)
+        plan = self.plan(calculation, policy=policy, include_additional=False)
 
         return {
             "calculation": deepcopy(dict(calculation)),
@@ -995,9 +1005,5 @@ class Corpus:
                 }
                 for group in plan.groups
             ],
-            "materials": self._extract_ids(plan.initial_ids),
-            "additional": [
-                self._metadata(record_id)
-                for record_id in plan.additional_ids
-            ],
+            "materials": self.fetch(ids=plan.initial_ids),
         }

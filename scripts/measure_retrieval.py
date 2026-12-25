@@ -131,11 +131,8 @@ def choose_maximum(args):
     corpus = load_corpus(args)
     calculate = load_calculator(args.calculator)
 
-    metadata_sizes = {}
     material_sizes = {}
 
-    for item in corpus.search(ids=corpus.ids):
-        metadata_sizes[item["id"]] = json_size(item)
 
     # Накапливаются только численные размеры элементов.
     # Полные материалы освобождаются по завершении каждой партии.
@@ -144,7 +141,7 @@ def choose_maximum(args):
 
     for start in range(0, len(ids), batch_size):
         batch = ids[start:start + batch_size]
-        materials = corpus.extract(batch)
+        materials = corpus.fetch(ids=batch)
 
         for item in materials:
             material_sizes[item["id"]] = json_size(item)
@@ -157,7 +154,7 @@ def choose_maximum(args):
 
     for values in itertools.product((6, 7, 8, 9), repeat=6):
         calculation = calculate(list(values))
-        plan = corpus.plan(calculation)
+        plan = corpus.plan(calculation, include_additional=False)
 
         base = {
             "calculation": calculation,
@@ -171,7 +168,6 @@ def choose_maximum(args):
                 for group in plan.groups
             ],
             "materials": [],
-            "additional": [],
         }
 
         size = json_size(base)
@@ -182,13 +178,6 @@ def choose_maximum(args):
         )
 
         size += max(0, len(plan.initial_ids) - 1)
-
-        size += sum(
-            metadata_sizes[record_id]
-            for record_id in plan.additional_ids
-        )
-
-        size += max(0, len(plan.additional_ids) - 1)
 
         if size > maximum:
             maximum = size
@@ -240,7 +229,7 @@ def actions(corpus, calculation, scenario):
 
     else:
         def search():
-            return corpus.plan(calculation)
+            return corpus.plan(calculation, include_additional=False)
 
         def extract(result):
             return corpus.extract(result.initial_ids)
@@ -254,14 +243,11 @@ def actions(corpus, calculation, scenario):
 def output_summary(value, scenario):
     if scenario == "all":
         materials = value
-        additional = []
     else:
         materials = value["materials"]
-        additional = value["additional"]
 
     return {
         "materials": len(materials),
-        "additional": len(additional),
         "text_utf8_bytes": sum(
             len(item["text"].encode("utf-8"))
             for item in materials

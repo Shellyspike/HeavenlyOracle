@@ -486,7 +486,14 @@ def test_initial_response(combined):
     assert response["calculation"] == calculation
 
     materials = response["materials"]
-    additional = response["additional"]
+    assert set(response) == {"calculation", "groups", "materials"}
+    additional = combined.catalog(calculation)
+    fields = {"id", "key", "related_keys", "source_id", "source", "author",
+              "material", "layer", "kind"}
+    for row in materials + additional:
+        assert fields - {"related_keys"} <= row.keys() <= fields | {"locator", "text"}
+    assert materials == combined.fetch(ids=[item["id"] for item in materials])
+    assert not combined.plan(calculation, include_additional=False).additional_ids
 
     assert all("text" in row and "locator" in row for row in materials)
 
@@ -587,8 +594,7 @@ def test_full_corpus_available_outside_reading(public):
 
     listed = {
         item["id"]
-        for bucket in ("materials", "additional")
-        for item in response[bucket]
+        for item in response["materials"] + public.catalog(calculation)
     }
 
     other = public.fetch(keys=["64:line:6"])
@@ -1020,8 +1026,10 @@ def test_real_initial_smoke(real_combined):
             item["id"] for item in response["materials"]
         ) == plan.initial_ids
 
+        assert "additional" not in response
+        catalog = real_combined.catalog(calculation)
         assert tuple(
-            item["id"] for item in response["additional"]
+            item["id"] for item in catalog
         ) == plan.additional_ids
 
         assert all(
@@ -1031,7 +1039,7 @@ def test_real_initial_smoke(real_combined):
 
         assert all(
             "text" not in item and "locator" not in item
-            for item in response["additional"]
+            for item in catalog
         )
 
 
