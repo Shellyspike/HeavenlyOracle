@@ -1,39 +1,87 @@
-# HeavenlyOracle
+# HeavenlyOracle 天機
 
-«Небесная канцелярия» — проект настольного приложения для гадания по Книге перемен. Приложение будет выполнять броски и рассчитывать результат. Толкование результата будет давать Codex в чате.
+**[Русский](README.ru.md)**
 
-Первая версия рассчитана на метод трёх монет. Метод тысячелистника предусмотрен для дальнейшего развития. Стек проекта — Python 3.11, PySide6, pytest и Codex Skills.
+## Ask the Book of Changes
 
-## Установка на Windows
+Trying to make a decision? Looking for a fresh perspective? Or just curious what the sages of ancient China might say about your situation?
 
-Выполните из корня проекта в PowerShell:
+For thousands of years, philosophers, emperors, officials and scholars have studied the Book of Changes. Today you can consult it by opening a chat.
 
-```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip check
-.\.venv\Scripts\python.exe -m pytest --version
-```
+**HeavenlyOracle is your personal Celestial Chancery.**
 
-Файл `requirements.txt` фиксирует версии прямых и транзитивных зависимостей для Windows и Python 3.11.
+The AI turns to ancient texts, studies the commentaries and helps you see how they relate to your question.
 
-## Гадание в чате Codex
+## More than a random hexagram
 
-Откройте проект в Codex и начните новый чат. Пример запроса:
+HeavenlyOracle follows the divination method of the Chinese philosopher Zhu Xi (1130–1200).
 
-> $heavenly-oracle Что поможет мне освоиться в новом городе?
+- Three coins, six throws, 64 hexagrams.
+- Traditional rules for choosing which passages to read.
+- Original Chinese texts and historical translations.
+- Commentaries by Zhu Xi, Wang Bi and Han Kangbo.
+- Interpretations of symbols, images and relationships between hexagrams.
+- Links to sources you can check yourself.
 
-[Запуск, дополнительные запросы и проверка передачи](docs/oracle_skill.md) · [Отчёт № 11](docs/oracle_skill_report.md)
+Python tosses the coins, calculates the hexagrams and finds the relevant passages. The AI reads them, interprets them and talks them over with you.
 
-## Структура
+## What can I ask?
 
-- `docs/` — документация проекта.
-- `sources/` и `sources_private/` — открытые и приватные источники.
-- `knowledge/` и `knowledge_private/` — открытые и приватные материалы для толкования.
-- `src/`, `assets/` и `tests/` — код приложения, ресурсы и тесты.
-- `.agents/skills/` — проектные навыки Codex.
-- `prototypes/` — техническая проба отдельного окна и её результаты.
+- What strategy should I use to look for a new job?
+- What might help me settle into an unfamiliar city?
+- How should I approach a difficult conversation?
+- What should I pay attention to as I prepare a new project?
 
-Приватные каталоги и каталог `results/` исключены из Git. После клонирования приватные каталоги можно создать локально по мере необходимости.
+Ask a specific question or simply name a topic.
 
-Текущий этап — подготовка структуры и окружения. Проверка отдельного окна описана в [отчёте о прототипе](prototypes/README.md).
+If an answer intrigues you, give it a little time before tossing the coins again. Ask the oracle to explain an image, explore another commentator’s reading or consider a change in your circumstances.
+
+## Try it
+
+Send one request to Codex:
+
+> Install HeavenlyOracle from https://github.com/Shellyspike/HeavenlyOracle and help me consult the Book of Changes.
+
+Codex will set up a Python 3.11 environment, check the public collection and invite you to ask a question. If you already have the project open in Codex, just ask it to install and start HeavenlyOracle.
+
+Once setup is complete, open the project in Codex and start a new chat. Try writing:
+
+> I’d like to consult the Book of Changes.
+
+Or ask your question straight away:
+
+> What will help me cope with the changes ahead?
+
+The oracle will take it from there.
+
+[Installation and first reading](docs/oracle_skill.en.md)
+
+## Ancient texts, modern tools
+
+We wanted to build an application rooted in the traditions of I Ching interpretation. We studied the sources, compared approaches to divination, compiled reference guides and tested the algorithm on all 4,096 possible combinations of line values.
+
+Codex interprets the texts directly in the chat. You don’t need a separate OpenAI API key.
+
+For the curious (in Russian):
+
+- [Sources](docs/sources.md)
+- [Research on interpretation](docs/iching_interpretation_research.md)
+- [Rules of divination](docs/iching_business_rules.md)
+- [Test results](docs/oracle_skill_report.md)
+
+## What’s next?
+
+The Celestial Chancery is open for visitors. For now, it works in chat.
+
+Our plans include:
+
+- a graphical interface,
+- the traditional yarrow-stalk method,
+- oracles with different personalities,
+- an imperial council where several advisers discuss your question.
+
+## A note
+
+HeavenlyOracle is for exploring Chinese philosophical traditions, reflection and entertainment. It cannot guarantee predictions or replace professional advice.
+
+[MIT license for code](LICENSE) · [Text, image and data credits and terms](NOTICE.md)

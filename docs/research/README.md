@@ -4,6 +4,7 @@
 
 | Тематика | Связанные задачи |
 | --- | --- |
+| [Атрибуция и лицензирование](publication.md) | [#22](https://github.com/Shellyspike/HeavenlyOracle/issues/22) |
 | [Гадание и правила толкования](divination.md) | [#6](https://github.com/Shellyspike/HeavenlyOracle/issues/6), [#7](https://github.com/Shellyspike/HeavenlyOracle/issues/7), [#8](https://github.com/Shellyspike/HeavenlyOracle/issues/8), [#13](https://github.com/Shellyspike/HeavenlyOracle/issues/13) |
 | [Дополнительные издания и текстология](textual-sources.md) | [#3](https://github.com/Shellyspike/HeavenlyOracle/issues/3), [#4](https://github.com/Shellyspike/HeavenlyOracle/issues/4), [#5](https://github.com/Shellyspike/HeavenlyOracle/issues/5), [#17](https://github.com/Shellyspike/HeavenlyOracle/issues/17) |
 | [Обработка исторических текстов и локаторы](chunking.md) | [#4](https://github.com/Shellyspike/HeavenlyOracle/issues/4), [#5](https://github.com/Shellyspike/HeavenlyOracle/issues/5), [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#17](https://github.com/Shellyspike/HeavenlyOracle/issues/17) |

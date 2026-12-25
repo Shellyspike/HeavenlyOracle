@@ -1,6 +1,47 @@
 # Гадание в чате Codex
 
-Откройте корень HeavenlyOracle в доверенном проекте Codex с Python 3.11. Для Windows подойдёт [окружение проекта](../README.md#установка-на-windows). Скрипт использует стандартную библиотеку. При запуске он подключает публичный индекс и, если установлен, локальный приватный. [Проектный навык](../.agents/skills/heavenly-oracle/SKILL.md) доступен в новом чате через меню `$`.
+[English](oracle_skill.en.md) · [На главную](../README.ru.md)
+
+## Установка одним запросом
+
+В Codex с доступом к файлам и терминалу отправьте запрос из [README](../README.ru.md#попробуйте). Нужны Python 3.11 и доступ к репозиторию для скачивания. Если Git недоступен, выберите на GitHub **Code → Download ZIP**, распакуйте архив в новую папку, откройте её в Codex и повторите запрос.
+
+Codex прочитает [AGENTS.md](../AGENTS.md), подготовит окружение и проверит расчёт и получение текстов по заданным чертам. Проверка обходится без случайных бросков. Вопрос можно задать в том же чате.
+
+## Ручная установка
+
+Выполните `git clone https://github.com/Shellyspike/HeavenlyOracle.git` и `cd HeavenlyOracle` или откройте корень распакованного архива. Для нового окружения выполните команды ниже. Если в проекте уже есть изолированное окружение Python 3.11, начните с проверки установки.
+
+**Windows, PowerShell** (если нет `py`, подойдёт `python` версии 3.11)
+
+```powershell
+py -3.11 -m venv --without-pip .venv
+.\.venv\Scripts\python.exe -X utf8 scripts/check_install.py
+.\.venv\Scripts\python.exe -X utf8 scripts/oracle.py --help
+```
+
+**macOS и Linux**
+
+```sh
+python3.11 -m venv --without-pip .venv
+.venv/bin/python -X utf8 scripts/check_install.py
+.venv/bin/python -X utf8 scripts/oracle.py --help
+```
+
+Признаки успеха — `HeavenlyOracle OK` и список команд CLI. Чат использует стандартную библиотеку и открытые материалы из репозитория. При запуске CLI автоматически подключает и локальный приватный индекс, если он установлен.
+
+Для разработки и проверки [прототипа окна](../prototypes/README.md) в Windows дополнительно выполните из корня проекта:
+
+```powershell
+.\.venv\Scripts\python.exe -m ensurepip
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+## Первый вопрос
+
+Откройте папку с AGENTS.md в доверенном проекте Codex. [Проектный навык](../.agents/skills/heavenly-oracle/SKILL.md) доступен в новом чате через меню `$`.
 
 - Введите «$heavenly-oracle Стоит ли подготовить совместную выставку к маю?». Если начать с одного имени навыка, он попросит вопрос или тему.
 - Для уже полученных черт добавьте значения снизу вверх, например «Мои значения 8 6 6 9 6 8, используй их». При обычном гадании Python сам бросит монеты.
