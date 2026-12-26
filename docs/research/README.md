@@ -10,7 +10,8 @@
 | [Обработка исторических текстов и локаторы](chunking.md) | [#4](https://github.com/Shellyspike/HeavenlyOracle/issues/4), [#5](https://github.com/Shellyspike/HeavenlyOracle/issues/5), [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#17](https://github.com/Shellyspike/HeavenlyOracle/issues/17) |
 | [Контроль качества данных](data-quality.md) | [#5](https://github.com/Shellyspike/HeavenlyOracle/issues/5) |
 | [Независимая разметка и ревью](independent-review.md) | [#5](https://github.com/Shellyspike/HeavenlyOracle/issues/5), [#17](https://github.com/Shellyspike/HeavenlyOracle/issues/17) |
-| [Поиск и извлечение текстов](retrieval.md) | [#18](https://github.com/Shellyspike/HeavenlyOracle/issues/18), [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#11](https://github.com/Shellyspike/HeavenlyOracle/issues/11) |
+| [Поиск и извлечение текстов](retrieval.md) | [#18](https://github.com/Shellyspike/HeavenlyOracle/issues/18), [#16](https://github.com/Shellyspike/HeavenlyOracle/issues/16), [#11](https://github.com/Shellyspike/HeavenlyOracle/issues/11) | 
+| [UX/UI и проектирование интерфейсов](ux-ui.md) | [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24) |
 
 Основные тексты базы знаний перечислены в [реестре источников корпуса](../sources.md).
 
