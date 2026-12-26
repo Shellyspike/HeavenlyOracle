@@ -1,0 +1,47 @@
+# UX/UI и проектирование интерфейсов
+
+Связанная задача: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24). Описание материалов, наблюдения и применимость к проекту приведены в [отчёте исследования](../ux_ui_research.md).
+
+- [I Ching Reading](https://evoluteur.github.io/i-ching-reading/).
+- [репозиторий](https://github.com/evoluteur/i-ching-reading).
+- [Six Throws — веб](https://sixthrows.com/en).
+- [мобильное приложение](https://sixthrows.com/en/app).
+- [Yi Jing / Flat Earth Studio](https://apps.apple.com/us/app/yi-jing/id311377342).
+- [Baihua Mingli — Three coins](https://baihuamingli.com/en/divination/coins/).
+- [I Ching / BookIChing](https://bookiching.com/).
+- [iFate](https://www.ifate.com/i-ching.html).
+- [экран виртуальных монет](https://www.ifate.com/iching_toss.html).
+- [D&D Beyond — Digital Dice](https://www.dndbeyond.com/my-dice/).
+- [Roll20 — Dice Roller](https://help.roll20.net/hc/en-us/articles/360039674933-Dice-Roller).
+- [3D Dice](https://wiki.roll20.net/3D_Dice).
+- [Remove Dice Roll Sound](https://app.roll20.net/forum/post/8925573/remove-dice-roll-sound).
+- [Sagrada / Dire Wolf Digital](https://direwolfdigital.com/sagrada/).
+- [Can't Stop / Board Game Arena](https://mobile.boardgamearena.com/gamepanel?game=cantstop).
+- [10 эвристик Нильсена, NN/G](https://www.nngroup.com/articles/ten-usability-heuristics/).
+- [Aesthetic and Minimalist Design, NN/G](https://www.nngroup.com/articles/aesthetic-minimalist-design/).
+- [5 Principles of Visual Design in UX, NN/G](https://www.nngroup.com/articles/principles-visual-design/).
+- [Minimize Cognitive Load, NN/G](https://www.nngroup.com/articles/minimize-cognitive-load/).
+- [Progressive Disclosure, NN/G](https://www.nngroup.com/articles/progressive-disclosure/).
+- [Modality, Apple](https://developer.apple.com/design/human-interface-guidelines/modality).
+- [Dialog controls, Microsoft](https://learn.microsoft.com/windows/apps/design/controls/dialogs-and-flyouts/dialogs).
+- [Emotional Design, Дон Норман](https://jnd.org/emotional-design-people-and-things/).
+- [The Role of Animation and Motion in UX, NN/G](https://www.nngroup.com/articles/animation-purpose-ux/).
+- [Executing UX Animations](https://www.nngroup.com/articles/animation-duration/).
+- [Motion, Apple](https://developer.apple.com/design/human-interface-guidelines/motion).
+- [Apple, Playing audio](https://developer.apple.com/design/human-interface-guidelines/playing-audio).
+- [Good from Afar, But Far from Good](https://www.nngroup.com/articles/ai-prototyping/).
+- [Prompt to Design Interfaces](https://www.nngroup.com/articles/vague-prototyping/).
+- [Quantifying Visual Complexity in Generative AI-Designed User Interfaces](https://www.mdpi.com/2079-9292/15/15/3458).
+- [WCAG 2.2](https://www.w3.org/WAI/WCAG22/quickref/).
+- [1.4.3](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html).
+- [1.4.11](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html).
+- [1.4.1](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html).
+- [2.4.7](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html).
+- [WAI Dialog Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/).
+- [2.3.3](https://www.w3.org/WAI/WCAG22/Understanding/animation-from-interactions).
+- [QWidget](https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QWidget.html).
+- [High DPI — Qt](https://doc.qt.io/qtforpython-6/overviews/qtdoc-highdpi.html).
+- [PySide6 QDialog](https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QDialog.html).
+- [монету у-чжу из Хань в Smithsonian](https://www.si.edu/object/nmah_1340623).
+- [нефритовую печать эпохи Хань в The Met](https://www.metmuseum.org/art/collection/search/40969).
+- [Usability Testing 101, NN/G](https://www.nngroup.com/articles/usability-testing-101/).
