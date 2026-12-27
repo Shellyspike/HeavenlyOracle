@@ -86,9 +86,16 @@ def coin_line_value(coins: Sequence[int]) -> int:
     return sum(_validated_values(coins, 3, (2, 3)))
 
 
+def throw_three_coins() -> tuple[tuple[int, int, int], int]:
+    """Return three ordered coin values and their resulting line value."""
+    sides = (2, 3)
+    coins = (choice(sides), choice(sides), choice(sides))
+    return coins, coin_line_value(coins)
+
+
 def generate_line_values() -> list[int]:
     """Generate six independent three-coin throws in bottom-to-top order."""
-    return [coin_line_value([choice((2, 3)) for _ in range(3)]) for _ in range(6)]
+    return [throw_three_coins()[1] for _ in range(6)]
 
 
 def _hexagram(lines: list[Polarity]) -> Hexagram:

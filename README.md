@@ -71,11 +71,10 @@ For the curious (in Russian):
 
 ## What’s next?
 
-The Celestial Chancery is open for visitors. For now, it works in chat.
+You can also [cast the coins in a standalone Windows dialog](docs/oracle_skill.en.md#divination-window-on-windows). Interpretations are available in chat.
 
 Our plans include:
 
-- a graphical interface,
 - the traditional yarrow-stalk method,
 - oracles with different personalities,
 - an imperial council where several advisers discuss your question.

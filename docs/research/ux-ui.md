@@ -64,6 +64,11 @@
 - Qt. [QFontDatabase](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QFontDatabase.html) и [QFontMetricsF](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QFontMetricsF.html). Регистрация шрифтов приложения и измерение подписей.
 - Qt. [QTest](https://doc.qt.io/qtforpython-6/PySide6/QtTest/QTest.html). Проверка событий мыши и клавиатуры.
 
+- Qt. [QTextLayout](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QTextLayout.html). Перенос полных подписей в пределах заданной ширины.
+- Qt. [QKeyEvent](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QKeyEvent.html) и [QStyleHints](https://doc.qt.io/qt-6/qstylehints.html). Автоповтор клавиш и системный интервал двойного щелчка.
+- Qt. [QTest Namespace](https://doc.qt.io/qt-6/qtest.html). Имитация нажатий и отпусканий клавиш и кнопок мыши.
+- Python Package Index. [PySide6 6.12.1](https://pypi.org/project/PySide6/6.12.1/). Проверенный выпуск для Python 3.11.
+
 ## Графика и шрифты окна гадания
 
 - HeavenlyOracle. [Нефрит и бронза](https://www.figma.com/design/SVmgTrRTHnkRuLy6LAHgem/HeavenlyOracle?node-id=35-2703). Четыре состояния окна, исходные векторы монет и иллюстрация.
