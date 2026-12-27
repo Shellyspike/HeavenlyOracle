@@ -60,6 +60,16 @@
 - Qt. [Qt Licensing](https://doc.qt.io/qt-6/licensing.html). Варианты лицензирования Qt и условия использования модулей.
 - The Qt Company. [Obligations of the GPL and LGPL](https://www.qt.io/development/open-source-lgpl-obligations). Условия использования и распространения библиотек Qt по свободным лицензиям.
 
+- Qt. [QPainter](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QPainter.html) и [QSvgRenderer](https://doc.qt.io/qtforpython-6/PySide6/QtSvg/QSvgRenderer.html). Отрисовка черт и сторон монет.
+- Qt. [QFontDatabase](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QFontDatabase.html) и [QFontMetricsF](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QFontMetricsF.html). Регистрация шрифтов приложения и измерение подписей.
+- Qt. [QTest](https://doc.qt.io/qtforpython-6/PySide6/QtTest/QTest.html). Проверка событий мыши и клавиатуры.
+
+## Графика и шрифты окна гадания
+
+- HeavenlyOracle. [Нефрит и бронза](https://www.figma.com/design/SVmgTrRTHnkRuLy6LAHgem/HeavenlyOracle?node-id=35-2703). Четыре состояния окна, исходные векторы монет и иллюстрация.
+- Даремский университет, Восточный музей. [Монета у-чжу](https://www.vads.ac.uk/digital/collection/ARTWORLD/id/3302/). Исторический образец, указанный в [задаче № 26](https://github.com/Shellyspike/HeavenlyOracle/issues/26).
+- Google Fonts. [Inter](https://github.com/google/fonts/tree/main/ofl/inter) и [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc). Файлы шрифтов, уведомления об авторских правах и лицензии SIL OFL 1.1.
+
 ## Исторические визуальные материалы
 
 - Smithsonian Institution. [Монета у-чжу эпохи Хань](https://www.si.edu/object/nmah_1340623). Музейный предмет для изучения формы и оформления исторических монет.
