@@ -1,6 +1,6 @@
 # UX/UI и проектирование интерфейсов
 
-Связанная задача: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24).
+Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10).
 
 ## Приложения для гадания по И цзин
 
@@ -53,6 +53,12 @@
 - Qt. [QWidget](https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QWidget.html). Документация базового класса графических элементов, включая доступные имена и описания.
 - Qt. [High DPI](https://doc.qt.io/qtforpython-6/overviews/qtdoc-highdpi.html). Документация масштабирования интерфейсов на экранах с высокой плотностью пикселей.
 - Qt. [QDialog](https://doc.qt.io/qtforpython-6/PySide6/QtWidgets/QDialog.html). Документация диалоговых окон, режимов модальности и взаимодействия с родительским окном.
+
+- Qt. [Getting Started](https://doc.qt.io/qtforpython-6/gettingstarted.html). Установка PySide6 и подготовка виртуального окружения.
+- Qt. [Package Details](https://doc.qt.io/qtforpython-6/package_details.html). Состав пакетов PySide6, Essentials и Addons.
+- Python Package Index. [PySide6](https://pypi.org/project/PySide6/). Версии пакета, требования к Python и доступные дистрибутивы.
+- Qt. [Qt Licensing](https://doc.qt.io/qt-6/licensing.html). Варианты лицензирования Qt и условия использования модулей.
+- The Qt Company. [Obligations of the GPL and LGPL](https://www.qt.io/development/open-source-lgpl-obligations). Условия использования и распространения библиотек Qt по свободным лицензиям.
 
 ## Исторические визуальные материалы
 
