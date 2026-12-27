@@ -30,7 +30,21 @@ python3.11 -m venv --without-pip .venv
 
 Признаки успеха — `HeavenlyOracle OK` и список команд CLI. Чат использует стандартную библиотеку и открытые материалы из репозитория. При запуске CLI автоматически подключает и локальный приватный индекс, если он установлен.
 
-Для разработки и проверки [прототипа окна](../prototypes/README.md) в Windows дополнительно выполните из корня проекта:
+## Окно гадания в Windows
+
+Окно устанавливается по желанию. В PowerShell из корня проекта выполните команды для существующей `.venv` Python 3.11. Если в ней уже есть pip, пропустите первую команду.
+
+```powershell
+.\.venv\Scripts\python.exe -m ensurepip
+.\.venv\Scripts\python.exe -m pip install -r requirements-gui.txt
+.\.venv\Scripts\python.exe -m pip check
+$env:PYTHONPATH = 'src'
+.\.venv\Scripts\python.exe -X utf8 -m heavenly_oracle.gui
+```
+
+Для повторного запуска в новом окне PowerShell достаточно двух последних команд. Нажмите «Бросить монеты» шесть раз. Отдельное нажатие «Истолковать результат» подтверждает расчёт и закрывает окно. Толкование в чате запускается отдельно. Отменить сеанс можно кнопкой «Отмена», клавишей Esc или крестиком.
+
+Для разработки и проверки [прототипа окна](../prototypes/README.md) в Windows выполните из корня проекта:
 
 ```powershell
 .\.venv\Scripts\python.exe -m ensurepip

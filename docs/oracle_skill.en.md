@@ -30,6 +30,20 @@ python3.11 -m venv --without-pip .venv
 
 Look for `HeavenlyOracle OK` and the CLI command list. Chat needs only the Python standard library and the public collection in this repository. The CLI also loads a local private index if present. See the [Windows development instructions](oracle_skill.md#ручная-установка) for optional GUI prototype and test dependencies.
 
+## Divination window on Windows
+
+From the project root in PowerShell, use the existing Python 3.11 environment. Skip the first command if pip is already installed.
+
+```powershell
+.\.venv\Scripts\python.exe -m ensurepip
+.\.venv\Scripts\python.exe -m pip install -r requirements-gui.txt
+.\.venv\Scripts\python.exe -m pip check
+$env:PYTHONPATH = 'src'
+.\.venv\Scripts\python.exe -X utf8 -m heavenly_oracle.gui
+```
+
+Repeat the last two commands in a new terminal to launch the dialog. Cast six times and confirm separately to accept the result and close the window. Interpretation runs separately in chat. Cancel, Esc and the window close button discard the session.
+
 ## Your first question
 
 Open the folder containing AGENTS.md as a trusted Codex project. In a new chat, choose the [project skill](../.agents/skills/heavenly-oracle/SKILL.md) from the `$` menu or type:
