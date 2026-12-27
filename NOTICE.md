@@ -93,6 +93,8 @@ James Legge, *The Yî King*, edited by F. Max Müller, *Sacred Books of the East
 
 ## Divination window
 
+- The [application icon](assets/gui/heavenly-oracle.ico), [Double Rim, variant 02](https://www.figma.com/design/SVmgTrRTHnkRuLy6LAHgem/HeavenlyOracle?node-id=103-2845), was adapted for HeavenlyOracle from the project's original Wu Zhu coin artwork described below. The ICO contains four individually drawn sizes exported from Figma (16, 24, 32 and 48 px). The project distributes this adaptation under the [MIT license](LICENSE) to the extent of its applicable rights.
+
 - The [Mandarin ducks](assets/gui/ducks.png) were created with ChatGPT specifically for HeavenlyOracle and exported from the [approved artwork](https://github.com/Shellyspike/HeavenlyOracle/issues/26#issuecomment-8096737802). The [inscribed](assets/gui/heads.svg) and [reverse](assets/gui/tails.svg) coin drawings were created for HeavenlyOracle using the [Durham University Oriental Museum Wu Zhu coin](https://www.vads.ac.uk/digital/collection/ARTWORLD/id/3302/) as a historical reference. The artwork contains no museum photograph. The project makes these graphics available under the [MIT license](LICENSE) to the extent of its applicable rights.
 - [Inter](assets/gui/Inter.ttf), Copyright 2020 The Inter Project Authors. [SIL Open Font License 1.1 and copyright notice](assets/gui/Inter-OFL.txt).
 - [Noto Sans SC](assets/gui/NotoSansSC.ttf), Copyright 2014–2021 Adobe, with Reserved Font Name “Source”. [SIL Open Font License 1.1 and copyright notice](assets/gui/NotoSansSC-OFL.txt).

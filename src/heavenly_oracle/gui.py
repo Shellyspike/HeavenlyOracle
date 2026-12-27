@@ -10,6 +10,7 @@ from PySide6.QtGui import (
     QColor,
     QFont,
     QFontDatabase,
+    QIcon,
     QPainter,
     QPen,
     QPixmap,
@@ -342,6 +343,7 @@ class OracleDialog(QDialog):
         super().__init__(parent)
         self.setObjectName("oracle")
         self.setWindowTitle("HeavenlyOracle 天機")
+        self.setWindowIcon(QIcon(str(ASSETS / "heavenly-oracle.ico")))
         self.setFixedSize(528, 584)
         self.setWindowFlag(Qt.WindowType.WindowContextHelpButtonHint, False)
         self.setStyleSheet(STYLE)
@@ -489,8 +491,18 @@ class OracleDialog(QDialog):
 
 def run_divination(parent=None) -> divination.DivinationResult | None:
     """Show one modal session and return the confirmed result or None."""
-    app = QApplication.instance() or QApplication(sys.argv)
+    app = QApplication.instance()
+    standalone = app is None
+    if standalone:
+        if sys.platform == "win32":
+            # Give the standalone window its own taskbar group, separate from Python.
+            from ctypes import windll
+
+            windll.shell32.SetCurrentProcessExplicitAppUserModelID("HeavenlyOracle.Divination")
+        app = QApplication(sys.argv)
     dialog = OracleDialog(parent)
+    if standalone:
+        app.setWindowIcon(dialog.windowIcon())
     try:
         return dialog.run()
     finally:

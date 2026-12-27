@@ -68,9 +68,12 @@
 - Qt. [QKeyEvent](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QKeyEvent.html) и [QStyleHints](https://doc.qt.io/qt-6/qstylehints.html). Автоповтор клавиш и системный интервал двойного щелчка.
 - Qt. [QTest Namespace](https://doc.qt.io/qt-6/qtest.html). Имитация нажатий и отпусканий клавиш и кнопок мыши.
 - Python Package Index. [PySide6 6.12.1](https://pypi.org/project/PySide6/6.12.1/). Проверенный выпуск для Python 3.11.
+- Qt. [QIcon](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QIcon.html) и [QGuiApplication](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QGuiApplication.html). Значок окна и приложения, выбор изображения по размеру.
+- Microsoft. [SetCurrentProcessExplicitAppUserModelID](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-setcurrentprocessexplicitappusermodelid). Группировка окон на панели задач Windows.
 
 ## Графика и шрифты окна гадания
 
+- HeavenlyOracle. [Иконка у-чжу, вариант 02 «Двойной обод»](https://www.figma.com/design/SVmgTrRTHnkRuLy6LAHgem/HeavenlyOracle?node-id=103-2845). Утверждённые векторы для 16, 24, 32 и 48 px.
 - HeavenlyOracle. [Нефрит и бронза](https://www.figma.com/design/SVmgTrRTHnkRuLy6LAHgem/HeavenlyOracle?node-id=35-2703). Четыре состояния окна, исходные векторы монет и иллюстрация.
 - Даремский университет, Восточный музей. [Монета у-чжу](https://www.vads.ac.uk/digital/collection/ARTWORLD/id/3302/). Исторический образец, указанный в [задаче № 26](https://github.com/Shellyspike/HeavenlyOracle/issues/26).
 - Google Fonts. [Inter](https://github.com/google/fonts/tree/main/ofl/inter) и [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc). Файлы шрифтов, уведомления об авторских правах и лицензии SIL OFL 1.1.

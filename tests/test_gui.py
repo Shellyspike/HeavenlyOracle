@@ -69,6 +69,17 @@ def click_many(window, count):
         QTest.mouseClick(window.action, LEFT)
 
 
+def test_window_icon(window):
+    icon = window.windowIcon()
+    sizes = {QSize(n, n) for n in (16, 24, 32, 48)}
+    assert set(icon.availableSizes()) == sizes
+    for size in sizes:
+        image = icon.pixmap(size, 1.0).toImage()
+        assert image.size() == size
+        assert image.pixelColor(0, 0).alpha() == 0
+        assert image.pixelColor(size.width() // 2, size.height() // 2).alpha() == 255
+
+
 def test_initial_state(window):
     assert window.size() == QSize(528, 584)
     assert window.windowTitle() == "HeavenlyOracle 天機"
