@@ -38,11 +38,12 @@ From the project root in PowerShell, use the existing Python 3.11 environment. S
 .\.venv\Scripts\python.exe -m ensurepip
 .\.venv\Scripts\python.exe -m pip install -r requirements-gui.txt
 .\.venv\Scripts\python.exe -m pip check
-$env:PYTHONPATH = 'src'
-.\.venv\Scripts\python.exe -X utf8 -m heavenly_oracle.gui
+.\.venv\Scripts\python.exe -X utf8 scripts/oracle_gui.py
 ```
 
-Repeat the last two commands in a new terminal to launch the dialog. Cast six times and confirm separately to accept the result and close the window. Interpretation runs separately in chat. Cancel, Esc and the window close button discard the session.
+The last command checks the dialog and prints JSON in the terminal. For an interpretation, start with a question in Codex. The skill opens the dialog by default and may request permission to run it outside the sandbox. Cast six times and confirm separately to receive the interpretation in the same chat. Cancel, Esc and the window close button discard the session.
+
+Ask to cast “in chat without a window” to skip the dialog, including after cancellation. If the dialog cannot launch, Codex offers chat mode and waits for your consent.
 
 ## Your first question
 

@@ -71,7 +71,7 @@ For the curious (in Russian):
 
 ## What’s next?
 
-You can also [cast the coins in a standalone Windows dialog](docs/oracle_skill.en.md#divination-window-on-windows). Interpretations are available in chat.
+By default, Codex opens the [Windows dialog](docs/oracle_skill.en.md#divination-window-on-windows) for casting. Confirm to receive your interpretation in chat. To cast directly in chat, add “without a window” to your question.
 
 Our plans include:
 
