@@ -214,6 +214,29 @@ def test_confirmed_dialog_to_skill(tmp_path, monkeypatch, capsys):
         assert closed["complete"] and closed["deleted"]
 
 
+def test_follow_up_reuses_session_after_finish(tmp_path, monkeypatch):
+    """A follow-up can reopen the same calculation after deleting the transfer."""
+    monkeypatch.setattr(oracle, "STORE", tmp_path / "retrieval")
+    with oracle.locked():
+        reading = oracle.new_reading([8, 9, 8, 7, 8, 7], oracle.DEFAULT_LIMIT)
+        session, transfer = reading["session"], reading["transfer"]
+        rows, status = complete(session, transfer)
+        oracle.finish(session, transfer, status["parts"], len(rows), status["sha256"])
+
+        def forbid_new(*args, **kwargs):
+            pytest.fail("A follow-up must reuse the existing session")
+
+        monkeypatch.setattr(oracle, "new_reading", forbid_new)
+        monkeypatch.setattr(oracle, "divine", forbid_new)
+        args = oracle.parser().parse_args(["initial", "--session", session])
+        reopened = oracle.dispatch(args)["transfer"]
+        assert reopened != transfer
+        repeated, status = complete(session, reopened)
+        assert repeated == rows
+        closed = oracle.finish(session, reopened, status["parts"], len(rows), status["sha256"])
+        assert closed["complete"] and closed["deleted"]
+
+
 def test_chat_without_qt(tmp_path):
     import subprocess
 
