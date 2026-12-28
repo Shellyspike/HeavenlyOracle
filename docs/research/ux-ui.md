@@ -1,6 +1,11 @@
 # UX/UI и проектирование интерфейсов
 
-Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10).
+Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10), [#25](https://github.com/Shellyspike/HeavenlyOracle/issues/25).
+
+## Запуск из Codex
+
+- HeavenlyOracle. [Эксперимент с отдельным окном Windows](../../prototypes/README.md). Разрешение на запуск, получение ответа в том же чате и отмена.
+- HeavenlyOracle. [Результаты № 10](../gui-implementation-report.md). Подтверждение после шестого броска и возврат результата вызывающей программе.
 
 ## Приложения для гадания по И цзин
 

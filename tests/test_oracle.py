@@ -181,6 +181,60 @@ def test_real_transport(tmp_path, monkeypatch, values):
         assert not oracle.transfer_path(transfer).exists()
 
 
+def test_confirmed_dialog_to_skill(tmp_path, monkeypatch, capsys):
+    """Run the actual Qt handoff and CLI parser without generating more lines."""
+    pytest.importorskip("PySide6")
+    from heavenly_oracle import divination
+    from test_gui_handoff import run_script
+
+    driver = ROOT / "tests" / "test_gui_handoff.py"
+    result = run_script(str(driver), "completed")
+    assert result.returncode == 0, result.stderr
+    values = json.loads(result.stdout)["line_values"]
+    monkeypatch.setattr(oracle, "STORE", tmp_path / "retrieval")
+
+    def forbid_random():
+        pytest.fail("Repeated throws after confirmation")
+
+    monkeypatch.setattr(divination, "generate_line_values", forbid_random)
+    assert oracle.main(["new", "--lines", *map(str, values)]) == 0
+    created = json.loads(capsys.readouterr().out)
+    assert created["line_values"] == values
+    session, transfer = created["session"], created["transfer"]
+    with oracle.locked():
+        rows, status = complete(session, transfer)
+        calculation = rows[0]["value"]
+        assert calculation == oracle.calculate_three_coins(values)
+        assert calculation["primary_hexagram"]["number"] == 64
+        assert calculation["relating_hexagram"]["number"] == 35
+        assert calculation["changing_lines"] == [2]
+        assert any(row["type"] == "material" for row in rows)
+        assert any(row["type"] == "membership" for row in rows)
+        closed = oracle.finish(session, transfer, status["parts"], len(rows), status["sha256"])
+        assert closed["complete"] and closed["deleted"]
+
+
+def test_chat_without_qt(tmp_path):
+    import subprocess
+
+    script = """
+import sys
+from pathlib import Path
+sys.path.insert(0, "scripts")
+import oracle
+oracle.STORE = Path(sys.argv[1]) / "retrieval"
+assert oracle.main(["new"]) == 0
+assert not any(name.startswith("PySide6") for name in sys.modules)
+"""
+    result = subprocess.run(
+        [sys.executable, "-S", "-c", script, str(tmp_path)],
+        cwd=ROOT, capture_output=True, timeout=30, check=True,
+    )
+    reading = json.loads(result.stdout)
+    assert len(reading["line_values"]) == 6
+    assert reading["session"] and reading["transfer"]
+
+
 def test_skill_commands_follow_parser():
     skill = ROOT / ".agents" / "skills" / "heavenly-oracle" / "SKILL.md"
     commands = set()
