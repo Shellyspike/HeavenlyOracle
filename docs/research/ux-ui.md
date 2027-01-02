@@ -87,7 +87,12 @@
 - Qt. [QMediaPlayer](https://doc.qt.io/qt-6/qmediaplayer.html) и [QAudioSink](https://doc.qt.io/qt-6/qaudiosink.html). Сравнение медиаплеера и прямого вывода PCM.
 - Qt. [Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index.html) и [QMediaDevices](https://doc.qt.io/qt-6/qmediadevices.html). Мультимедийные компоненты и доступность аудиовыхода.
 
+- Qt. [Исходный код QSoundEffect](https://github.com/qt/qtmultimedia/blob/v6.12.1/src/multimedia/audio/qsoundeffect.cpp) и [QSoundEffectWithPlayer](https://github.com/qt/qtmultimedia/blob/v6.12.1/src/multimedia/audio/qsoundeffectwithplayer.cpp). Реализация воспроизведения и обработка отложенного запуска.
+- Qt. [Исходный код QDialog](https://github.com/qt/qtbase/blob/v6.12.1/src/widgets/dialogs/qdialog.cpp). Поведение при закрытии диалогового окна.
+
 ## Звуковые ресурсы и лицензии
+
+- Freesound. [API Overview](https://freesound.org/docs/api/overview.html). Доступ к оригинальным аудиозаписям и превью.
 
 - CapsLok. [Coins Drop.wav](https://freesound.org/people/CapsLok/sounds/181904/). Вариант A: падения монеты на дерево.
 - Lynx_5969. [Coin Drop 1](https://freesound.org/people/Lynx_5969/sounds/422671/) и [Coin Drop 2](https://freesound.org/people/Lynx_5969/sounds/422670/). Вариант B: падения монеты на плитку.
