@@ -62,7 +62,7 @@ ACTION_KEYS = (
 LANDINGS = (520, 560, 600)
 FLIGHT = 520
 LINE_END = 750
-FINAL_END = 1000
+FINAL_END = LINE_END + 500
 
 EASE = QEasingCurve(QEasingCurve.Type.InOutCubic)
 
@@ -656,13 +656,14 @@ class OracleDialog(QDialog):
 
         ease = EASE.valueForProgress
         self.line_alpha = ease(progress(t, LANDINGS[-1], LINE_END))
-        self.final_alpha = ease(progress(t, LINE_END, FINAL_END))
+        transition = progress(t, LINE_END, FINAL_END)
+        self.final_alpha = ease(transition)
         self.primary_x = (
             round(128 * (1 - self.final_alpha))
             if self.has_related else 128
         )
-        self.related_alpha = ease(progress(t, 850, FINAL_END))
-        self.arrow_alpha = ease(progress(t, 930, FINAL_END))
+        self.related_alpha = ease(progress(transition, 0.40, 1.0))
+        self.arrow_alpha = ease(progress(transition, 0.72, 1.0))
 
         count = self.position if t >= LANDINGS[-1] else self.position - 1
         self.counter.setText(f"{count} из 6 бросков")

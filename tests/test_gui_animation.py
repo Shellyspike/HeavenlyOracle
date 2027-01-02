@@ -85,7 +85,7 @@ def test_six_throws(dialog, monkeypatch, values):
     for n, value in enumerate(values, 1):
         start(d)
         assert not d.action.isEnabled()
-        assert d.animation.duration() == (1000 if n == 6 else 750)
+        assert d.animation.duration() == (1250 if n == 6 else 750)
         assert d.values == values[:n - 1]
 
         d.action.click()
@@ -106,7 +106,7 @@ def test_six_throws(dialog, monkeypatch, values):
         if n == 6:
             assert calculations == [values]
             assert d.calculated is None
-            d.animation.setCurrentTime(875)
+            d.animation.setCurrentTime(1000)
             assert d.line_alpha == 1
             if expected["relating_hexagram"] is not None:
                 assert 0 < d.primary_x < 128
@@ -205,7 +205,7 @@ def test_one_key_one_throw(dialog, monkeypatch):
     assert calls == [8]
 
 
-@pytest.mark.parametrize("time", [200, 675, 875, 980])
+@pytest.mark.parametrize("time", [200, 675, 1000, 1230])
 def test_cancel_last_throw(dialog, monkeypatch, time):
     controlled(monkeypatch, [8, 9, 8, 7, 8, 7])
     for _ in range(5):
@@ -277,15 +277,21 @@ def test_frames(dialog, monkeypatch, values):
             assert d.final_alpha == 0
             assert d.primary_x == 128
 
-            seek(875)
+            seek(950)
+            assert d.related_alpha == 0
+
+            seek(1000)
             assert d.final_alpha == pytest.approx(0.5)
             assert d.primary_x == (64 if 9 in values else 128)
             assert d.arrow_alpha == 0
 
-            seek(925)
+            seek(1100)
             assert d.related_alpha == pytest.approx(0.5)
 
-            seek(965)
+            seek(1110)
+            assert d.arrow_alpha == 0
+
+            seek(1180)
             assert d.arrow_alpha == pytest.approx(0.5)
             assert d.grab(ducks).toImage() == decoration
 
@@ -322,7 +328,7 @@ def test_press_during_final_throw_cannot_confirm_on_release(dialog, monkeypatch,
         start(dialog)
         finish(dialog)
     start(dialog)
-    dialog.animation.setCurrentTime(875)
+    dialog.animation.setCurrentTime(1000)
     QTest.keyPress(dialog.focusWidget(), key)
     finish(dialog)
     QTest.keyRelease(dialog.action, key)
