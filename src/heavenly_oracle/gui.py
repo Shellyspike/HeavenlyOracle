@@ -1,11 +1,21 @@
 """Optional Qt Widgets interface for three-coin divination."""
 
 import json
+import math
 import sys
 from functools import lru_cache
 from pathlib import Path
 
-from PySide6.QtCore import QElapsedTimer, QPointF, QRectF, Qt
+from PySide6.QtCore import (
+    QEasingCurve,
+    QElapsedTimer,
+    QPoint,
+    QPointF,
+    QRectF,
+    Qt,
+    QVariantAnimation,
+    Signal,
+)
 from PySide6.QtGui import (
     QColor,
     QFont,
@@ -48,6 +58,14 @@ ACTION_KEYS = (
     Qt.Key.Key_Enter,
     Qt.Key.Key_Space,
 )
+
+LANDINGS = (520, 560, 600)
+FLIGHT = 520
+LINE_END = 750
+FINAL_END = 1000
+
+EASE = QEasingCurve(QEasingCurve.Type.InOutCubic)
+
 
 STYLE = f"""
 QDialog#oracle {{
@@ -132,6 +150,18 @@ def load_names(path: Path = INDEX) -> dict[int, tuple[str, str]]:
     if set(names) != set(range(1, 65)):
         raise ValueError("Expected hexagrams 1 through 64")
     return names
+
+
+def progress(t, start, end):
+    return min(1.0, max(0.0, (t - start) / (end - start)))
+
+
+def coin_frame(t, i, initial, target):
+    u = progress(t, LANDINGS[i] - FLIGHT, LANDINGS[i])
+    turns = 4 if initial == target else 5
+    cosine = math.cos(math.pi * turns * (1 - (1 - u) ** 1.35))
+    side = initial if cosine >= 0 else 5 - initial
+    return u, max(0.055, abs(cosine)), target if u >= 1 else side
 
 
 class Coin(QWidget):
@@ -336,8 +366,95 @@ class Arrow(QWidget):
         painter.end()
 
 
+def snapshot(widget):
+    """Render a widget onto a transparent, DPI-aware pixmap."""
+    ratio = widget.devicePixelRatioF()
+    image = QPixmap(widget.size() * ratio)
+    image.setDevicePixelRatio(ratio)
+    image.fill(Qt.GlobalColor.transparent)
+    widget.render(
+        image,
+        QPoint(),
+        renderFlags=QWidget.RenderFlag.DrawChildren,
+    )
+    return image
+
+
+class Overlay(QWidget):
+    """Paint the moving parts of the oracle dialog."""
+
+    def __init__(self, dialog):
+        super().__init__(dialog)
+        self.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        self.hide()
+
+    def paintEvent(self, event):
+        d = self.parentWidget()
+        p = QPainter(self)
+        p.setRenderHint(QPainter.RenderHint.Antialiasing)
+        p.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
+
+        for i, coin in enumerate(d.coins):
+            u = d.flight[i]
+            lift = 4 * u * (1 - u)
+            center = coin.mapTo(d, QPoint(40, 40))
+            p.save()
+            p.translate(center.x(), center.y() - 13 * lift)
+            p.scale(1.0, d.scale[i])
+            coin.renderers[coin.side].render(
+                p, QRectF(-40, -40, 80, 80)
+            )
+            p.restore()
+
+        origin = d.primary.parentWidget().mapTo(d, QPoint())
+        p.translate(origin)
+
+        def draw(image, x, opacity=1.0):
+            if opacity > 0:
+                p.setOpacity(opacity)
+                p.drawPixmap(x, 0, image)
+
+        x = d.primary_x
+        if d.line_alpha < 1:
+            # Keep all other rows fully opaque.
+            y = d.primary.row_y(d.position)
+            p.save()
+            p.setClipRect(0, y, 480, 20)
+            draw(d.before, x, 1 - d.line_alpha)
+            draw(d.after, x, d.line_alpha)
+            p.restore()
+
+            p.save()
+            p.setClipRect(0, y + 20, 480, 232 - y - 20)
+            draw(d.after, x)
+            p.restore()
+
+            if y:
+                p.save()
+                p.setClipRect(0, 0, 480, y)
+                draw(d.after, x)
+                p.restore()
+        else:
+            draw(d.after, x)
+
+        if d.pending is not None:
+            p.save()
+            p.setClipRect(0, 188, 480, 44)
+            draw(d.caption_image, x, d.final_alpha)
+            p.restore()
+
+            if d.has_related:
+                draw(d.related_image, 256, d.related_alpha)
+                draw(d.arrow_image, 224, d.arrow_alpha)
+
+        p.end()
+
+
 class OracleDialog(QDialog):
     """A single divination session with an explicit confirmation step."""
+
+    # Zero-based coin index and its final side.
+    landed = Signal(int, int)
 
     def __init__(self, parent=None):
         super().__init__(parent)
@@ -428,50 +545,164 @@ class OracleDialog(QDialog):
         self.setTabOrder(self.action, self.cancel)
         self.action.setFocus()
 
+        self.busy = False
+        self.closed = False
+        self.pending = None
+        self.overlay = Overlay(self)
+
+        for coin in self.coins:
+            policy = coin.sizePolicy()
+            policy.setRetainSizeWhenHidden(True)
+            coin.setSizePolicy(policy)
+
+        self.animation = QVariantAnimation(self)
+        self.animation.setStartValue(0.0)
+        self.animation.setEndValue(1.0)
+        self.animation.valueChanged.connect(self._tick)
+        self.animation.finished.connect(self._finish)
+
     def _caption(self, hexagram):
         number = hexagram["number"]
         zh, ru = self.names[number]
         return f"{number} · {zh} · {ru}"
 
     def _activate(self):
+        if self.busy or self.closed:
+            return
+
         if self.calculated is not None:
             self.accept()
             return
 
-        coins, value = divination.throw_three_coins()
-        for widget, side in zip(self.coins, coins, strict=True):
-            widget.set_side(side)
+        sides, value = divination.throw_three_coins()
+        self.target = tuple(sides)
+        self.initial = tuple(c.side for c in self.coins)
+        self.next_values = [*self.values, value]
+        self.position = len(self.next_values)
 
-        self.values.append(value)
-        self.counter.setText(f"{len(self.values)} из 6 бросков")
+        self.pending = (
+            divination.calculate_three_coins(self.next_values)
+            if self.position == 6 else None
+        )
+        self.has_related = (
+            self.pending is not None
+            and self.pending["relating_hexagram"] is not None
+        )
 
-        if len(self.values) < 6:
-            states = [divination.LINE_STATES[v] for v in self.values]
-            changing = [
-                i for i, (before, after) in enumerate(states, 1)
-                if before != after
-            ]
+        # Reset the previous timeline before enabling frame callbacks.
+        duration = FINAL_END if self.pending is not None else LINE_END
+        self.animation.setCurrentTime(0)
+        self.animation.setDuration(duration)
+
+        self.busy = True
+        self.emitted = set()
+        self.setFocus()
+        self.action.setEnabled(False)
+        self.layout().activate()
+
+        self.before = snapshot(self.primary)
+        states = [divination.LINE_STATES[v] for v in self.next_values]
+        lines = [a for a, _ in states]
+        changes = {
+            i for i, (a, b) in enumerate(states, 1) if a != b
+        }
+
+        self.primary.display(lines, changes)
+        self.after = snapshot(self.primary)
+
+        if self.pending is not None:
+            primary = self.pending["primary_hexagram"]
             self.primary.display(
-                [before for before, _ in states], changing
+                primary["lines"],
+                self.pending["changing_lines"],
+                self._caption(primary),
             )
+            self.caption_image = snapshot(self.primary)
+
+            if self.has_related:
+                related = self.pending["relating_hexagram"]
+                self.related.display(
+                    related["lines"], (), self._caption(related)
+                )
+                self.related_image = snapshot(self.related)
+                self.arrow_image = snapshot(self.arrow)
+
+        self.primary.hide()
+        for coin in self.coins:
+            coin.hide()
+
+        self._frame(0)
+        self.overlay.setGeometry(self.rect())
+        self.overlay.show()
+        self.overlay.raise_()
+        self.animation.start()
+
+    def _tick(self, _value):
+        if self.busy:
+            self._frame(self.animation.currentTime())
+
+    def _frame(self, t):
+        frames = [
+            coin_frame(t, i, start, end)
+            for i, (start, end) in enumerate(
+                zip(self.initial, self.target, strict=True)
+            )
+        ]
+        self.flight, self.scale, sides = zip(*frames)
+
+        for coin, side in zip(self.coins, sides, strict=True):
+            if coin.side != side:
+                coin.set_side(side)
+
+        ease = EASE.valueForProgress
+        self.line_alpha = ease(progress(t, LANDINGS[-1], LINE_END))
+        self.final_alpha = ease(progress(t, LINE_END, FINAL_END))
+        self.primary_x = (
+            round(128 * (1 - self.final_alpha))
+            if self.has_related else 128
+        )
+        self.related_alpha = ease(progress(t, 850, FINAL_END))
+        self.arrow_alpha = ease(progress(t, 930, FINAL_END))
+
+        count = self.position if t >= LANDINGS[-1] else self.position - 1
+        self.counter.setText(f"{count} из 6 бросков")
+        self.overlay.update()
+
+        # Emit every crossed landing once, including skipped frames.
+        for i, landing in enumerate(LANDINGS):
+            if self.busy and t >= landing and i not in self.emitted:
+                self.emitted.add(i)
+                self.landed.emit(i, sides[i])
+
+    def _finish(self):
+        if not self.busy or self.closed:
             return
 
-        result = divination.calculate_three_coins(self.values)
-        self.calculated = result
-        primary = result["primary_hexagram"]
-        related = result["relating_hexagram"]
+        self._frame(self.animation.duration())
+        if self.closed:
+            return
 
-        self.primary.display(
-            primary["lines"], result["changing_lines"], self._caption(primary)
-        )
-        if related is not None:
-            self.primary.move(0, 0)
-            self.related.display(related["lines"], (), self._caption(related))
-            self.related.show()
-            self.arrow.show()
+        self.values[:] = self.next_values
+        self.calculated = self.pending
 
-        self.action.setText(CONFIRM_TEXT)
-        self.action.guard_confirmation()
+        if self.calculated is not None:
+            self.primary.move(self.primary_x, 0)
+            if self.has_related:
+                self.related.show()
+                self.arrow.show()
+            self.action.setText(CONFIRM_TEXT)
+            self.action.guard_confirmation()
+
+        for coin in self.coins:
+            coin.show()
+
+        self.primary.show()
+        self.overlay.hide()
+        self.busy = False
+        self.action.setEnabled(True)
+        # Keep a deliberate move to Cancel during the throw.
+        if self.focusWidget() is not self.cancel:
+            self.action.setFocus()
 
     def keyPressEvent(self, event):
         if event.key() in ACTION_KEYS:
@@ -479,9 +710,21 @@ class OracleDialog(QDialog):
             return
         super().keyPressEvent(event)
 
-    def accept(self):
-        if self.calculated is not None:
-            super().accept()
+    def done(self, result):
+        if self.closed:
+            return
+
+        if result == QDialog.DialogCode.Accepted and (
+            self.busy or self.calculated is None
+        ):
+            return
+
+        self.closed = True
+        self.busy = False
+        self.animation.stop()
+        self.overlay.hide()
+        self.pending = None
+        super().done(result)
 
     def run(self) -> divination.DivinationResult | None:
         if self.exec() == QDialog.DialogCode.Accepted:
