@@ -1,6 +1,6 @@
 # UX/UI и проектирование интерфейсов
 
-Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10), [#25](https://github.com/Shellyspike/HeavenlyOracle/issues/25).
+Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10), [#25](https://github.com/Shellyspike/HeavenlyOracle/issues/25), [#27](https://github.com/Shellyspike/HeavenlyOracle/issues/27).
 
 ## Запуск из Codex
 
@@ -75,6 +75,13 @@
 - Python Package Index. [PySide6 6.12.1](https://pypi.org/project/PySide6/6.12.1/). Проверенный выпуск для Python 3.11.
 - Qt. [QIcon](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QIcon.html) и [QGuiApplication](https://doc.qt.io/qtforpython-6/PySide6/QtGui/QGuiApplication.html). Значок окна и приложения, выбор изображения по размеру.
 - Microsoft. [SetCurrentProcessExplicitAppUserModelID](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nf-shobjidl_core-setcurrentprocessexplicitappusermodelid). Группировка окон на панели задач Windows.
+
+- Qt. [QVariantAnimation](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QVariantAnimation.html). Интерполяция значений и обновление кадров.
+- Qt. [QPropertyAnimation](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QPropertyAnimation.html). Анимация свойств объектов, включая положение виджета.
+- Qt. [QEasingCurve](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QEasingCurve.html). Кривые ускорения и замедления.
+- Qt. [QParallelAnimationGroup](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QParallelAnimationGroup.html). Параллельное выполнение анимаций.
+- Qt. [QSequentialAnimationGroup](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QSequentialAnimationGroup.html). Последовательное выполнение анимаций.
+- Qt. [QAbstractAnimation](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QAbstractAnimation.html). Управление жизненным циклом, остановка и сигнал завершения.
 
 ## Графика и шрифты окна гадания
 
