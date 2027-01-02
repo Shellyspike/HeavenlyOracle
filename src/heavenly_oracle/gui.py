@@ -13,6 +13,7 @@ from PySide6.QtCore import (
     QPointF,
     QRectF,
     Qt,
+    QUrl,
     QVariantAnimation,
     Signal,
 )
@@ -450,6 +451,23 @@ class Overlay(QWidget):
         p.end()
 
 
+def load_coin_sound(parent):
+    """Preload one throw. Multimedia is optional even in the GUI."""
+    path = ASSETS / "coin-drop.wav"
+    if not path.is_file():
+        return None
+    try:
+        from PySide6.QtMultimedia import QMediaDevices, QSoundEffect
+
+        if QMediaDevices.defaultAudioOutput().isNull():
+            return None
+        effect = QSoundEffect(parent)
+        effect.setSource(QUrl.fromLocalFile(str(path)))
+        return effect
+    except (ImportError, OSError, RuntimeError):
+        return None
+
+
 class OracleDialog(QDialog):
     """A single divination session with an explicit confirmation step."""
 
@@ -560,6 +578,35 @@ class OracleDialog(QDialog):
         self.animation.setEndValue(1.0)
         self.animation.valueChanged.connect(self._tick)
         self.animation.finished.connect(self._finish)
+
+        self.sound_enabled = True
+        self.sound = load_coin_sound(self)
+        self.landed.connect(self._play_landing)
+
+    def set_sound_enabled(self, enabled: bool):
+        self.sound_enabled = enabled
+        if not enabled:
+            self._stop_sound()
+
+    def _play_landing(self, index):
+        # One WAV contains all three contacts. Never queue a late start.
+        if index != 0 or not self.sound_enabled or self.sound is None:
+            return
+        if self.animation.currentTime() >= LANDINGS[-1]:
+            return
+        try:
+            if self.sound.isLoaded():
+                self.sound.play()
+        except (OSError, RuntimeError):
+            self._stop_sound()
+            self.sound = None
+
+    def _stop_sound(self):
+        if self.sound is not None:
+            try:
+                self.sound.stop()
+            except (OSError, RuntimeError):
+                self.sound = None
 
     def _caption(self, hexagram):
         number = hexagram["number"]
@@ -723,6 +770,7 @@ class OracleDialog(QDialog):
         self.closed = True
         self.busy = False
         self.animation.stop()
+        self._stop_sound()
         self.overlay.hide()
         self.pending = None
         super().done(result)
