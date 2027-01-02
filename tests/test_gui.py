@@ -64,9 +64,24 @@ def fixed_throws(monkeypatch):
     return install
 
 
+def finish(window):
+    assert window.busy
+    animation = window.animation
+    animation.pause()
+    animation.setCurrentTime(animation.duration())
+    assert not window.busy
+    assert window.overlay.isHidden()
+
+
 def click_many(window, count):
     for _ in range(count):
         QTest.mouseClick(window.action, LEFT)
+        finish(window)
+
+
+def expire_guard(window):
+    assert window.action._guard.isValid()
+    window.action._guard.invalidate()
 
 
 def test_window_icon(window):
@@ -266,7 +281,7 @@ def test_explicit_confirmation_without_recalculation(
     assert window.isVisible()
     assert window.calculated is results[0]
 
-    QTest.qWait(QApplication.doubleClickInterval() + 30)
+    expire_guard(window)
     QTimer.singleShot(0, lambda: QTest.mouseClick(window.action, LEFT))
     QTimer.singleShot(2000, window.reject)
     returned = window.run()
@@ -304,6 +319,7 @@ def test_keyboard_throw_and_confirm(window, fixed_throws, key):
     for count in range(1, 7):
         QTest.keyClick(window.action, key)
         assert len(calls) == count
+        finish(window)
         assert window.isVisible()
 
     QTest.keyClick(window.action, key)
@@ -331,6 +347,7 @@ def test_held_key_cannot_confirm(window, fixed_throws, key):
 
     QTest.keyRelease(window.action, key)
     assert calls == EXAMPLE
+    finish(window)
     assert window.isVisible()
 
     for _ in range(5):
@@ -348,6 +365,9 @@ def test_double_click_guard(window, fixed_throws):
     click_many(window, 5)
 
     QTest.mouseClick(window.action, LEFT)
+    finish(window)
+    assert window.action._guard_active()
+
     QTest.mouseDClick(window.action, LEFT)
     QTest.mouseRelease(window.action, LEFT)
     QTest.mouseClick(window.action, LEFT)
@@ -356,7 +376,7 @@ def test_double_click_guard(window, fixed_throws):
     assert window.calculated is not None
     assert calls == EXAMPLE
 
-    QTest.qWait(QApplication.doubleClickInterval() + 30)
+    expire_guard(window)
     QTest.mouseClick(window.action, LEFT)
     assert window.result() == QDialog.DialogCode.Accepted
     assert calls == EXAMPLE
@@ -368,7 +388,7 @@ def test_press_during_guard_cannot_confirm_on_late_release(
     fixed_throws(EXAMPLE)
     click_many(window, 6)
     QTest.mousePress(window.action, LEFT)
-    QTest.qWait(QApplication.doubleClickInterval() + 30)
+    expire_guard(window)
     QTest.mouseRelease(window.action, LEFT)
     assert window.isVisible()
 
