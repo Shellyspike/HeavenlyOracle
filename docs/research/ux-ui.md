@@ -1,6 +1,6 @@
 # UX/UI и проектирование интерфейсов
 
-Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10), [#25](https://github.com/Shellyspike/HeavenlyOracle/issues/25), [#27](https://github.com/Shellyspike/HeavenlyOracle/issues/27).
+Связанные задачи: [#24](https://github.com/Shellyspike/HeavenlyOracle/issues/24), [#10](https://github.com/Shellyspike/HeavenlyOracle/issues/10), [#25](https://github.com/Shellyspike/HeavenlyOracle/issues/25), [#27](https://github.com/Shellyspike/HeavenlyOracle/issues/27), [#28](https://github.com/Shellyspike/HeavenlyOracle/issues/28).
 
 ## Запуск из Codex
 
@@ -82,6 +82,21 @@
 - Qt. [QParallelAnimationGroup](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QParallelAnimationGroup.html). Параллельное выполнение анимаций.
 - Qt. [QSequentialAnimationGroup](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QSequentialAnimationGroup.html). Последовательное выполнение анимаций.
 - Qt. [QAbstractAnimation](https://doc.qt.io/qtforpython-6/PySide6/QtCore/QAbstractAnimation.html). Управление жизненным циклом, остановка и сигнал завершения.
+
+- Qt. [QSoundEffect](https://doc.qt.io/qt-6/qsoundeffect.html). Короткие WAV, предварительная загрузка и воспроизведение с малой задержкой.
+- Qt. [QMediaPlayer](https://doc.qt.io/qt-6/qmediaplayer.html) и [QAudioSink](https://doc.qt.io/qt-6/qaudiosink.html). Сравнение медиаплеера и прямого вывода PCM.
+- Qt. [Qt Multimedia](https://doc.qt.io/qt-6/qtmultimedia-index.html) и [QMediaDevices](https://doc.qt.io/qt-6/qmediadevices.html). Мультимедийные компоненты и доступность аудиовыхода.
+
+## Звуковые ресурсы и лицензии
+
+- CapsLok. [Coins Drop.wav](https://freesound.org/people/CapsLok/sounds/181904/). Вариант A: падения монеты на дерево.
+- Lynx_5969. [Coin Drop 1](https://freesound.org/people/Lynx_5969/sounds/422671/) и [Coin Drop 2](https://freesound.org/people/Lynx_5969/sounds/422670/). Вариант B: падения монеты на плитку.
+- MPTSound. [Coin drop.wav](https://freesound.org/people/MPTSound/sounds/552453/). Вариант C: падение монеты на бетон.
+- HoseNoseSounds. [Coin dropped on table 3](https://freesound.org/people/HoseNoseSounds/sounds/510732/). Запасной одиночный удар по столу.
+- nicoproson. [Couple of coins on wood top](https://freesound.org/people/nicoproson/sounds/776504/). Сравнение падения, столкновения и качения монет.
+- Creative Commons. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Условия использования и переработки материалов, переданных под CC0.
+- Creative Commons. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) и [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). Сравнение требований к атрибуции и ограничений коммерческого использования и распространения переработок.
+- Audacity. [Making a Test Recording](https://manual.audacityteam.org/man/tutorial_making_a_test_recording.html). Настройка уровня записи и проверка перегрузки.
 
 ## Графика и шрифты окна гадания
 
